@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Python Code Examples</title>
+</head>
+<body>
+  <article>
+    <h1>Python Code Examples</h1>
+    <p>Here are some Python code examples demonstrating various language features.</p>
+    <h2>List Comprehensions</h2>
+    <p>List comprehensions provide a concise way to create lists.</p>
+    <pre><code class="language-python">	squares = [x**2 for x in range(10)]
+	evens = [x for x in range(20) if x % 2 == 0]
+	print(squares)
+	print(evens)</code></pre>
+    <h2>Decorators</h2>
+    <p>Decorators are a way to modify or enhance functions without changing their definition.</p>
+    <pre class="highlight" data-lang="python"><code>def timer(func):
+    import time
+    def wrapper(*args, **kwargs):
+        start = time.time()
+        result = func(*args, **kwargs)
+        end = time.time()
+        print(f"{func.__name__} took {end - start:.2f}s")
+        return result
+    return wrapper
+
+@timer
+def slow_function():
+    import time
+    time.sleep(1)</code></pre>
+  </article>
+</body>
+</html>
