@@ -9,6 +9,7 @@ import re
 import unicodedata
 from collections.abc import Callable, Iterator
 from functools import lru_cache
+from typing import Any
 from urllib.parse import quote, unquote_to_bytes
 
 WHITESPACE = (
@@ -268,3 +269,53 @@ def _surrogate_pair(m: re.Match[str]) -> str:
 def utf16(text: str) -> str:
     """``text`` with one character per UTF-16 unit, so lengths and offsets equal those in JavaScript."""
     return text if text.isascii() else _ASTRAL.sub(_surrogate_pair, text)
+
+
+def from_utf16(text: str) -> str:
+    """The inverse of :func:`utf16`. Python can't write half a character, so it becomes U+FFFD."""
+    return text if text.isascii() else text.encode("utf-16-le", "surrogatepass").decode("utf-16-le", "replace")
+
+
+def slice_utf16(text: str, limit: int, ellipsis: str = "") -> str:
+    """``text.slice(0, limit)``, followed by ``ellipsis`` if that cuts the text."""
+    units = utf16(text)
+    return from_utf16(units[:limit]) + ellipsis if len(units) > limit else text
+
+
+def is_number(value: Any) -> bool:
+    """``typeof value === 'number'``"""
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def truthy(value: Any) -> bool:
+    """JavaScript truthiness, where every object counts as true, an empty one included."""
+    return bool(value) or isinstance(value, (list, dict))
+
+
+def js_or(*values: Any) -> Any:
+    """``a || b || ...``: the first value JavaScript reads as true, else the last one."""
+    return next((value for value in values if truthy(value)), values[-1])
+
+
+def js_get(value: Any, *keys: str) -> Any:
+    """``value?.a?.b``: the nested property, or ``None`` where JavaScript gives ``undefined``."""
+    for key in keys:
+        if not isinstance(value, dict):
+            return None
+        value = value.get(key)
+    return value
+
+
+def js_string(value: Any) -> str:
+    """``String(value)`` for the values a JSON response can hold."""
+    if isinstance(value, bool):
+        return "true" if value else "false"
+    if value is None:
+        return "null"
+    if isinstance(value, dict):
+        return "[object Object]"
+    if isinstance(value, list):
+        return ",".join("" if item is None else js_string(item) for item in value)
+    if isinstance(value, float) and value.is_integer():
+        return str(int(value))
+    return str(value)

@@ -523,6 +523,10 @@ def _escape(text: str) -> str:
     return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("\xa0", "&nbsp;")
 
 
+def _escape_attribute(text: str) -> str:
+    return text.replace("&", "&amp;").replace('"', "&quot;").replace("\xa0", "&nbsp;")
+
+
 def _serialize(node: Node, out: list[str], raw: bool = False) -> None:
     # An explicit stack, because real pages nest deeper than the recursion limit.
     stack: list[tuple[Node, bool] | str] = [(node, raw)]
@@ -538,7 +542,7 @@ def _serialize(node: Node, out: list[str], raw: bool = False) -> None:
             out.append(f"<!--{current.data}-->")
         elif isinstance(current, Element):
             name = current.local_name
-            attrs = "".join(f' {k}="{_escape(v).replace(chr(34), "&quot;")}"' for k, v in current.attributes.items())
+            attrs = "".join(f' {k}="{_escape_attribute(v)}"' for k, v in current.attributes.items())
             out.append(f"<{name}{attrs}>")
             is_html = current.namespace_uri == HTML_NS
             if is_html and name in _VOID:

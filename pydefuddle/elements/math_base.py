@@ -13,6 +13,9 @@ LOOKS_LIKE_LATEX_RE = js_re(r"/\\[a-zA-Z]{2,}/")
 
 _MATHML_XMLNS = "http://www.w3.org/1998/Math/MathML"
 
+# Renders LaTeX to a ``<math>`` element, or returns ``None`` when it cannot.
+LatexToMathML = Callable[[str, bool, Document], "Element | None"]
+
 
 @dataclass(frozen=True)
 class MathData:
@@ -395,17 +398,29 @@ def wrap_raw_latex_delimiters(element: Element, doc: Document) -> None:
         text_node.replace_with(*nodes)
 
 
-def create_math_element(math_data: MathData | None, latex: str | None, is_block: bool, doc: Document) -> Element:
+def create_math_element(
+    math_data: MathData | None,
+    latex: str | None,
+    is_block: bool,
+    doc: Document,
+    latex_to_mathml: LatexToMathML | None = None,
+) -> Element:
     el = doc.create_element("math")
     el.set_attribute("xmlns", _MATHML_XMLNS)
     el.set_attribute("display", "block" if is_block else "inline")
     el.set_attribute("data-latex", latex or "")
-    if math_data is not None:
+    # First try to use existing MathML content.
+    if math_data is not None and math_data.mathml:
         math_content = parse_html(doc, math_data.mathml).query_selector("math")
         if math_content is not None:
             transfer_content(math_content, el)
+    # With no MathML but some LaTeX, render it when possible and keep it as text otherwise.
     elif latex:
-        el.text_content = latex
+        math_content = latex_to_mathml(latex, is_block, doc) if latex_to_mathml is not None else None
+        if math_content is not None:
+            transfer_content(math_content, el)
+        else:
+            el.text_content = latex
     return el
 
 
@@ -415,10 +430,14 @@ _MATH_SCRIPT_CLEANUP_SELECTOR = (
 )
 
 
-def create_math_rules(get_latex: Callable[[Element], str | None]) -> list[ElementRule]:
+def create_math_rules(
+    get_latex: Callable[[Element], str | None], latex_to_mathml: LatexToMathML | None = None
+) -> list[ElementRule]:
     def transform(el: Element, doc: Document) -> Element:
         math_data = get_mathml_from_element(el)
-        math_el = create_math_element(math_data, get_latex(el), is_block_display(el), el.owner_document or doc)
+        math_el = create_math_element(
+            math_data, get_latex(el), is_block_display(el), el.owner_document or doc, latex_to_mathml
+        )
         # The caller replaces a math script. Its siblings are formulas still to be processed.
         if el.parent_element is not None and not el.matches('script[type^="math/"]'):
             for script in el.parent_element.query_selector_all(_MATH_SCRIPT_CLEANUP_SELECTOR):
