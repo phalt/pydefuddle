@@ -1,0 +1,48 @@
+name: Upstream release check
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: version
+        run: |
+          echo "pinned=$(jq -r .dependencies.defuddle parity/package.json)" >> "$GITHUB_OUTPUT"
+          echo "latest=$(npm view defuddle version)" >> "$GITHUB_OUTPUT"
+      - if: steps.version.outputs.pinned != steps.version.outputs.latest
+        uses: astral-sh/setup-uv@v6
+      - if: steps.version.outputs.pinned != steps.version.outputs.latest
+        name: Test against the new release and open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PINNED: ${{ steps.version.outputs.pinned }}
+          LATEST: ${{ steps.version.outputs.latest }}
+        run: |
+          title="Sync with upstream defuddle $LATEST"
+          if [ -n "$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[].number')" ]; then
+            echo "An issue for $LATEST is already open."
+            exit 0
+          fi
+          uv sync --all-extras --locked
+          make sync-upstream VERSION="$LATEST"
+          uv run pytest -q > results.txt 2>&1 || true
+          PARITY_REQUIRED=1 uv run pytest -q tests/parity/test_differential.py >> results.txt 2>&1 || true
+          {
+            echo "Pinned: $PINNED. Latest: $LATEST."
+            echo "[Upstream changes](https://github.com/kepano/defuddle/compare/$PINNED...$LATEST)"
+            echo
+            echo "Failures after \`make sync-upstream VERSION=$LATEST\`. See docs/parity.md for the steps."
+            echo '```'
+            grep -E "^(FAILED|ERROR)|passed|failed" results.txt | cut -c1-200 | head -100
+            echo '```'
+          } > body.md
+          gh issue create --title "$title" --body-file body.md

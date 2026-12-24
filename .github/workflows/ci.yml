@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --all-extras --locked
+      - run: make check
+      - run: uv run pytest -q
+
+  parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: uv sync --all-extras --locked
+      - run: make sync-upstream
+      - name: The committed upstream data must equal a fresh regeneration
+        run: git add --all && git diff --cached --exit-code --stat
+      - name: Compare with upstream on generated HTML
+        run: make parity
+        env:
+          PARITY_CASES: 5000
+          # A new seed for each run, so that CI keeps searching. A failure names the seed.
+          PARITY_SEED: ${{ github.run_number }}0000
