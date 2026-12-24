@@ -17,6 +17,7 @@ pydefuddle is now a direct port of Defuddle 0.19.13, tested against that release
 
 ### Added
 
+- Python 3.14 and 3.15 are tested in CI.
 - All 26 of upstream's site extractors. `defuddle_async` and `Defuddle.parse_async` also make the network requests that
   some of them need. `defuddle` makes none.
 - LaTeX as MathML in `result.content`, through a port of temml.

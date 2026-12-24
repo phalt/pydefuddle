@@ -50,8 +50,8 @@ make parity PARITY_CASES=5000 PARITY_SEED=70000
 | --- | --- |
 | `git commit` | ruff format and ruff check |
 | `git push` | All tests |
-| Push to any branch, and pull request | Job "Tests": lint and unit tests on Python 3.10 to 3.13 |
-| | Job "Web pages": all 250 pages and all extractor cases, on Python 3.10 and 3.13 |
+| Push to any branch, and pull request | Job "Tests": lint and unit tests on Python 3.10 to 3.15 |
+| | Job "Web pages": all 250 pages and all extractor cases, on Python 3.10 and 3.15 |
 | | Job "Live upstream": 5,000 differential cases with a new seed, and a check that the stored upstream data equals a fresh copy |
 | Each Monday | A check for a new upstream release. It opens an issue that lists the tests that fail with that release |
 

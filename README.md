@@ -20,6 +20,8 @@ same Markdown, HTML and metadata, character by character, on all 250 of upstream
 
 ## Installation
 
+pydefuddle needs Python 3.10 or later, and is tested on 3.10 to 3.15.
+
 ```bash
 pip install pydefuddle
 ```
