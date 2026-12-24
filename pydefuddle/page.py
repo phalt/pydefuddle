@@ -3,6 +3,7 @@
 import codecs
 import os
 from collections.abc import Mapping
+from importlib.metadata import version
 
 import httpx
 
@@ -12,7 +13,7 @@ from pydefuddle.utils.code_fences import transform_outside_code_fences
 
 MAX_SIZE = 5 * 1024 * 1024
 TIMEOUT = 10.0
-DEFAULT_USER_AGENT = "Mozilla/5.0 (compatible; pydefuddle/0.1)"
+DEFAULT_USER_AGENT = f"Mozilla/5.0 (compatible; pydefuddle/{version('pydefuddle')})"
 BOT_USER_AGENT = DEFAULT_USER_AGENT + " bot"
 # These sites give bots a page with its content, and browsers a page that needs JavaScript.
 _BOT_DOMAINS = ("github.com",)

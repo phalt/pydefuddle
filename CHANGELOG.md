@@ -1,9 +1,9 @@
-# Changelog
+# Change log
 
-## Unreleased
+## 0.2.0
 
 pydefuddle is now a direct port of Defuddle 0.19.13, tested against that release. See
-[docs/parity.md](docs/parity.md).
+[docs/parity.md](https://github.com/phalt/pydefuddle/blob/main/docs/parity.md).
 
 ### Changed
 
@@ -39,3 +39,7 @@ pydefuddle is now a direct port of Defuddle 0.19.13, tested against that release
 - The article was removed when its container had a class that looked like clutter.
 - Pages with some code block markup raised `AttributeError`.
 - `pydefuddle fetch` raised `TypeError` instead of showing a failed request.
+
+## 0.1.0
+
+The first release.

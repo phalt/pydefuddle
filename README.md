@@ -4,7 +4,7 @@ Extract the main content of a web page as clean Markdown, with its metadata.
 
 pydefuddle is a Python port of [Defuddle](https://github.com/kepano/defuddle). It follows Defuddle 0.19.13 and gives the
 same Markdown, HTML and metadata, character by character, on all 250 of Defuddle's own test pages.
-[docs/parity.md](docs/parity.md) has the results, the differences and the steps to update.
+[docs/parity.md](https://github.com/phalt/pydefuddle/blob/main/docs/parity.md) has the results, the differences and the steps to update.
 
 ## Features
 
@@ -183,8 +183,9 @@ make parity-install  # install upstream Defuddle, needs Node
 make parity          # compare with upstream on random HTML
 ```
 
-The hooks run ruff on commit and all tests on push. [docs/parity.md](docs/parity.md) explains the parity tests and how to
-move to a new upstream release.
+The hooks run ruff on commit and all tests on push. [docs/parity.md](https://github.com/phalt/pydefuddle/blob/main/docs/parity.md) explains the parity tests and how to
+move to a new upstream release. [PUBLISHING.md](https://github.com/phalt/pydefuddle/blob/main/PUBLISHING.md) is the
+[rundot](https://github.com/phalt/rundot) runbook that releases pydefuddle.
 
 ## Credits
 
@@ -193,4 +194,4 @@ Defuddle is the JavaScript library that [Obsidian Web Clipper](https://obsidian.
 
 ## License
 
-MIT. [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES) lists the projects that this code is ported from.
+MIT. [THIRD_PARTY_LICENSES](https://github.com/phalt/pydefuddle/blob/main/THIRD_PARTY_LICENSES) lists the projects that this code is ported from.

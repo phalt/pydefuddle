@@ -69,3 +69,6 @@ site/
 
 # Node
 node_modules/
+
+# Transcripts of releases, from PUBLISHING.md
+logs/
