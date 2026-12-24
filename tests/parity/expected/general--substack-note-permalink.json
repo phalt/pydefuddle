@@ -1,0 +1,13 @@
+{
+  "title": "Test User (@testuser)",
+  "author": "Test User",
+  "published": "",
+  "description": "This is the main note content on the permalink page.",
+  "image": "https://example.com/image/main-note.jpg",
+  "favicon": "https://substack.com/favicon.ico",
+  "domain": "substack.com",
+  "language": "en",
+  "site": "Substack",
+  "wordCount": 17,
+  "extractorType": "substack"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Test Article Title",
+  "author": "John Doe",
+  "published": "2025-01-15T12:00:00+00:00",
+  "description": "A test article about an interesting topic.",
+  "image": "",
+  "favicon": "https://example.com/favicon.ico",
+  "domain": "example.com",
+  "language": "en",
+  "site": "Example Blog",
+  "wordCount": 57
+}

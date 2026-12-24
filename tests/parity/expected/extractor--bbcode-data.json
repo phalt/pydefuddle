@@ -1,0 +1,13 @@
+{
+  "title": "Patch 1.2.3 is now LIVE!",
+  "author": "Example Game",
+  "published": "2025-01-15T12:00:00.000Z",
+  "description": "Patch 1.2.3 is now live! Available on all platforms!",
+  "image": "",
+  "favicon": "https://store.example.com/favicon.ico",
+  "domain": "store.example.com",
+  "language": "",
+  "site": "store.example.com",
+  "wordCount": 31,
+  "extractorType": "bbcodedata"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Node.js and CPU profiling on production (in real-time without downtime)",
+  "author": "Vincent Vallet",
+  "published": "2019-10-18T17:23:34.816Z",
+  "description": "How to run a CPU profiling with Node.js on your production in real-time and without interruption of service.",
+  "image": "https://miro.medium.com/max/1200/1*EO-pr4RolgcAOj_Uk1rpDA.png",
+  "favicon": "https://lazy-image/favicon.ico",
+  "domain": "lazy-image",
+  "language": "en",
+  "site": "Voodoo Engineering",
+  "wordCount": 288
+}

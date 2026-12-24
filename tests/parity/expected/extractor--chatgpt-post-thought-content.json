@@ -1,0 +1,13 @@
+{
+  "title": "ChatGPT post-Thought content fixture",
+  "author": "",
+  "published": "",
+  "description": "ChatGPT conversation with 2 messages",
+  "image": "",
+  "favicon": "https://chatgpt.com/favicon.ico",
+  "domain": "chatgpt.com",
+  "language": "",
+  "site": "ChatGPT",
+  "wordCount": 45,
+  "extractorType": "chatgpt"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Post by @main_user on X",
+  "author": "@main_user",
+  "published": "2026-05-16T12:00:00.000Z",
+  "description": "Main post from a localized X interface.",
+  "image": "",
+  "favicon": "https://x.com/favicon.ico",
+  "domain": "x.com",
+  "language": "zh-Hans",
+  "site": "X (Twitter)",
+  "wordCount": 22,
+  "extractorType": "twitter"
+}

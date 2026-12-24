@@ -1,0 +1,45 @@
+<article data-defuddle="">
+			<div class="github post">
+				<div class="post-content">
+					<h2 dir="auto">Summary</h2>
+          <p dir="auto">This fixes a regression where content was clipped partway through extraction.</p>
+          <p dir="auto">The root cause was a malformed <code>&lt;figure&gt;</code> in the source HTML.</p>
+          <h2 dir="auto">Changes</h2>
+          <ul dir="auto">
+            <li>Skip processing when element contains unexpected content</li>
+            <li>Preserve remaining content after extraction</li>
+            <li>Add regression fixture and test coverage</li>
+          </ul>
+          <h2 dir="auto">Testing</h2>
+          <ul dir="auto">
+            <li><code>npm test</code></li>
+          </ul>
+				</div>
+			</div>
+			
+				<hr>
+				<div class="github comments">
+					<h2>Comments</h2>
+					<blockquote><div class="comment">
+	<div class="comment-metadata">
+		<span class="comment-author"><strong>reviewer-bot</strong></span> · <span class="comment-date">2026-01-15</span>
+	</div>
+	<div class="comment-content"><p dir="auto">Consider removing just the image element instead of the entire anchor, to preserve any text content inside the link.</p></div>
+</div></blockquote><blockquote><div class="comment">
+	<div class="comment-metadata">
+		<span class="comment-author"><strong>reviewer-bot</strong></span> · <span class="comment-date">2026-01-15</span>
+	</div>
+	<div class="comment-content"><p dir="auto">The early return here might skip valid figures that happen to contain extra whitespace nodes. Consider checking for actual block-level content instead.</p></div>
+</div></blockquote><blockquote><div class="comment">
+	<div class="comment-metadata">
+		<span class="comment-author"><strong>author-one</strong></span> · <span class="comment-date">2026-01-15</span>
+	</div>
+	<div class="comment-content"><p dir="auto">Posted a follow-up commit to address the review comments.</p>
+              <ul dir="auto">
+                <li>Preserve linked text when stripping the image</li>
+                <li>Check for block-level content instead of early return</li>
+              </ul></div>
+</div></blockquote>
+				</div>
+			
+		</article>

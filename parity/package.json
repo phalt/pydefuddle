@@ -1,0 +1,10 @@
+{
+	"name": "pydefuddle-parity",
+	"private": true,
+	"type": "module",
+	"description": "The upstream Defuddle release that pydefuddle is checked against.",
+	"dependencies": {
+		"defuddle": "0.19.13",
+		"jsdom": "24.1.3"
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Comment by testuser: This is the main comment text that should be extra...",
+  "author": "testuser",
+  "published": "2025-06-15",
+  "description": "Comment by testuser on Hacker News",
+  "image": "",
+  "favicon": "https://news.ycombinator.com/favicon.ico",
+  "domain": "news.ycombinator.com",
+  "language": "en",
+  "site": "Hacker News",
+  "wordCount": 31,
+  "extractorType": "hackernews"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Test Post",
+  "author": "poster_user",
+  "published": "2025-01-15T10:30:00Z",
+  "description": "This is the post body with some content.",
+  "image": "",
+  "favicon": "https://old.reddit.com/favicon.ico",
+  "domain": "old.reddit.com",
+  "language": "",
+  "site": "r/test",
+  "wordCount": 70,
+  "extractorType": "reddit"
+}

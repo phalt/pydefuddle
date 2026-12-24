@@ -1,0 +1,13 @@
+{
+  "title": "Test User (@testuser)",
+  "author": "Test User",
+  "published": "",
+  "description": "Sample note text for testing the Substack extractor.",
+  "image": "https://example.com/image/full-res.jpg",
+  "favicon": "https://substack.com/favicon.ico",
+  "domain": "substack.com",
+  "language": "en",
+  "site": "Substack",
+  "wordCount": 19,
+  "extractorType": "substack"
+}

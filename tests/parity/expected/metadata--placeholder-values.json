@@ -1,0 +1,12 @@
+{
+  "title": "Placeholder Fallbacks",
+  "author": "",
+  "published": "2026-03-15T10:00:00+00:00",
+  "description": "A post demonstrating that defuddle falls back past placeholder metadata values.",
+  "image": "",
+  "favicon": "https://blog.example.com/favicon.ico",
+  "domain": "blog.example.com",
+  "language": "en",
+  "site": "Example Blog",
+  "wordCount": 61
+}

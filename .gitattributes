@@ -1,0 +1,3 @@
+tests/parity/fixtures/** -text linguist-vendored
+tests/parity/expected/** -text linguist-generated
+pydefuddle/data/** linguist-generated

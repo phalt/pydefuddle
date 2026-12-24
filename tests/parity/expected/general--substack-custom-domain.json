@@ -1,0 +1,12 @@
+{
+  "title": "Test Article",
+  "author": "Test Author",
+  "published": "2025-06-15T10:00:00+00:00",
+  "description": "A test article on a custom domain newsletter.",
+  "image": "",
+  "favicon": "https://www.example-newsletter.com/favicon.ico",
+  "domain": "example-newsletter.com",
+  "language": "en",
+  "site": "Example Newsletter",
+  "wordCount": 158
+}
