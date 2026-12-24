@@ -1,6 +1,7 @@
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
+import httpx
 import pytest
 from click.testing import CliRunner
 
@@ -74,3 +75,10 @@ class TestFetchCommand:
         with patch("pydefuddle.cli.httpx.get", side_effect=httpx.HTTPError("Connection failed")):
             result = runner.invoke(cli, ["fetch", "https://example.com"])
             assert result.exit_code == 1
+
+
+def test_fetch_reports_http_errors(runner):
+    with patch("pydefuddle.cli.httpx.get", side_effect=httpx.ConnectError("no route")):
+        result = runner.invoke(cli, ["fetch", "https://example.com"])
+    assert result.exit_code == 1
+    assert "no route" in result.stderr

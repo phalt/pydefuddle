@@ -1,5 +1,7 @@
 from pathlib import Path
 
+import pytest
+
 from pydefuddle import Defuddle, DefuddleOptions, defuddle
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -173,3 +175,17 @@ class TestMinimalHtml:
         html = "<html><body><div><p>Some content here that is meaningful.</p></div></body></html>"
         result = defuddle(html)
         assert result.content
+
+
+@pytest.mark.parametrize(
+    ("html", "expected"),
+    [
+        ('<span data-tex="x^2">f</span>', "a f b"),
+        ('<span class="mwe-math-element"><img alt="x^2" src="/q.png"></span>', "a ![x^2](https://e.com/q.png) b"),
+        ('<span data-tex="x^2">f</span> <math><mi>y</mi></math>', "a $y$ b"),
+    ],
+)
+def test_math_wrappers_are_kept_unless_the_page_has_math_markup(html: str, expected: str):
+    text = "The quick brown fox jumps over the lazy dog. " * 20
+    result = defuddle(f"<article><p>{text}</p><p>a {html} b</p><p>{text}</p></article>", url="https://e.com/")
+    assert result.markdown.split("\n\n")[1] == expected

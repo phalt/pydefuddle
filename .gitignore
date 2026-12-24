@@ -66,3 +66,6 @@ site/
 .env.*
 !.env.example
 .coverage
+
+# Node
+node_modules/

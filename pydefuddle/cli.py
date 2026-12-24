@@ -9,6 +9,7 @@ from rich.markdown import Markdown as RichMarkdown
 from pydefuddle import defuddle
 
 console = Console()
+error_console = Console(stderr=True)
 
 
 @click.group()
@@ -39,7 +40,7 @@ def fetch(url: str, no_clipboard: bool, output: str | None, no_markdown: bool, d
         )
         response.raise_for_status()
     except httpx.HTTPError as e:
-        console.print(f"[red]Error fetching URL:[/red] {e}", err=True)
+        error_console.print(f"[red]Error fetching URL:[/red] {e}")
         sys.exit(1)
 
     html = response.text

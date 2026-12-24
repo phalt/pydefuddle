@@ -1,273 +1,48 @@
-import re
+"""Upstream's constants, loaded from ``data/constants.json``.
 
-# Semantic elements that are candidates for main content
-ENTRY_POINT_ELEMENTS = ["main", "article", "[role='main']", "[role='article']"]
+``make sync-upstream`` regenerates the JSON file from the pinned upstream release. Don't edit it.
+"""
 
-# Block-level HTML elements
-BLOCK_ELEMENTS = {
-    "address",
-    "article",
-    "aside",
-    "blockquote",
-    "canvas",
-    "dd",
-    "div",
-    "dl",
-    "dt",
-    "fieldset",
-    "figcaption",
-    "figure",
-    "footer",
-    "form",
-    "h1",
-    "h2",
-    "h3",
-    "h4",
-    "h5",
-    "h6",
-    "header",
-    "hr",
-    "li",
-    "main",
-    "nav",
-    "noscript",
-    "ol",
-    "p",
-    "pre",
-    "section",
-    "table",
-    "tfoot",
-    "thead",
-    "tr",
-    "ul",
-}
+import json
+from importlib.resources import files
+from typing import Any
 
-# CSS selectors for elements that should always be removed
-EXACT_SELECTORS = [
-    "script",
-    "style",
-    "noscript",
-    "link[rel='stylesheet']",
-    "link[rel='preload']",
-    "link[rel='prefetch']",
-    # Navigation
-    "nav",
-    "[role='navigation']",
-    "[role='banner']",
-    "[role='contentinfo']",
-    "[role='complementary']",
-    # Standard structural noise
-    "header",
-    "footer",
-    "aside",
-    # Ads
-    "[class*='ad-wrapper']",
-    "[data-ad-wrapper]",
-    "[data-ad-slot]",
-    "[data-ad-unit]",
-    ".ad",
-    "#ad",
-    ".ads",
-    "#ads",
-    ".adsbygoogle",
-    "[class*='google-ad']",
-    "[id*='google-ad']",
-    # Social / sharing
-    "[class*='share-buttons']",
-    "[class*='sharing']",
-    "[class*='social-links']",
-    "[class*='social-share']",
-    # Comments
-    "#comments",
-    ".comments",
-    "[id='comments-section']",
-    "[class='comments-section']",
-    # Cookie / consent
-    "[class*='cookie-notice']",
-    "[class*='cookie-consent']",
-    "[class*='gdpr']",
-    "[id*='cookie-notice']",
-    "[id*='cookie-consent']",
-    "[id*='gdpr']",
-    # Newsletter / subscribe
-    "[class*='newsletter-signup']",
-    "[class*='email-signup']",
-    "[class*='subscribe-form']",
-    # Paywalls
-    "[class*='paywall']",
-    "[id*='paywall']",
-    "[class*='metered-content']",
-    # Related / recommended
-    "[class*='related-posts']",
-    "[class*='recommended-articles']",
-    "[class*='you-may-also']",
-    # Popups / modals
-    "[class*='modal']",
-    "[class*='popup']",
-    "[role='dialog']",
-    # Print / skip links
-    "[class*='skip-link']",
-    "[class*='print-only']",
-]
+from pydefuddle._js import js_re
 
-# Regex patterns matched against class and id attributes
-# If any match, the element is a candidate for removal
-PARTIAL_SELECTORS: list[re.Pattern] = [
-    re.compile(r"\badvert(isement)?\b", re.I),
-    re.compile(r"\bad[-_]", re.I),
-    re.compile(r"\bsidebar\b", re.I),
-    re.compile(r"\bcomments?\b", re.I),
-    re.compile(r"\bpaywall\b", re.I),
-    re.compile(r"\bmodal\b", re.I),
-    re.compile(r"\bpopup\b", re.I),
-    re.compile(r"\bcookie\b", re.I),
-    re.compile(r"\bconsent\b", re.I),
-    re.compile(r"\bnewsletter\b", re.I),
-    re.compile(r"\bsubscribe\b", re.I),
-    re.compile(r"\brelated\b", re.I),
-    re.compile(r"\brecommended\b", re.I),
-    re.compile(r"\bsocial[-_]", re.I),
-    re.compile(r"\bshare[-_]", re.I),
-    re.compile(r"\bwidget\b", re.I),
-    re.compile(r"\bfooter\b", re.I),
-    re.compile(r"\bcopyright\b", re.I),
-    re.compile(r"\bpromo\b", re.I),
-    re.compile(r"\bbanner\b", re.I),
-    re.compile(r"\boverlay\b", re.I),
-    re.compile(r"\bsponsored\b", re.I),
-    re.compile(r"\baffiliate\b", re.I),
-    re.compile(r"\btracking\b", re.I),
-]
 
-# Class/id fragments that indicate content-rich elements (boost score)
-CONTENT_INDICATORS = [
-    "article",
-    "post",
-    "entry",
-    "content",
-    "main",
-    "body",
-    "text",
-    "story",
-    "blog",
-    "prose",
-    "editorial",
-]
+def _decode(value: Any) -> Any:
+    if isinstance(value, dict):
+        if value.keys() == {"set"}:
+            return frozenset(value["set"])
+        if value.keys() == {"regex", "flags"}:
+            return js_re(value["regex"], value["flags"])
+    return value
 
-# Class/id fragments that indicate non-content (penalise score)
-NON_CONTENT_INDICATORS = [
-    "nav",
-    "sidebar",
-    "footer",
-    "header",
-    "menu",
-    "widget",
-    "ad",
-    "comment",
-    "social",
-    "share",
-    "related",
-    "recommended",
-    "promo",
-    "banner",
-    "newsletter",
-    "subscribe",
-]
 
-# Minimum image dimension to keep (pixels)
-MIN_IMAGE_DIMENSION = 33
+_RAW = json.loads((files("pydefuddle") / "data" / "constants.json").read_text(encoding="utf-8"))
+_C = {name: _decode(value) for name, value in _RAW.items()}
 
-# Minimum word count before retry logic kicks in
-MIN_WORD_COUNT = 200
-
-# Programming languages for code block detection (subset of defuddle's 90+)
-CODE_LANGUAGES = {
-    "python",
-    "javascript",
-    "typescript",
-    "java",
-    "c",
-    "cpp",
-    "csharp",
-    "go",
-    "rust",
-    "ruby",
-    "php",
-    "swift",
-    "kotlin",
-    "scala",
-    "r",
-    "shell",
-    "bash",
-    "sh",
-    "zsh",
-    "fish",
-    "powershell",
-    "ps1",
-    "html",
-    "css",
-    "scss",
-    "sass",
-    "less",
-    "sql",
-    "mysql",
-    "postgresql",
-    "sqlite",
-    "json",
-    "yaml",
-    "toml",
-    "xml",
-    "markdown",
-    "dockerfile",
-    "makefile",
-    "nginx",
-    "apache",
-    "lua",
-    "perl",
-    "haskell",
-    "elixir",
-    "erlang",
-    "clojure",
-    "julia",
-    "matlab",
-    "fortran",
-    "cobol",
-    "assembly",
-    "graphql",
-    "protobuf",
-}
-
-# Allowed HTML attributes in cleaned output
-ALLOWED_ATTRIBUTES = {
-    "href",
-    "src",
-    "srcset",
-    "alt",
-    "title",
-    "width",
-    "height",
-    "id",
-    "class",
-    "lang",
-    "dir",
-    "colspan",
-    "rowspan",
-    "data-lang",
-    "data-language",
-    "type",
-    "start",
-}
-
-# Patterns that suggest content is actually metadata/boilerplate near article edges
-TRAILING_CONTENT_PATTERNS = [
-    re.compile(r"^\s*this article (originally )?appeared", re.I),
-    re.compile(r"^\s*originally published", re.I),
-    re.compile(r"^\s*copyright ©", re.I),
-    re.compile(r"^\s*all rights reserved", re.I),
-    re.compile(r"^\s*leave a (comment|reply)", re.I),
-    re.compile(r"^\s*\d+\s+(likes?|comments?|shares?|views?)\s*$", re.I),
-    re.compile(r"^\s*subscribe\b", re.I),
-    re.compile(r"^\s*sign up\b", re.I),
-    re.compile(r"^\s*follow us\b", re.I),
-    re.compile(r"^\s*share this\b", re.I),
-]
+ENTRY_POINT_ELEMENTS: list[str] = _C["ENTRY_POINT_ELEMENTS"]
+BLOCK_ELEMENTS_SELECTOR: str = _C["BLOCK_ELEMENTS_SELECTOR"]
+BLOCK_ELEMENTS_SET: frozenset[str] = _C["BLOCK_ELEMENTS_SET"]
+BLOCK_LEVEL_ELEMENTS: frozenset[str] = _C["BLOCK_LEVEL_ELEMENTS"]
+PRESERVE_ELEMENTS: frozenset[str] = _C["PRESERVE_ELEMENTS"]
+INLINE_ELEMENTS: frozenset[str] = _C["INLINE_ELEMENTS"]
+CONTENT_ELEMENT_SELECTOR: str = _C["CONTENT_ELEMENT_SELECTOR"]
+HIDDEN_EXACT_SELECTOR: str = _C["HIDDEN_EXACT_SELECTOR"]
+HIDDEN_EXACT_SKIP_SELECTOR: str = _C["HIDDEN_EXACT_SKIP_SELECTOR"]
+EXACT_SELECTORS_JOINED: str = _C["EXACT_SELECTORS_JOINED"]
+TEST_ATTRIBUTES_SELECTOR: str = _C["TEST_ATTRIBUTES_SELECTOR"]
+PARTIAL_SELECTORS: list[str] = _C["PARTIAL_SELECTORS"]
+PARTIAL_SELECTORS_REGEX = js_re("|".join(PARTIAL_SELECTORS), "i")
+PARTIAL_SELECTORS_ANCHORED_REGEX = js_re(f"^(?:{'|'.join(PARTIAL_SELECTORS)})$", "i")
+FOOTNOTE_INLINE_REFERENCES: str = _C["FOOTNOTE_INLINE_REFERENCES"]
+FOOTNOTE_LIST_SELECTORS: str = _C["FOOTNOTE_LIST_SELECTORS"]
+ALLOWED_EMPTY_ELEMENTS: frozenset[str] = _C["ALLOWED_EMPTY_ELEMENTS"]
+ALLOWED_ATTRIBUTES: frozenset[str] = _C["ALLOWED_ATTRIBUTES"]
+ALLOWED_ATTRIBUTES_DEBUG: frozenset[str] = _C["ALLOWED_ATTRIBUTES_DEBUG"]
+TAILWIND_COLORS: dict[str, dict[str, str]] = _C["TAILWIND_COLORS"]
+TAILWIND_SPECIAL: dict[str, str] = _C["TAILWIND_SPECIAL"]
+TW_COLOR_CLASS_RE = _C["TW_COLOR_CLASS_RE"]
+TW_SPECIAL_CLASS_RE = _C["TW_SPECIAL_CLASS_RE"]
+TW_ARBITRARY_RE = _C["TW_ARBITRARY_RE"]
