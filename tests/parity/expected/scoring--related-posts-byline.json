@@ -1,0 +1,27 @@
+{
+  "title": "Blog Post with Related Posts and Byline",
+  "author": "Acme Corp",
+  "published": "2026-03-04T17:48:21Z",
+  "description": "",
+  "image": "",
+  "favicon": "https://related-posts-byline/favicon.ico",
+  "domain": "related-posts-byline",
+  "language": "",
+  "site": "Acme Corp",
+  "wordCount": 235,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Acme Corp"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-03-04T17:48:21Z"
+    }
+  ]
+}

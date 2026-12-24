@@ -1,0 +1,6 @@
+<article>  <p> This guide shows how to read the object the parser returns. The parser takes a document, finds the main content, removes clutter such as navigation and sidebars, and returns the cleaned content. </p> <pre><code>// Parse the current document and read the metadata the parser found on the page
+const result = parser.parse();
+console.log(result.author);
+menu.share(result.url);</code></pre> <p> The result carries the title, the author, the publication date and the content. Each property is a plain string, so it can be logged or stored without further conversion. </p> <pre><code>Written by
+Share
+12 Likes</code></pre> <p><code>3 Comments</code></p> <p>That is the whole result.</p> </article>

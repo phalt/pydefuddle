@@ -1,11 +1,14 @@
-from pydefuddle.defuddle import Defuddle
-from pydefuddle.types import DefuddleOptions, DefuddleResult
+from pydefuddle.defuddle import Defuddle, defuddle, defuddle_async
+from pydefuddle.markdown import html_to_markdown
+from pydefuddle.types import DebugRemoval, DefuddleOptions, DefuddleResult, MetaTagItem
 
-
-def defuddle(html: str, url: str = "", **kwargs) -> DefuddleResult:
-    """Convenience wrapper: extract and clean content from an HTML string."""
-    options = DefuddleOptions(**kwargs)
-    return Defuddle(html, url=url, options=options).parse()
-
-
-__all__ = ["Defuddle", "DefuddleOptions", "DefuddleResult", "defuddle"]
+__all__ = [
+    "DebugRemoval",
+    "Defuddle",
+    "DefuddleOptions",
+    "DefuddleResult",
+    "MetaTagItem",
+    "defuddle",
+    "defuddle_async",
+    "html_to_markdown",
+]

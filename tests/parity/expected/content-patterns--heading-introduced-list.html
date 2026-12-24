@@ -1,0 +1,4 @@
+<article> <h2>sample-plugin</h2> <p>A fast and flexible plugin for editing configuration files.</p> <h2>Features</h2> <ul dir="auto"> <li>Written in <code>Lua</code></li> <li>Asynchronous execution</li> <li>Buffer locking</li> <li>Opt-in default configurations</li> <li>Conditional formatting</li> <li>Before/after hooks</li> </ul> <h2>Install</h2> <p>Use your preferred package manager:</p> <pre><code>use 'user/sample-plugin'</code></pre> <h2>Configuration</h2> <p>The plugin can be configured by passing a table to the setup function. Below is an example with the default values.</p> <pre><code>require('sample-plugin').setup({
+  logging = true,
+  filetype = {},
+})</code></pre> <h2>Usage</h2> <p>The plugin provides a single command to format the current buffer. Run it manually or bind it to a key.</p> </article>

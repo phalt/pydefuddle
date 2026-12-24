@@ -1,0 +1,32 @@
+{
+  "title": "معرفی Bases در Obsidian",
+  "author": "Obsidian",
+  "published": "",
+  "description": "آشنایی با افزونه Bases برای ایجاد نمای پایگاه‌داده از یادداشت‌ها",
+  "image": "",
+  "favicon": "https://farsi-zwnj/favicon.ico",
+  "domain": "farsi-zwnj",
+  "language": "fa",
+  "site": "Obsidian",
+  "wordCount": 105,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "آشنایی با افزونه Bases برای ایجاد نمای پایگاه‌داده از یادداشت‌ها"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "Obsidian"
+    }
+  ]
+}

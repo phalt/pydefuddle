@@ -1,0 +1,27 @@
+{
+  "title": "Personal style guide",
+  "author": "Jane Doe",
+  "published": "",
+  "description": "A guide to personal style choices.",
+  "image": "",
+  "favicon": "https://content-patterns--content-list-with-internal-links/favicon.ico",
+  "domain": "content-patterns--content-list-with-internal-links",
+  "language": "en",
+  "site": "Example Blog",
+  "wordCount": 130,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "A guide to personal style choices."
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Doe"
+    }
+  ]
+}

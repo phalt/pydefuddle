@@ -1,0 +1,22 @@
+{
+  "title": "Apartments for Sale | Updated 2025",
+  "author": "",
+  "published": "",
+  "description": "List of premium apartments currently for sale.",
+  "image": "",
+  "favicon": "https://example.com/favicon.ico",
+  "domain": "example.com",
+  "language": "vi",
+  "site": "example.com",
+  "wordCount": 538,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "List of premium apartments currently for sale."
+    }
+  ]
+}

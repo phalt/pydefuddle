@@ -1,0 +1,316 @@
+{
+  "title": "Defuddle on Cloudflare Workers · Issue #56",
+  "author": "jmorrell",
+  "published": "2025-05-25T20:35:48.000Z",
+  "description": "Example repo here: https://github.com/jmorrell/defuddle-cloudflare-example I was looking forward to ditching my tenuous readbilityjs fork in my workers project. Defuddle ultimately does run to completion, but I ran into a couple of issue...",
+  "image": "https://opengraph.githubassets.com/0e02d1d5d635552a66587cdd18495678a7a64487b7352f56f63045840fb6dd61/kepano/defuddle/issues/56",
+  "favicon": "https://github.githubassets.com/favicons/favicon-dark.svg",
+  "domain": "github.com-issue-56",
+  "language": "en",
+  "site": "GitHub",
+  "wordCount": 247,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "DiscussionForumPosting",
+      "headline": "Defuddle on Cloudflare Workers",
+      "articleBody": "Example repo here: https://github.com/jmorrell/defuddle-cloudflare-example\n\nI was looking forward to ditching my tenuous `readbilityjs` fork in my workers project. Defuddle ultimately does run to completion, but I ran into a couple of issues. Supporting this environment fully is likely challenging since `JSDOM` does not work within the Worker environment. I suspect the same will be true of the deno and bun runtimes.\n\nI was able to work around this by using the browser version along with [linkedom](https://github.com/WebReflection/linkedom), however this is not an exact replacement for JSDOM and doesn't implement all the CSS functionality.\n\nSince defuddle relies on these style heuristics, **I'm not sure there is a great path to supporting the full functionality in this environment**, but I wanted to open an issue for discussion and to document these issues for anyone else who might hit this.\n\nWhen running I get two errors:\n\n```\nDefuddle: Error evaluating media queries: TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))\n```\n\nThis is due to linkedom not implementing `doc.styleSheets`: https://github.com/kepano/defuddle/blob/cb4291db0f24cac0d0674d9e35fc0089338da2da/src/defuddle.ts#L213\n\nThis could be silenced by falling back to `[]` if `doc.styleSheets` isn't present, however that may not be the desired behavior.\n\n```ts\nconst sheets = Array.from(doc.styleSheets ?? [])\n```\n\nThe second issue is due to `getComputedStyle` not being supported by linkedom.\n\n```\nDefuddle Error processing document: TypeError: e3.getComputedStyle is not a function\n```\n\nIf you feel like there's nothing to do, or supporting Workers is out-of-scope for the project, feel free to close the issue",
+      "author": {
+        "url": "https://github.com/jmorrell",
+        "@type": "Person",
+        "name": "jmorrell"
+      },
+      "datePublished": "2025-05-25T20:35:48.000Z",
+      "interactionStatistic": {
+        "@type": "InteractionCounter",
+        "interactionType": "https://schema.org/CommentAction",
+        "userInteractionCount": 6
+      },
+      "url": "https://github.com/56/defuddle/issues/56"
+    }
+  ],
+  "metaTags": [
+    {
+      "name": "route-pattern",
+      "property": null,
+      "content": "/_view_fragments/issues/show/:user_id/:repository/:id/issue_layout(.:format)"
+    },
+    {
+      "name": "route-controller",
+      "property": null,
+      "content": "voltron_issues_fragments"
+    },
+    {
+      "name": "route-action",
+      "property": null,
+      "content": "issue_layout"
+    },
+    {
+      "name": "fetch-nonce",
+      "property": null,
+      "content": "v2:37b8b2bb-645c-703a-f367-42e9d1bc97b7"
+    },
+    {
+      "name": "current-catalog-service-hash",
+      "property": null,
+      "content": "81bb79d38c15960b92d99bca9288a9108c7a47b18f2423d0f6438c5b7bcd2114"
+    },
+    {
+      "name": "request-id",
+      "property": null,
+      "content": "CB43:273DD6:56D88:59B21:687D2C4D"
+    },
+    {
+      "name": "html-safe-nonce",
+      "property": null,
+      "content": "9e7249d469bd08a9d719be9f68ddb774a9ab33377f0a6901a4bbd2886decfcc0"
+    },
+    {
+      "name": "visitor-payload",
+      "property": null,
+      "content": "eyJyZWZlcnJlciI6IiIsInJlcXVlc3RfaWQiOiJDQjQzOjI3M0RENjo1NkQ4ODo1OUIyMTo2ODdEMkM0RCIsInZpc2l0b3JfaWQiOiIxNDA1OTMxNjE3MzgxMDY3ODUzIiwicmVnaW9uX2VkZ2UiOiJmcmEiLCJyZWdpb25fcmVuZGVyIjoiZnJhIn0="
+    },
+    {
+      "name": "visitor-hmac",
+      "property": null,
+      "content": "e3a22bcbd9c62f18dad1e5227ece07d633629435e5ca7c0074340667b5975d84"
+    },
+    {
+      "name": "hovercard-subject-tag",
+      "property": null,
+      "content": "issue:3089558116"
+    },
+    {
+      "name": "github-keyboard-shortcuts",
+      "property": null,
+      "content": "repository,issues,copilot"
+    },
+    {
+      "name": "google-site-verification",
+      "property": null,
+      "content": "Apib7-x98H0j5cPqHWwSMm6dNU4GmODRoqxLiDzdx9I"
+    },
+    {
+      "name": "octolytics-url",
+      "property": null,
+      "content": "https://collector.github.com/github/collect"
+    },
+    {
+      "name": "analytics-location",
+      "property": null,
+      "content": "/<user-name>/<repo-name>/voltron/issues_fragments/issue_layout"
+    },
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Example repo here: https://github.com/jmorrell/defuddle-cloudflare-example I was looking forward to ditching my tenuous readbilityjs fork in my workers project. Defuddle ultimately does run to completion, but I ran into a couple of issue..."
+    },
+    {
+      "name": null,
+      "property": "fb:app_id",
+      "content": "1401488693436528"
+    },
+    {
+      "name": "apple-itunes-app",
+      "property": null,
+      "content": "app-id=1477376905, app-argument=https://github.com/_view_fragments/issues/show/kepano/defuddle/56/issue_layout"
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://opengraph.githubassets.com/0e02d1d5d635552a66587cdd18495678a7a64487b7352f56f63045840fb6dd61/kepano/defuddle/issues/56"
+    },
+    {
+      "name": "twitter:site",
+      "property": null,
+      "content": "@github"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "Defuddle on Cloudflare Workers · Issue #56 · kepano/defuddle"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "Example repo here: https://github.com/jmorrell/defuddle-cloudflare-example I was looking forward to ditching my tenuous readbilityjs fork in my workers project. Defuddle ultimately does run to comp..."
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://opengraph.githubassets.com/0e02d1d5d635552a66587cdd18495678a7a64487b7352f56f63045840fb6dd61/kepano/defuddle/issues/56"
+    },
+    {
+      "name": null,
+      "property": "og:image:alt",
+      "content": "Example repo here: https://github.com/jmorrell/defuddle-cloudflare-example I was looking forward to ditching my tenuous readbilityjs fork in my workers project. Defuddle ultimately does run to comp..."
+    },
+    {
+      "name": null,
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": null,
+      "property": "og:image:height",
+      "content": "600"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "GitHub"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "object"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Defuddle on Cloudflare Workers · Issue #56 · kepano/defuddle"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://github.com/kepano/defuddle/issues/56"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "Example repo here: https://github.com/jmorrell/defuddle-cloudflare-example I was looking forward to ditching my tenuous readbilityjs fork in my workers project. Defuddle ultimately does run to comp..."
+    },
+    {
+      "name": null,
+      "property": "og:author:username",
+      "content": "jmorrell"
+    },
+    {
+      "name": "hostname",
+      "property": null,
+      "content": "github.com"
+    },
+    {
+      "name": "expected-hostname",
+      "property": null,
+      "content": "github.com"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "a10164239a746d51677dd7864bd8a936f1617b21c72f47e9d647f2c061013122"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "352e51c42d5f5727a7c545752bf34d1f83f40219e7036c6959817149a51651bc"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "db5407b34ed7dd78a10c3ffb9090ce21da82a95b43668b04d1de30e3d8a51dde"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "94f5de206406773bbf4cb7d075bea8be0e6e953d36f462380a86b5c178c4c7ca"
+    },
+    {
+      "name": "turbo-cache-control",
+      "property": null,
+      "content": "no-preview"
+    },
+    {
+      "name": "go-import",
+      "property": null,
+      "content": "github.com/kepano/defuddle git https://github.com/kepano/defuddle.git"
+    },
+    {
+      "name": "octolytics-dimension-user_id",
+      "property": null,
+      "content": "10565871"
+    },
+    {
+      "name": "octolytics-dimension-user_login",
+      "property": null,
+      "content": "kepano"
+    },
+    {
+      "name": "octolytics-dimension-repository_id",
+      "property": null,
+      "content": "940076402"
+    },
+    {
+      "name": "octolytics-dimension-repository_nwo",
+      "property": null,
+      "content": "kepano/defuddle"
+    },
+    {
+      "name": "octolytics-dimension-repository_public",
+      "property": null,
+      "content": "true"
+    },
+    {
+      "name": "octolytics-dimension-repository_is_fork",
+      "property": null,
+      "content": "false"
+    },
+    {
+      "name": "octolytics-dimension-repository_network_root_id",
+      "property": null,
+      "content": "940076402"
+    },
+    {
+      "name": "octolytics-dimension-repository_network_root_nwo",
+      "property": null,
+      "content": "kepano/defuddle"
+    },
+    {
+      "name": "turbo-body-classes",
+      "property": null,
+      "content": "logged-out env-production page-responsive"
+    },
+    {
+      "name": "browser-stats-url",
+      "property": null,
+      "content": "https://api.github.com/_private/browser/stats"
+    },
+    {
+      "name": "browser-errors-url",
+      "property": null,
+      "content": "https://api.github.com/_private/browser/errors"
+    },
+    {
+      "name": "release",
+      "property": null,
+      "content": "af8b8db961ba78e3d23e4b92e239c190ef136f06"
+    },
+    {
+      "name": "ui-target",
+      "property": null,
+      "content": "full"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#1e2327"
+    },
+    {
+      "name": "color-scheme",
+      "property": null,
+      "content": "light dark"
+    }
+  ]
+}

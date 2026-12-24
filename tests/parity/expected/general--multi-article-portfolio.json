@@ -1,0 +1,22 @@
+{
+  "title": "Jane Smith",
+  "author": "",
+  "published": "",
+  "description": "Researcher and developer portfolio",
+  "image": "",
+  "favicon": "https://multi-article-portfolio/favicon.ico",
+  "domain": "multi-article-portfolio",
+  "language": "",
+  "site": "Portfolio",
+  "wordCount": 205,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Researcher and developer portfolio"
+    }
+  ]
+}

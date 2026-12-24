@@ -1,0 +1,32 @@
+{
+  "title": "Example Article",
+  "author": "Jane Doe",
+  "published": "2026-04-07T00:00:00+00:00",
+  "description": "",
+  "image": "",
+  "favicon": "https://rel-author-in-bio-container/favicon.ico",
+  "domain": "rel-author-in-bio-container",
+  "language": "",
+  "site": "example.com",
+  "wordCount": 112,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "twitter:site",
+      "property": null,
+      "content": "@examplesite"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "example.com"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Example Article"
+    }
+  ]
+}

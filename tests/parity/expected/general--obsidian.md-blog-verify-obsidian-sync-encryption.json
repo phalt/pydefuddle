@@ -1,0 +1,92 @@
+{
+  "title": "How to verify Obsidian Sync's end-to-end encryption",
+  "author": "Licat",
+  "published": "2023-06-05T00:00:00+00:00",
+  "description": "How can you be sure that your data is end-to-end encrypted? In this guide, we provide step-by-step instructions to trustlessly verify the end-to-end encryption of your data using Obsidian Sync.",
+  "image": "https://obsidian.md/images/banner.png",
+  "favicon": "/favicon.ico",
+  "domain": "obsidian.md-blog-verify-obsidian-sync-encryption",
+  "language": "en",
+  "site": "Obsidian",
+  "wordCount": 789,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "How can you be sure that your data is end-to-end encrypted? In this guide, we provide step-by-step instructions to trustlessly verify the end-to-end encryption of your data using Obsidian Sync."
+    },
+    {
+      "name": "copyright",
+      "property": null,
+      "content": "Obsidian"
+    },
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Obsidian"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "How to verify Obsidian Sync's end-to-end encryption"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "How can you be sure that your data is end-to-end encrypted? In this guide, we provide step-by-step instructions to trustlessly verify the end-to-end encryption of your data using Obsidian Sync."
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://obsidian.md/images/banner.png"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "How to verify Obsidian Sync's end-to-end encryption"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "How can you be sure that your data is end-to-end encrypted? In this guide, we provide step-by-step instructions to trustlessly verify the end-to-end encryption of your data using Obsidian Sync."
+    },
+    {
+      "name": "twitter:site",
+      "property": null,
+      "content": "@obsdmd"
+    },
+    {
+      "name": "twitter:domain",
+      "property": null,
+      "content": "obsidian.md"
+    },
+    {
+      "name": "twitter:creator",
+      "property": null,
+      "content": "@obsdmd"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://obsidian.md/images/banner.png"
+    }
+  ]
+}

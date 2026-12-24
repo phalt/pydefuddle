@@ -1,0 +1,32 @@
+{
+  "title": "#TidyTuesday 2026 week 12",
+  "author": "",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://viz.example.com/favicon.ico",
+  "domain": "viz.example.com",
+  "language": "en",
+  "site": "viz.example.com",
+  "wordCount": 40,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "#TidyTuesday 2026 week 12"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "#TidyTuesday 2026 week 12"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "#author.fullName"
+    }
+  ]
+}

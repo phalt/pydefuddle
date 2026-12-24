@@ -1,0 +1,9 @@
+<article>  <p>A code example can use explicit line breaks without a preformatted wrapper.</p> <p><pre><code>agent = Agent(
+    model="example",
+    tools=[search_tool]
+)
+result = agent.run(query)</code></pre></p> <p>Highlighted code should keep its language, indentation, and empty lines.</p> <p><pre><code data-lang="python" class="language-python">if ready:
+    run()
+
+finish()</code></pre></p> <p>Existing preformatted code still works.</p> <pre><code>first()
+second()</code></pre> <p>Ordinary inline code such as <code>agent.run(query)</code> stays in its sentence.</p> </article>

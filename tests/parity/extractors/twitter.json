@@ -1,0 +1,479 @@
+[
+ {
+  "name": "post-heading-above-a-section",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div aria-label=\"Timeline: Conversation\"><div><h2>Post</h2></div><section><div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1002\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A follow-up in the same thread.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/otherperson\"><span>Other Person</span></a>\n  <a href=\"/otherperson\"><span>@otherperson</span></a>\n  <a href=\"/otherperson/status/1003\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A reply from someone else.</div>\n \n</article></div></div></section></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "Durable formats outlast the apps that read them.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 25,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.</p>\n<hr>\n<p>A follow-up in the same thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"twitter comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Other Person @otherperson</strong></span> · <a href=\"https://x.com/otherperson/status/1003\" class=\"comment-link\">2026-01-02</a>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply from someone else.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.\n\n---\n\nA follow-up in the same thread.\n\n---\n\n## Comments\n\n> **Other Person @otherperson** · [2026-01-02](https://x.com/otherperson/status/1003)\n> \n> A reply from someone else.",
+   "requests": []
+  }
+ },
+ {
+  "name": "trailing-discover-more-section",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div aria-label=\"Timeline: Conversation\"><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1002\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A follow-up in the same thread.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/otherperson\"><span>Other Person</span></a>\n  <a href=\"/otherperson\"><span>@otherperson</span></a>\n  <a href=\"/otherperson/status/1003\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A reply from someone else.</div>\n \n</article></div><div><section><h2>Discover more</h2><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/unrelated\"><span>Unrelated Account</span></a>\n  <a href=\"/unrelated\"><span>@unrelated</span></a>\n  <a href=\"/unrelated/status/1005\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Promoted content past the boundary.</div>\n \n</article></div></section></div></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "Durable formats outlast the apps that read them.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 25,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.</p>\n<hr>\n<p>A follow-up in the same thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"twitter comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Other Person @otherperson</strong></span> · <a href=\"https://x.com/otherperson/status/1003\" class=\"comment-link\">2026-01-02</a>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply from someone else.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.\n\n---\n\nA follow-up in the same thread.\n\n---\n\n## Comments\n\n> **Other Person @otherperson** · [2026-01-02](https://x.com/otherperson/status/1003)\n> \n> A reply from someone else.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-boundary-section",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div aria-label=\"Timeline: Conversation\"><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1002\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A follow-up in the same thread.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/otherperson\"><span>Other Person</span></a>\n  <a href=\"/otherperson\"><span>@otherperson</span></a>\n  <a href=\"/otherperson/status/1003\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A reply from someone else.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1004\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">An answer to that reply.</div>\n \n</article></div></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "Durable formats outlast the apps that read them.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 35,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.</p>\n<hr>\n<p>A follow-up in the same thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"twitter comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Other Person @otherperson</strong></span> · <a href=\"https://x.com/otherperson/status/1003\" class=\"comment-link\">2026-01-02</a>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply from someone else.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Example Name @examplename</strong></span> · <a href=\"https://x.com/examplename/status/1004\" class=\"comment-link\">2026-01-02</a>\n\t</div>\n\t<div class=\"comment-content\"><p>An answer to that reply.</p></div>\n</div></blockquote></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.\n\n---\n\nA follow-up in the same thread.\n\n---\n\n## Comments\n\n> **Other Person @otherperson** · [2026-01-02](https://x.com/otherperson/status/1003)\n> \n> A reply from someone else.\n> \n> > **Example Name @examplename** · [2026-01-02](https://x.com/examplename/status/1004)\n> > \n> > An answer to that reply.",
+   "requests": []
+  }
+ },
+ {
+  "name": "reordered-name-block",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div aria-label=\"Timeline: Conversation\"><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them.</div>\n \n</article></div>\n<div data-testid=\"cellInnerDiv\">\n <article data-testid=\"tweet\">\n  <div data-testid=\"User-Name\">\n   <a href=\"/i/verified-badge\"><span>Verified</span></a>\n   <a href=\"/examplename\"><span>Example Name</span></a>\n   <span>@examplename</span>\n   <a href=\"/examplename/status/1006\"><time datetime=\"2026-01-02T05:04:05.000Z\">Jan 2</time></a>\n  </div>\n  <div data-testid=\"tweetText\">Second post in the thread.</div>\n </article>\n</div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/otherperson\"><span>Other Person</span></a>\n  <a href=\"/otherperson\"><span>@otherperson</span></a>\n  <a href=\"/otherperson/status/1003\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A reply from someone else.</div>\n \n</article></div></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "Durable formats outlast the apps that read them.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 24,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.</p>\n<hr>\n<p>Second post in the thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"twitter comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Other Person @otherperson</strong></span> · <a href=\"https://x.com/otherperson/status/1003\" class=\"comment-link\">2026-01-02</a>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply from someone else.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.\n\n---\n\nSecond post in the thread.\n\n---\n\n## Comments\n\n> **Other Person @otherperson** · [2026-01-02](https://x.com/otherperson/status/1003)\n> \n> A reply from someone else.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-replies",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div aria-label=\"Timeline: Conversation\"><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1002\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A follow-up in the same thread.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/otherperson\"><span>Other Person</span></a>\n  <a href=\"/otherperson\"><span>@otherperson</span></a>\n  <a href=\"/otherperson/status/1003\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A reply from someone else.</div>\n \n</article></div></div></body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "Durable formats outlast the apps that read them.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 14,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.</p>\n<hr>\n<p>A follow-up in the same thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.\n\n---\n\nA follow-up in the same thread.",
+   "requests": []
+  }
+ },
+ {
+  "name": "single-tweet-without-a-timeline",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div>\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A single tweet with no timeline.</div>\n \n</article></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "A single tweet with no timeline.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 6,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A single tweet with no timeline.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A single tweet with no timeline.",
+   "requests": []
+  }
+ },
+ {
+  "name": "quoted-post-and-media",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Look at this.</div>\n \n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/one.jpg?format=jpg&amp;name=small\" alt=\"A  photo   with spaces\"></div>\n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/two.jpg\" alt=\"\"></div>\n<img data-testid=\"tweet-image\" src=\"https://pbs.twimg.com/media/three.jpg&amp;name=small\" alt=\"Third\">\n<div data-testid=\"card.wrapper\">\n <a href=\"https://example.com/article\" aria-label=\"The card title&#10;example.com&#10;extra\"><span>example.com</span></a>\n</div>\n<div aria-labelledby=\"id__abc id__def\">\n <div data-testid=\"User-Name\"><span>Quoted Name</span><span>@quotedname</span></div>\n <div data-testid=\"tweetText\">The original quoted post.</div>\n <div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/quoted.jpg?name=small\" alt=\"Inside the quote\"></div>\n</div>\n</article></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "Look at this.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 13,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Look at this.</p>\n<img src=\"https://pbs.twimg.com/media/three.jpg&amp;name=large\" alt=\"Third\">\n<img src=\"https://pbs.twimg.com/media/one.jpg?format=jpg&amp;name=large\" alt=\"A photo with spaces\">\n<img src=\"https://pbs.twimg.com/media/three.jpg&amp;name=large\" alt=\"Third\">\n<p><a href=\"https://example.com/article\">The card title</a></p>\n<blockquote class=\"quoted-post\"><p><strong>Quoted Name @quotedname</strong></p><p>The original quoted post.</p>\n<img src=\"https://pbs.twimg.com/media/quoted.jpg?name=small\" alt=\"Inside the quote\"></blockquote>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Look at this.\n\n![Third](https://pbs.twimg.com/media/three.jpg&name=large) ![A photo with spaces](https://pbs.twimg.com/media/one.jpg?format=jpg&name=large) ![Third](https://pbs.twimg.com/media/three.jpg&name=large)\n\n[The card title](https://example.com/article)\n\n> **Quoted Name @quotedname**\n> \n> The original quoted post.\n> \n> ![Inside the quote](https://pbs.twimg.com/media/quoted.jpg?name=small)",
+   "requests": []
+  }
+ },
+ {
+  "name": "emoji-images",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1007\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Shipping <img src=\"https://abs-0.twimg.com/emoji/v2/svg/1f680.svg\" alt=\"🚀\"> today <img src=\"https://abs-0.twimg.com/emoji/v2/svg/1f604.svg\" alt=\"\"> and <a href=\"/other\">@other</a> helped</div>\n \n</article></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Shipping today and @other helped",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 6,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Shipping 🚀 today <img src=\"https://abs-0.twimg.com/emoji/v2/svg/1f604.svg\" alt=\"\"> and @other helped</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Shipping 🚀 today ![](https://abs-0.twimg.com/emoji/v2/svg/1f604.svg) and @other helped",
+   "requests": []
+  }
+ },
+ {
+  "name": "long-description",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1008\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. </div>\n \n</article></div></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 45,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16.",
+   "requests": []
+  }
+ },
+ {
+  "name": "reserved-profile-path",
+  "url": "https://x.com/i/status/1010",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body>\n<div data-testid=\"cellInnerDiv\">\n <article data-testid=\"tweet\">\n  <div data-testid=\"User-Name\"><a href=\"/i/status/1010\"><span>Example Name</span></a></div>\n  <div data-testid=\"tweetText\">A post whose only link is a reserved path.</div>\n </article>\n</div></body></html>",
+  "expected": {
+   "title": "Post by @ on X",
+   "author": "@",
+   "published": "",
+   "description": "A post whose only link is a reserved path.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 9,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post whose only link is a reserved path.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post whose only link is a reserved path.",
+   "requests": []
+  }
+ },
+ {
+  "name": "invalid-reply-timestamp",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div aria-label=\"Timeline: Conversation\"><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/examplename\"><span>Example Name</span></a>\n  <a href=\"/examplename\"><span>@examplename</span></a>\n  <a href=\"/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"/otherperson\"><span>Other Person</span></a>\n  <a href=\"/otherperson\"><span>@otherperson</span></a>\n  <a href=\"/otherperson/status/1009\"><time datetime=\"not a date\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A reply with a broken timestamp.</div>\n \n</article></div></div></body></html>",
+  "expected": {
+   "title": "Example Name on X",
+   "author": "",
+   "published": "2026-01-02T03:04:05.000Z",
+   "description": "",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "x.com",
+   "wordCount": 24,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<div aria-label=\"Timeline: Conversation\"><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"https://x.com/examplename\"><span>Example Name</span></a>\n  <a href=\"https://x.com/examplename\"><span>@examplename</span></a>\n  <a href=\"https://x.com/examplename/status/1001\"><time datetime=\"2026-01-02T03:04:05.000Z\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">Durable formats outlast the apps that read them.</div>\n \n</article></div><div data-testid=\"cellInnerDiv\">\n<article data-testid=\"tweet\">\n <div data-testid=\"User-Name\">\n  <a href=\"https://x.com/otherperson\"><span>Other Person</span></a>\n  <a href=\"https://x.com/otherperson\"><span>@otherperson</span></a>\n  <a href=\"https://x.com/otherperson/status/1009\"><time datetime=\"not a date\">Jan 2</time></a>\n </div>\n <div data-testid=\"tweetText\">A reply with a broken timestamp.</div>\n \n</article></div></div>",
+   "contentMarkdown": "[Example Name](https://x.com/examplename) [@examplename](https://x.com/examplename) [Jan 2](https://x.com/examplename/status/1001)\n\nDurable formats outlast the apps that read them.\n\n[Other Person](https://x.com/otherperson) [@otherperson](https://x.com/otherperson) [Jan 2](https://x.com/otherperson/status/1009)\n\nA reply with a broken timestamp.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1001",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1001&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-tweets",
+  "url": "https://x.com/examplename/status/1001",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><div><p>Just a page.</p></div></body></html>",
+  "expected": {
+   "title": "Example Name on X",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "x.com",
+   "wordCount": 3,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body><p>Just a page.</p></body>",
+   "contentMarkdown": "Just a page.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1001",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1001&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "redesign-thread-and-replies",
+  "url": "https://x.com/examplename/status/2120597035028255136",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body>\n<main><section aria-labelledby=\"conversation\">\n <h2 id=\"conversation\">Conversation</h2>\n <div><ul><li><div tabindex=\"-1\">\n<article>\n <div data-post-avatar=\"true\"><a href=\"/examplename\"><img alt=\"@examplename\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/examplename\"><div dir=\"auto\">Example Name</div></a></span>\n  <span><a href=\"/examplename\"><span>@examplename</span></a></span>\n  <span><a href=\"/examplename/status/2120597035028255136\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>Durable formats outlast the apps that read them.</span></div>\n \n<div role=\"link\" data-href=\"/olderaccount/status/1688610782509211648\" data-slot=\"embedded-tweet-frame\">\n <a href=\"/olderaccount/status/1688610782509211648\" tabindex=\"-1\"></a>\n \n<article>\n <div data-post-avatar=\"true\"><a href=\"/olderaccount\"><img alt=\"@olderaccount\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/olderaccount\"><div dir=\"auto\">Older Account</div></a></span>\n  <span><a href=\"/olderaccount\"><span>@olderaccount</span></a></span>\n  <span><a href=\"/olderaccount/status/1688610782509211648\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>The original quoted post.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=1688610782509211648\"><span>1</span></a></div>\n </div>\n</article>\n</div>\n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120597035028255136\"><span>1</span></a></div>\n </div>\n</article></div></li><li><div><div role=\"link\">\n<article>\n <div data-post-avatar=\"true\"><a href=\"/examplename\"><img alt=\"@examplename\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/examplename\"><div dir=\"auto\">Example Name</div></a></span>\n  <span><a href=\"/examplename\"><span>@examplename</span></a></span>\n  <span><a href=\"/examplename/status/2120597400000000000\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>A follow-up in the same thread.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120597400000000000\"><span>1</span></a></div>\n </div>\n</article></div></div></li><li><div><div role=\"link\">\n<article>\n <div data-post-avatar=\"true\"><a href=\"/otherperson\"><img alt=\"@otherperson\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/otherperson\"><div dir=\"auto\">Other Person</div></a></span>\n  <span><a href=\"/otherperson\"><span>@otherperson</span></a></span>\n  <span><a href=\"/otherperson/status/2120605895327367229\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>A reply from someone else.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120605895327367229\"><span>1</span></a></div>\n </div>\n</article></div><div><div role=\"link\">\n<article>\n <div data-post-avatar=\"true\"><a href=\"/examplename\"><img alt=\"@examplename\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/examplename\"><div dir=\"auto\">Example Name</div></a></span>\n  <span><a href=\"/examplename\"><span>@examplename</span></a></span>\n  <span><a href=\"/examplename/status/2120607651264647225\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>An answer to that reply.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120607651264647225\"><span>1</span></a></div>\n </div>\n</article></div></div></li><li><div><div role=\"link\">\n<article>\n <div data-post-avatar=\"true\"><a href=\"/thirdperson\"><img alt=\"@thirdperson\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/thirdperson\"><div dir=\"auto\">Third Person</div></a></span>\n  <span><a href=\"/thirdperson\"><span>@thirdperson</span></a></span>\n  <span><a href=\"/thirdperson/status/2120612584806302007\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>A separate reply.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120612584806302007\"><span>1</span></a></div>\n </div>\n</article></div></div></li></ul></div>\n</section></main></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 52,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.</p>\n<blockquote class=\"quoted-post\"><p><strong>Older Account @olderaccount</strong> · 2023-08-07</p><p>The original quoted post.</p></blockquote>\n<hr>\n<p>A follow-up in the same thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"twitter comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Other Person @otherperson</strong></span> · <a href=\"https://x.com/otherperson/status/2120605895327367229\" class=\"comment-link\">2026-11-11</a>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply from someone else.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Example Name @examplename</strong></span> · <a href=\"https://x.com/examplename/status/2120607651264647225\" class=\"comment-link\">2026-11-11</a>\n\t</div>\n\t<div class=\"comment-content\"><p>An answer to that reply.</p></div>\n</div></blockquote></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Third Person @thirdperson</strong></span> · <a href=\"https://x.com/thirdperson/status/2120612584806302007\" class=\"comment-link\">2026-11-11</a>\n\t</div>\n\t<div class=\"comment-content\"><p>A separate reply.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.\n\n> **Older Account @olderaccount** · 2023-08-07\n> \n> The original quoted post.\n\n---\n\nA follow-up in the same thread.\n\n---\n\n## Comments\n\n> **Other Person @otherperson** · [2026-11-11](https://x.com/otherperson/status/2120605895327367229)\n> \n> A reply from someone else.\n> \n> > **Example Name @examplename** · [2026-11-11](https://x.com/examplename/status/2120607651264647225)\n> > \n> > An answer to that reply.\n\n> **Third Person @thirdperson** · [2026-11-11](https://x.com/thirdperson/status/2120612584806302007)\n> \n> A separate reply.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/2120597035028255136",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F2120597035028255136&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "redesign-mentions",
+  "url": "https://x.com/examplename/status/2120597035028255136",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body>\n<main><section aria-labelledby=\"conversation\">\n <h2 id=\"conversation\">Conversation</h2>\n <div><ul><li>\n<article>\n <div data-post-avatar=\"true\"><a href=\"/examplename\"><img alt=\"@examplename\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/examplename\"><div dir=\"auto\">Example Name</div></a></span>\n  <span><a href=\"/examplename\"><span>@examplename</span></a></span>\n  <span><a href=\"/examplename/status/2120597035028255136\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>Durable formats.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120597035028255136\"><span>1</span></a></div>\n </div>\n</article></li><li>\n<article>\n <div data-post-avatar=\"true\"><a href=\"/otherperson\"><img alt=\"@otherperson\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/otherperson\"><div dir=\"auto\">Other Person</div></a></span>\n  <span><a href=\"/otherperson\"><span>@otherperson</span></a></span>\n  <span><a href=\"/otherperson/status/2120605895327367229\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span><span>Thanks </span><span><a href=\"/examplename\">@examplename</a></span></span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120605895327367229\"><span>1</span></a></div>\n </div>\n</article></li></ul></div>\n</section></main></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 10,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"twitter comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Other Person @otherperson</strong></span> · <a href=\"https://x.com/otherperson/status/2120605895327367229\" class=\"comment-link\">2026-11-11</a>\n\t</div>\n\t<div class=\"comment-content\"><p>Thanks @examplename</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats.\n\n---\n\n## Comments\n\n> **Other Person @otherperson** · [2026-11-11](https://x.com/otherperson/status/2120605895327367229)\n> \n> Thanks @examplename",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/2120597035028255136",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F2120597035028255136&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "redesign-without-a-list",
+  "url": "https://x.com/examplename/status/2120597035028255136",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body><main>\n<article>\n <div data-post-avatar=\"true\"><a href=\"/examplename\"><img alt=\"@examplename\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/examplename\"><div dir=\"auto\">Example Name</div></a></span>\n  <span><a href=\"/examplename\"><span>@examplename</span></a></span>\n  <span><a href=\"/examplename/status/2120597035028255136\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>The only post.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120597035028255136\"><span>1</span></a></div>\n </div>\n</article>\n<article>\n <div data-post-avatar=\"true\"><a href=\"/otherperson\"><img alt=\"@otherperson\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/otherperson\"><div dir=\"auto\">Other Person</div></a></span>\n  <span><a href=\"/otherperson\"><span>@otherperson</span></a></span>\n  <span><a href=\"/otherperson/status/2120605895327367229\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>A reply with no list item.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120605895327367229\"><span>1</span></a></div>\n </div>\n</article></main></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "The only post.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 3,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The only post.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The only post.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/2120597035028255136",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F2120597035028255136&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "redesign-trailing-heading-item",
+  "url": "https://x.com/examplename/status/2120597035028255136",
+  "html": "<!doctype html><html><head><title>Example Name on X</title></head><body>\n<main><section aria-labelledby=\"conversation\">\n <h2 id=\"conversation\">Conversation</h2>\n <div><ul><li>\n<article>\n <div data-post-avatar=\"true\"><a href=\"/examplename\"><img alt=\"@examplename\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/examplename\"><div dir=\"auto\">Example Name</div></a></span>\n  <span><a href=\"/examplename\"><span>@examplename</span></a></span>\n  <span><a href=\"/examplename/status/2120597035028255136\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>The main post.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120597035028255136\"><span>1</span></a></div>\n </div>\n</article></li><li><h2>Discover more</h2></li><li>\n<article>\n <div data-post-avatar=\"true\"><a href=\"/unrelated\"><img alt=\"@unrelated\" src=\"https://pbs.twimg.com/profile_images/1/a_normal.jpg\"></a></div>\n <div>\n  <span><a href=\"/unrelated\"><div dir=\"auto\">Unrelated Account</div></a></span>\n  <span><a href=\"/unrelated\"><span>@unrelated</span></a></span>\n  <span><a href=\"/unrelated/status/2120612584806302007\">Nov 11</a></span>\n </div>\n <div dir=\"auto\" lang=\"en\"><span>Past the boundary.</span></div>\n \n <div role=\"group\" aria-label=\"1 reply, 2 likes, 1000 views\">\n  <div data-engagement-action=\"reply\"><a href=\"/compose/post?in_reply_to=2120612584806302007\"><span>1</span></a></div>\n </div>\n</article></li></ul></div>\n</section></main></body></html>",
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "The main post.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 3,
+   "extractorType": "twitter",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The main post.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The main post.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/2120597035028255136",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F2120597035028255136&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ }
+]

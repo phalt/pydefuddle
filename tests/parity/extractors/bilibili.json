@@ -1,0 +1,1550 @@
+[
+ {
+  "name": "full-transcript",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa1",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa1\", \"aid\": 1001, \"title\": \"A talk about caching\", \"desc\": \"A first line.\\nA second line with <tags> & more.\", \"pic\": \"https://i0.hdslb.com/cover.jpg\", \"pubdate\": 1700000000, \"owner\": {\"name\": \"Example Channel\"}, \"pages\": [{\"cid\": 2001, \"page\": 1, \"part\": \"Part one\", \"duration\": 120}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"lan_doc\": \"中文\", \"subtitle_url\": \"//i0.hdslb.com/bfs/subtitle/a.json\", \"id\": 1}]}}}",
+    "status": 200
+   },
+   {
+    "match": "i0.hdslb.com/bfs/subtitle/a.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2.5, \"content\": \"大家好\"}, {\"from\": 2.5, \"to\": 5, \"content\": \"欢迎回来\"}, {\"from\": 40, \"to\": 43, \"content\": \"今天我们讲一个新话题。\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "A talk about caching",
+   "author": "Example Channel",
+   "published": "2023-11-14T22:13:20.000Z",
+   "description": "A first line.\nA second line with <tags> & more.",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "zh-CN",
+   "site": "Bilibili",
+   "wordCount": 33,
+   "extractorType": "bilibili",
+   "variables": {
+    "part": "Part one",
+    "transcript": "**0:00** · 大家好欢迎回来\n\n**0:40** · 今天我们讲一个新话题。"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa1&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><p>A first line.<br>A second line with &lt;tags&gt; &amp; more.</p><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · 大家好欢迎回来</p>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"40\">0:40</span></strong> · 今天我们讲一个新话题。</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa1&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\nA first line.  \nA second line with \\<tags> & more.\n\n## Transcript\n\n**0:00** · 大家好欢迎回来\n\n**0:40** · 今天我们讲一个新话题。",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa1",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa1&aid=1001&cid=2001",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/a.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "falls-back-to-v2-with-bvid",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa2",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa2\", \"aid\": 1002, \"title\": \"Second video\", \"owner\": {\"name\": \"Example Channel\"}, \"pages\": [{\"cid\": 2002, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": []}}}",
+    "status": 200
+   },
+   {
+    "match": "x/player/v2?bvid",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/b.json\", \"id\": 2}]}}}",
+    "status": 200
+   },
+   {
+    "match": "bfs/subtitle/b.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"你好世界\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Second video",
+   "author": "Example Channel",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "zh-CN",
+   "site": "Bilibili",
+   "wordCount": 7,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · 你好世界"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa2&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · 你好世界</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa2&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · 你好世界",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa2",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa2&aid=1002&cid=2002",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/v2?bvid=BV1aaaaaaaa2&cid=2002",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/b.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "falls-back-to-v2-with-aid",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa3",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa3\", \"aid\": 1003, \"title\": \"Third video\", \"pages\": [{\"cid\": 2003, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": -404, \"data\": {}}",
+    "status": 200
+   },
+   {
+    "match": "x/player/v2?bvid",
+    "body": "forbidden",
+    "status": 403
+   },
+   {
+    "match": "x/player/v2?aid",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"en\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/c.json\", \"id\": 3}]}}}",
+    "status": 200
+   },
+   {
+    "match": "bfs/subtitle/c.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"Hello there.\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Third video",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "en",
+   "site": "Bilibili",
+   "wordCount": 5,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · Hello there."
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa3&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · Hello there.</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa3&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · Hello there.",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa3",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa3&aid=1003&cid=2003",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/v2?bvid=BV1aaaaaaaa3&cid=2003",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/v2?aid=1003&cid=2003",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/c.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-subtitle-tracks",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa4",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa4\", \"aid\": 1004, \"title\": \"No subtitles\", \"desc\": \"Short.\", \"pages\": [{\"cid\": 2004, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": []}}}",
+    "status": 200
+   },
+   {
+    "match": "x/player/v2?bvid",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": []}}}",
+    "status": 200
+   },
+   {
+    "match": "x/player/v2?aid",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": []}}}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "No subtitles",
+   "author": "",
+   "published": "",
+   "description": "Short.",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 1,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa4&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><p>Short.</p>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa4&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\nShort.",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa4",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa4&aid=1004&cid=2004",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/v2?bvid=BV1aaaaaaaa4&cid=2004",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/v2?aid=1004&cid=2004",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "prefers-the-requested-language",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa5",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "options": {
+   "language": "en_US"
+  },
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa5\", \"aid\": 1005, \"title\": \"Two languages\", \"pages\": [{\"cid\": 2005, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/zh.json\", \"id\": 1}, {\"lan\": \"en\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/en.json\", \"id\": 2}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/en.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"English captions.\"}]}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/zh.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"中文字幕。\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Two languages",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "en",
+   "site": "Bilibili",
+   "wordCount": 5,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · English captions."
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa5&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · English captions.</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa5&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · English captions.",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa5",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa5&aid=1005&cid=2005",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/en.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "prefers-a-human-track-over-ai",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa6",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa6\", \"aid\": 1006, \"title\": \"AI and human\", \"pages\": [{\"cid\": 2006, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/ai.json\", \"id\": 1, \"ai_type\": 1}, {\"lan\": \"zh-CN\", \"lan_doc\": \"中文\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/human.json\", \"id\": 2}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/human.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"人工字幕。\"}]}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/ai.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"自动字幕。\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "AI and human",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "zh-CN",
+   "site": "Bilibili",
+   "wordCount": 8,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · 人工字幕。"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa6&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · 人工字幕。</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa6&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · 人工字幕。",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa6",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa6&aid=1006&cid=2006",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/human.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "ai-track-detected-from-its-label",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa7",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa7\", \"aid\": 1007, \"title\": \"Labelled AI\", \"pages\": [{\"cid\": 2007, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh\", \"lan_doc\": \"中文（自动生成）\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/auto.json\"}, {\"lan\": \"ja\", \"lan_doc\": \"日本語\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/ja.json\"}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/ja.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"こんにちは。\"}]}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/auto.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"自动的。\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Labelled AI",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "ja",
+   "site": "Bilibili",
+   "wordCount": 9,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · こんにちは。"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa7&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · こんにちは。</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa7&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · こんにちは。",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa7",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa7&aid=1007&cid=2007",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/ja.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "subtitle-host-is-not-allowed",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa8",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa8\", \"aid\": 1008, \"title\": \"Bad host\", \"pages\": [{\"cid\": 2008, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://evil.example.com/subtitle.json\", \"id\": 1}]}}}",
+    "status": 200
+   },
+   {
+    "match": "evil.example.com",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"不应该读到。\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Bad host",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa8&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa8&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa8",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa8&aid=1008&cid=2008",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "subtitle-url-is-not-https",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaaa9",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaaa9\", \"aid\": 1009, \"title\": \"Plain http\", \"pages\": [{\"cid\": 2009, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"http://i0.hdslb.com/bfs/subtitle/d.json\", \"id\": 1}]}}}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Plain http",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa9&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaaa9&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaaa9",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaaa9&aid=1009&cid=2009",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "subtitle-url-is-not-a-url",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab1",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaab1\", \"aid\": 1010, \"title\": \"Broken url\", \"pages\": [{\"cid\": 2010, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"not a url\", \"id\": 1}]}}}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Broken url",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab1&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab1&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab1",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaab1&aid=1010&cid=2010",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "view-request-fails",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab2",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "expected": {
+   "title": "A video on Bilibili",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab2&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab2&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab2",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "view-answers-with-an-error-code",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab3",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": -400, \"message\": \"bad request\"}"
+   }
+  ],
+  "expected": {
+   "title": "A video on Bilibili",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab3&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab3&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab3",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "view-answers-with-a-server-error",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab4",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "server error",
+    "status": 500
+   }
+  ],
+  "expected": {
+   "title": "A video on Bilibili",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab4&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab4&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab4",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "view-answers-with-broken-json",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab5",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "<html>not json</html>"
+   }
+  ],
+  "expected": {
+   "title": "A video on Bilibili",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab5&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab5&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab5",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "player-answers-with-broken-json",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab6",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaab6\", \"aid\": 1014, \"title\": \"Broken player json\", \"pages\": [{\"cid\": 2014, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "<html>not json</html>"
+   }
+  ],
+  "expected": {
+   "title": "Broken player json",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab6&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab6&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab6",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaab6&aid=1014&cid=2014",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "second-page-of-a-multi-part-video",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab7?p=2",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaab7\", \"aid\": 1015, \"title\": \"A video in parts\", \"owner\": {\"name\": \"Example Channel\"}, \"pages\": [{\"cid\": 2015, \"page\": 1, \"part\": \"Part one\"}, {\"cid\": 2016, \"page\": 2, \"part\": \"Part two\"}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/p2.json\", \"id\": 1}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/p2.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"第二部分。\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "A video in parts",
+   "author": "Example Channel",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "zh-CN",
+   "site": "Bilibili",
+   "wordCount": 8,
+   "extractorType": "bilibili",
+   "variables": {
+    "part": "Part two",
+    "transcript": "**0:00** · 第二部分。"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab7&amp;page=2&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · 第二部分。</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab7&#38;page=2&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · 第二部分。",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab7",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaab7&aid=1015&cid=2016",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/p2.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "page-number-beyond-the-list",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab8?p=9",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaab8\", \"aid\": 1016, \"title\": \"One part only\", \"pages\": [{\"cid\": 2017, \"page\": 1, \"part\": \"Only part\"}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": []}}}",
+    "status": 200
+   },
+   {
+    "match": "x/player/v2?bvid",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": []}}}",
+    "status": 200
+   },
+   {
+    "match": "x/player/v2?aid",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": []}}}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "One part only",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {
+    "part": "Only part"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab8&amp;page=9&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab8&#38;page=9&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab8",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaab8&aid=1016&cid=2017",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/v2?bvid=BV1aaaaaaab8&cid=2017",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/v2?aid=1016&cid=2017",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "page-number-is-not-a-number",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaab9?p=abc",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaab9\", \"aid\": 1017, \"title\": \"Bad page number\", \"pages\": []}}"
+   }
+  ],
+  "expected": {
+   "title": "Bad page number",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab9&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaab9&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaab9",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-pages-in-the-view-data",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaac1",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaac1\", \"aid\": 1018, \"title\": \"No pages\", \"desc\": \"Only a description.\"}}"
+   }
+  ],
+  "expected": {
+   "title": "No pages",
+   "author": "",
+   "published": "",
+   "description": "Only a description.",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 3,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac1&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><p>Only a description.</p>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac1&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\nOnly a description.",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaac1",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "grouping-gaps-and-spans",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaac2",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaac2\", \"aid\": 1019, \"title\": \"Grouping\", \"pages\": [{\"cid\": 2019, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"en\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/g.json\", \"id\": 1}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/g.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"Line 0.\"}, {\"from\": 2, \"to\": 4, \"content\": \"Line 1.\"}, {\"from\": 4, \"to\": 6, \"content\": \"Line 2.\"}, {\"from\": 6, \"to\": 8, \"content\": \"Line 3.\"}, {\"from\": 8, \"to\": 10, \"content\": \"Line 4.\"}, {\"from\": 10, \"to\": 12, \"content\": \"Line 5.\"}, {\"from\": 12, \"to\": 14, \"content\": \"Line 6.\"}, {\"from\": 14, \"to\": 16, \"content\": \"Line 7.\"}, {\"from\": 16, \"to\": 18, \"content\": \"Line 8.\"}, {\"from\": 18, \"to\": 20, \"content\": \"Line 9.\"}, {\"from\": 20, \"to\": 22, \"content\": \"Line 10.\"}, {\"from\": 22, \"to\": 24, \"content\": \"Line 11.\"}, {\"from\": 24, \"to\": 26, \"content\": \"Line 12.\"}, {\"from\": 26, \"to\": 28, \"content\": \"Line 13.\"}, {\"from\": 28, \"to\": 30, \"content\": \"Line 14.\"}, {\"from\": 30, \"to\": 32, \"content\": \"Line 15.\"}, {\"from\": 80, \"to\": 82, \"content\": \"After a long pause.\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Grouping",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "en",
+   "site": "Bilibili",
+   "wordCount": 43,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · Line 0. Line 1. Line 2. Line 3. Line 4. Line 5. Line 6. Line 7. Line 8. Line 9. Line 10. Line 11. Line 12. Line 13. Line 14.\n\n**0:30** · Line 15.\n\n**1:20** · After a long pause."
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac2&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · Line 0. Line 1. Line 2. Line 3. Line 4. Line 5. Line 6. Line 7. Line 8. Line 9. Line 10. Line 11. Line 12. Line 13. Line 14.</p>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"30\">0:30</span></strong> · Line 15.</p>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"80\">1:20</span></strong> · After a long pause.</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac2&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · Line 0. Line 1. Line 2. Line 3. Line 4. Line 5. Line 6. Line 7. Line 8. Line 9. Line 10. Line 11. Line 12. Line 13. Line 14.\n\n**0:30** · Line 15.\n\n**1:20** · After a long pause.",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaac2",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaac2&aid=1019&cid=2019",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/g.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "unsorted-and-unusable-subtitle-lines",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaac3",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaac3\", \"aid\": 1020, \"title\": \"Messy lines\", \"pages\": [{\"cid\": 2020, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/m.json\", \"id\": 1}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/m.json",
+    "body": "{\"body\": [{\"from\": 5.4, \"to\": 8, \"content\": \"  第二句  \"}, {\"from\": \"bad\", \"content\": \"Dropped.\"}, {\"from\": 1, \"content\": \"\"}, {\"from\": 0.2, \"content\": \"第一句\"}, {\"from\": 9, \"to\": 11, \"content\": \"mixed 中文 and latin\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Messy lines",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "zh-CN",
+   "site": "Bilibili",
+   "wordCount": 14,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · 第一句第二句 mixed 中文 and latin"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac3&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · 第一句第二句 mixed 中文 and latin</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac3&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · 第一句第二句 mixed 中文 and latin",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaac3",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaac3&aid=1020&cid=2020",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/m.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "empty-subtitle-body",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaac4",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaac4\", \"aid\": 1021, \"title\": \"Empty body\", \"pages\": [{\"cid\": 2021, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/e.json\", \"id\": 1}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/e.json",
+    "body": "{\"body\": []}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Empty body",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac4&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac4&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaac4",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaac4&aid=1021&cid=2021",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/e.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "subtitle-request-is-refused",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaac5",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaac5\", \"aid\": 1022, \"title\": \"Refused subtitle\", \"pages\": [{\"cid\": 2022, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"zh-CN\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/f.json\", \"id\": 1}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/f.json",
+    "body": "{\"body\": [{\"from\": 0, \"content\": \"不可读。\"}]}",
+    "status": 404
+   }
+  ],
+  "expected": {
+   "title": "Refused subtitle",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "Bilibili",
+   "wordCount": 0,
+   "extractorType": "bilibili",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac5&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac5&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaac5",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaac5&aid=1022&cid=2022",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/f.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "tracks-under-the-list-key",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaac6",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaac6\", \"aid\": 1023, \"title\": \"List key\", \"pages\": [{\"cid\": 2023, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"list\": [{\"lang\": \"en\", \"url\": \"https://i0.hdslb.com/bfs/subtitle/l.json\", \"subtitle_id\": 7}]}}}"
+   },
+   {
+    "match": "subtitle/l.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"From the list key.\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "List key",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "en",
+   "site": "Bilibili",
+   "wordCount": 7,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · From the list key."
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac6&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · From the list key.</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac6&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · From the list key.",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaac6",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaac6&aid=1023&cid=2023",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/l.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "tracks-without-a-language-or-url-are-dropped",
+  "url": "https://www.bilibili.com/video/BV1aaaaaaac7",
+  "html": "<html><head><title>A video on Bilibili</title></head><body><div id=app>Loading</div></body></html>",
+  "responses": [
+   {
+    "match": "x/web-interface/view",
+    "body": "{\"code\": 0, \"data\": {\"bvid\": \"BV1aaaaaaac7\", \"aid\": 1024, \"title\": \"Partial tracks\", \"pages\": [{\"cid\": 2024, \"page\": 1}]}}"
+   },
+   {
+    "match": "x/player/wbi/v2",
+    "body": "{\"code\": 0, \"data\": {\"subtitle\": {\"subtitles\": [{\"lan\": \"\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/x.json\"}, {\"lan\": \"zh-CN\", \"subtitle_url\": \"\"}, {\"lan\": \"en\", \"subtitle_url\": \"https://i0.hdslb.com/bfs/subtitle/y.json\", \"id\": 9}]}}}",
+    "status": 200
+   },
+   {
+    "match": "subtitle/y.json",
+    "body": "{\"body\": [{\"from\": 0, \"to\": 2, \"content\": \"The only usable track.\"}]}",
+    "status": 200
+   }
+  ],
+  "expected": {
+   "title": "Partial tracks",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "en",
+   "site": "Bilibili",
+   "wordCount": 7,
+   "extractorType": "bilibili",
+   "variables": {
+    "transcript": "**0:00** · The only usable track."
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac7&amp;page=1&amp;high_quality=1&amp;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe><div class=\"bilibili transcript\">\n<h2>Transcript</h2>\n<p class=\"transcript-segment\"><strong><span class=\"timestamp\" data-timestamp=\"0\">0:00</span></strong> · The only usable track.</p>\n</div>",
+   "contentMarkdown": "<iframe width=\"560\" height=\"315\" src=\"https://player.bilibili.com/player.html?bvid=BV1aaaaaaac7&#38;page=1&#38;high_quality=1&#38;danmaku=0\" title=\"Bilibili video player\" frameborder=\"0\" allowfullscreen=\"\"></iframe>\n\n## Transcript\n\n**0:00** · The only usable track.",
+   "requests": [
+    {
+     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1aaaaaaac7",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://api.bilibili.com/x/player/wbi/v2?bvid=BV1aaaaaaac7&aid=1024&cid=2024",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    },
+    {
+     "url": "https://i0.hdslb.com/bfs/subtitle/y.json",
+     "method": "GET",
+     "headers": {
+      "accept": "application/json"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "not-a-video-url",
+  "url": "https://www.bilibili.com/bangumi/play/ep123",
+  "html": "<html><head><title>An episode</title></head><body><article><p>The generic pipeline keeps this body because the URL names no BV id.</p></article></body></html>",
+  "expected": {
+   "title": "An episode",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.bilibili.com/favicon.ico",
+   "domain": "bilibili.com",
+   "language": "",
+   "site": "bilibili.com",
+   "wordCount": 13,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>The generic pipeline keeps this body because the URL names no BV id.</p></article>",
+   "contentMarkdown": "The generic pipeline keeps this body because the URL names no BV id.",
+   "requests": []
+  }
+ }
+]

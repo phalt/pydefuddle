@@ -1,0 +1,37 @@
+{
+  "title": "Pioneer Recognized at Annual Awards Ceremony",
+  "author": "Jane Reporter",
+  "published": "",
+  "description": "Founder of Acme Distribution and Creator of the Polyhedron",
+  "image": "",
+  "favicon": "https://example.com/favicon.ico",
+  "domain": "example.com",
+  "language": "en",
+  "site": "Jane Reporter",
+  "wordCount": 133,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Founder of Acme Distribution and Creator of the Polyhedron"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Pioneer Recognized at Annual Awards Ceremony"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "Founder of Acme Distribution and Creator of the Polyhedron"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Reporter"
+    }
+  ]
+}

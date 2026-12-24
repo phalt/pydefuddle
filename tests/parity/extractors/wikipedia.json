@@ -1,0 +1,116 @@
+[
+ {
+  "name": "article",
+  "url": "https://en.wikipedia.org/wiki/Rhubarb",
+  "html": "<html><head><title>Rhubarb - Wikipedia</title><meta property=\"og:title\" content=\"Rhubarb - Wikipedia\"></head><body><div id=\"content\"><nav id=\"p-lang\"><a href=\"/de\">Deutsch</a></nav><div id=\"mw-content-text\"><div class=\"mw-parser-output\"><p>Rhubarb is a herbaceous perennial grown for its long, fleshy petioles, which are cooked with sugar until they collapse into a tart compote.</p><h2>Cultivation</h2><p>Growers force the crowns in dark sheds, where the stalks grow pale and tender and the leaves stay small and yellow.</p></div></div></div></body></html>",
+  "expected": {
+   "title": "Rhubarb",
+   "author": "Wikipedia",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://en.wikipedia.org/favicon.ico",
+   "domain": "en.wikipedia.org",
+   "language": "",
+   "site": "Wikipedia",
+   "wordCount": 45,
+   "extractorType": "wikipedia",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Rhubarb - Wikipedia"
+    }
+   ],
+   "content": "<div><p>Rhubarb is a herbaceous perennial grown for its long, fleshy petioles, which are cooked with sugar until they collapse into a tart compote.</p><h2>Cultivation</h2> <p>Growers force the crowns in dark sheds, where the stalks grow pale and tender and the leaves stay small and yellow.</p></div>",
+   "contentMarkdown": "Rhubarb is a herbaceous perennial grown for its long, fleshy petioles, which are cooked with sugar until they collapse into a tart compote.\n\n## Cultivation\n\nGrowers force the crowns in dark sheds, where the stalks grow pale and tender and the leaves stay small and yellow.",
+   "requests": []
+  }
+ },
+ {
+  "name": "em-dash-suffix",
+  "url": "https://fr.wikipedia.org/wiki/Rhubarbe",
+  "html": "<html><head><meta property=\"og:title\" content=\"Rhubarbe — Wikipedia\"></head><body><div id=\"mw-content-text\"><p>La rhubarbe est une plante herbacee vivace cultivee pour ses petioles charnus, que l'on fait cuire avec du sucre.</p></div></body></html>",
+  "expected": {
+   "title": "Rhubarbe",
+   "author": "Wikipedia",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://fr.wikipedia.org/favicon.ico",
+   "domain": "fr.wikipedia.org",
+   "language": "",
+   "site": "Wikipedia",
+   "wordCount": 19,
+   "extractorType": "wikipedia",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Rhubarbe — Wikipedia"
+    }
+   ],
+   "content": "<div><p>La rhubarbe est une plante herbacee vivace cultivee pour ses petioles charnus, que l'on fait cuire avec du sucre.</p></div>",
+   "contentMarkdown": "La rhubarbe est une plante herbacee vivace cultivee pour ses petioles charnus, que l'on fait cuire avec du sucre.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-og-title",
+  "url": "https://en.wikipedia.org/wiki/Quince",
+  "html": "<html><head><title>Quince - Wikipedia</title></head><body><div id=\"mw-content-text\"><p>The quince is a hard, astringent fruit that turns pink and fragrant once it has been cooked slowly with sugar for several hours.</p></div></body></html>",
+  "expected": {
+   "title": "Quince - Wikipedia",
+   "author": "Wikipedia",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://en.wikipedia.org/favicon.ico",
+   "domain": "en.wikipedia.org",
+   "language": "",
+   "site": "Wikipedia",
+   "wordCount": 23,
+   "extractorType": "wikipedia",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<div><p>The quince is a hard, astringent fruit that turns pink and fragrant once it has been cooked slowly with sugar for several hours.</p></div>",
+   "contentMarkdown": "The quince is a hard, astringent fruit that turns pink and fragrant once it has been cooked slowly with sugar for several hours.",
+   "requests": []
+  }
+ },
+ {
+  "name": "not-wikipedia-markup",
+  "url": "https://en.wikipedia.org/wiki/Nothing",
+  "html": "<html><head><title>Nothing - Wikipedia</title><meta property=\"og:title\" content=\"Nothing - Wikipedia\"></head><body><article><p>This page has no mw-content-text container, so the site extractor declines it and the generic pipeline reads the article instead.</p></article></body></html>",
+  "expected": {
+   "title": "Nothing - Wikipedia",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://en.wikipedia.org/favicon.ico",
+   "domain": "en.wikipedia.org",
+   "language": "",
+   "site": "en.wikipedia.org",
+   "wordCount": 20,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Nothing - Wikipedia"
+    }
+   ],
+   "content": "<article><p>This page has no mw-content-text container, so the site extractor declines it and the generic pipeline reads the article instead.</p></article>",
+   "contentMarkdown": "This page has no mw-content-text container, so the site extractor declines it and the generic pipeline reads the article instead.",
+   "requests": []
+  }
+ }
+]

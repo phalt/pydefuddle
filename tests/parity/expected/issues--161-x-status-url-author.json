@@ -1,0 +1,22 @@
+{
+  "title": "Lorem Ipsum Dolor Sit Amet",
+  "author": "@janedoe",
+  "published": "",
+  "description": "Lorem Ipsum Dolor Sit Amet\n        \n            \n                Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "image": "",
+  "favicon": "https://x.com/favicon.ico",
+  "domain": "x.com",
+  "language": "ja",
+  "site": "X (Twitter)",
+  "wordCount": 13,
+  "extractorType": "xarticle",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Jane DoeさんはXを使っています：「記事のタイトル」"
+    }
+  ]
+}

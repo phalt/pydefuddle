@@ -1,0 +1,27 @@
+{
+  "title": "New Feature Announcement",
+  "author": "Engineering Team",
+  "published": "",
+  "description": "Today we are announcing a major new feature.",
+  "image": "",
+  "favicon": "https://example.com/favicon.ico",
+  "domain": "example.com",
+  "language": "en",
+  "site": "Engineering Team",
+  "wordCount": 289,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Engineering Team"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Today we are announcing a major new feature."
+    }
+  ]
+}

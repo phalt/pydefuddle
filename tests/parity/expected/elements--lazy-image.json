@@ -1,0 +1,102 @@
+{
+  "title": "Node.js and CPU profiling on production (in real-time without downtime)",
+  "author": "Vincent Vallet",
+  "published": "2019-10-18T17:23:34.816Z",
+  "description": "How to run a CPU profiling with Node.js on your production in real-time and without interruption of service.",
+  "image": "https://miro.medium.com/max/1200/1*EO-pr4RolgcAOj_Uk1rpDA.png",
+  "favicon": "https://lazy-image/favicon.ico",
+  "domain": "lazy-image",
+  "language": "en",
+  "site": "Voodoo Engineering",
+  "wordCount": 288,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [
+    {
+      "@context": "http://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Node.js and CPU profiling on production (in real-time without downtime)",
+      "author": {
+        "@type": "Person",
+        "name": "Vincent Vallet"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Voodoo Engineering"
+      },
+      "datePublished": "2019-10-18T17:23:34.816Z"
+    }
+  ],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width,minimum-scale=1,initial-scale=1"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#000000"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Medium"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2019-10-18T17:23:34.816Z"
+    },
+    {
+      "name": "title",
+      "property": null,
+      "content": "Node.js and CPU profiling on production (in real-time without downtime)"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Node.js and CPU profiling on production (in real-time without downtime)"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "How to run a CPU profiling with Node.js on your production in real-time and without interruption of service."
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "Why CPU monitoring is important?"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://medium.com/voodoo-engineering/node-js-and-cpu-profiling-on-production-in-real-time-without-downtime-d6e62af173e2"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://miro.medium.com/max/1200/1*EO-pr4RolgcAOj_Uk1rpDA.png"
+    },
+    {
+      "name": null,
+      "property": "article:author",
+      "content": "https://medium.com/@vincentvallet"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "Vincent Vallet"
+    },
+    {
+      "name": "robots",
+      "property": null,
+      "content": "index,follow"
+    }
+  ]
+}

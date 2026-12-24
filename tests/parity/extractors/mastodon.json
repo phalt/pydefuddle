@@ -1,0 +1,334 @@
+[
+ {
+  "name": "thread-with-replies",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--in-thread\" data-id=\"12345679\">\n  <div class=\"status__info\">\n   <a href=\"/@alice/12345679\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:05:00.000Z\">5m</time></a>\n   <a href=\"/@alice@mastodon.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>More context on the same thread.</p></div>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--first-in-thread\" data-id=\"12345680\">\n  <div class=\"status__info\">\n   <a href=\"/@bob@other.example/12345680\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:15:00.000Z\">5m</time></a>\n   <a href=\"/@bob@other.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Bob</strong></bdi><span class=\"display-name__account\">@bob@other.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>Nice work on this.</p></div>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--in-thread\" data-id=\"12345681\">\n  <div class=\"status__info\">\n   <a href=\"/@carol@third.example/12345681\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:20:00.000Z\">5m</time></a>\n   <a href=\"/@carol@third.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Carol</strong></bdi><span class=\"display-name__account\">@carol@third.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>Agreed, this is useful.</p></div>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper focusable\"><div class=\"status\"><div class=\"status__content\">\n <div class=\"status__content__text\"><p>Not a status with an id.</p></div>\n</div></div></div></div></body></html>",
+  "expected": {
+   "title": "Post by Alice on Mastodon",
+   "author": "Alice",
+   "published": "2026-04-20",
+   "description": "A post about durable formats. https://example.com/page",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 29,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\">example.com/page</a></p>\n<img src=\"https://cdn.example/original/shot.png\" alt=\"A screenshot\">\n<hr>\n<p>More context on the same thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"mastodon comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Bob @bob@other.example</strong></span> · <a href=\"https://mastodon.example/@bob@other.example/12345680\" class=\"comment-link\">2026-04-20</a>\n\t</div>\n\t<div class=\"comment-content\"><p>Nice work on this.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Carol @carol@third.example</strong></span> · <a href=\"https://mastodon.example/@carol@third.example/12345681\" class=\"comment-link\">2026-04-20</a>\n\t</div>\n\t<div class=\"comment-content\"><p>Agreed, this is useful.</p></div>\n</div></blockquote></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n![A screenshot](https://cdn.example/original/shot.png)\n\n---\n\nMore context on the same thread.\n\n---\n\n## Comments\n\n> **Bob @bob@other.example** · [2026-04-20](https://mastodon.example/@bob@other.example/12345680)\n> \n> Nice work on this.\n> \n> > **Carol @carol@third.example** · [2026-04-20](https://mastodon.example/@carol@third.example/12345681)\n> > \n> > Agreed, this is useful.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-replies",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--in-thread\" data-id=\"12345679\">\n  <div class=\"status__info\">\n   <a href=\"/@alice/12345679\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:05:00.000Z\">5m</time></a>\n   <a href=\"/@alice@mastodon.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>More context on the same thread.</p></div>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--first-in-thread\" data-id=\"12345680\">\n  <div class=\"status__info\">\n   <a href=\"/@bob@other.example/12345680\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:15:00.000Z\">5m</time></a>\n   <a href=\"/@bob@other.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Bob</strong></bdi><span class=\"display-name__account\">@bob@other.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>Nice work on this.</p></div>\n  </div>\n </div>\n</div></div></body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "Post by Alice on Mastodon",
+   "author": "Alice",
+   "published": "2026-04-20",
+   "description": "A post about durable formats. https://example.com/page",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 12,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\">example.com/page</a></p>\n<img src=\"https://cdn.example/original/shot.png\" alt=\"A screenshot\">\n<hr>\n<p>More context on the same thread.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n![A screenshot](https://cdn.example/original/shot.png)\n\n---\n\nMore context on the same thread.",
+   "requests": []
+  }
+ },
+ {
+  "name": "og-site-name-and-published",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title><meta property=\"og:site_name\" content=\"Mastodon Example\"><meta property=\"og:published_time\" content=\"2026-04-19T09:30:00.000Z\"></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--first-in-thread\" data-id=\"12345680\">\n  <div class=\"status__info\">\n   <a href=\"/@bob@other.example/12345680\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:15:00.000Z\">5m</time></a>\n   <a href=\"/@bob@other.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Bob</strong></bdi><span class=\"display-name__account\">@bob@other.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>Nice work on this.</p></div>\n  </div>\n </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by Alice on Mastodon Example",
+   "author": "Alice",
+   "published": "2026-04-19",
+   "description": "A post about durable formats. https://example.com/page",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon Example",
+   "wordCount": 15,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Mastodon Example"
+    },
+    {
+     "name": null,
+     "property": "og:published_time",
+     "content": "2026-04-19T09:30:00.000Z"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\">example.com/page</a></p>\n<img src=\"https://cdn.example/original/shot.png\" alt=\"A screenshot\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"mastodon comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Bob @bob@other.example</strong></span> · <a href=\"https://mastodon.example/@bob@other.example/12345680\" class=\"comment-link\">2026-04-20</a>\n\t</div>\n\t<div class=\"comment-content\"><p>Nice work on this.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n![A screenshot](https://cdn.example/original/shot.png)\n\n---\n\n## Comments\n\n> **Bob @bob@other.example** · [2026-04-20](https://mastodon.example/@bob@other.example/12345680)\n> \n> Nice work on this.",
+   "requests": []
+  }
+ },
+ {
+  "name": "invalid-published-time",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title><meta property=\"og:published_time\" content=\"not a date\"></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by Alice on Mastodon",
+   "author": "Alice",
+   "published": "2026-04-20",
+   "description": "A post about durable formats. https://example.com/page",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 6,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:published_time",
+     "content": "not a date"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\">example.com/page</a></p>\n<img src=\"https://cdn.example/original/shot.png\" alt=\"A screenshot\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n![A screenshot](https://cdn.example/original/shot.png)",
+   "requests": []
+  }
+ },
+ {
+  "name": "initial-state-marker",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title><script id=\"initial-state\" type=\"application/json\">{\"meta\":{\"source\":\"mastodon/mastodon\"}}</script></head><body><div class=\"app-holder\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by Alice on Mastodon",
+   "author": "Alice",
+   "published": "2026-04-20",
+   "description": "A post about durable formats. https://example.com/page",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 6,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\">example.com/page</a></p>\n<img src=\"https://cdn.example/original/shot.png\" alt=\"A screenshot\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n![A screenshot](https://cdn.example/original/shot.png)",
+   "requests": []
+  }
+ },
+ {
+  "name": "stylesheet-marker",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title><link rel=\"stylesheet\" href=\"/packs/css/mastodon-abc.css\"></head><body><div class=\"app-holder\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by Alice on Mastodon",
+   "author": "Alice",
+   "published": "2026-04-20",
+   "description": "A post about durable formats. https://example.com/page",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 6,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\">example.com/page</a></p>\n<img src=\"https://cdn.example/original/shot.png\" alt=\"A screenshot\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n![A screenshot](https://cdn.example/original/shot.png)",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-marker",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Alice: post",
+   "author": "",
+   "published": "2026-04-20T12:00:00.000Z",
+   "description": "",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "mastodon.example",
+   "wordCount": 10,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body> <div> <a href=\"https://mastodon.example/@alice\"><bdi><strong>Alice</strong></bdi> @alice@mastodon.example</a> <p>A post about <em>durable</em> formats.</p> <p><a href=\"https://example.com/page\">example.com/page</a></p> <div> <a href=\"https://cdn.example/original/shot.png\"> <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\"> </a> </div> <p> <a href=\"https://mastodon.example/@alice/12345678\"><time>Apr 20</time></a> </p> </div> </body>",
+   "contentMarkdown": "[**Alice** @alice@mastodon.example](https://mastodon.example/@alice)\n\nA post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n[![A screenshot](https://cdn.example/small/shot.png)](https://cdn.example/original/shot.png)\n\n[Apr 20](https://mastodon.example/@alice/12345678)",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-detailed-status",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--in-thread\" data-id=\"12345679\">\n  <div class=\"status__info\">\n   <a href=\"/@alice/12345679\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:05:00.000Z\">5m</time></a>\n   <a href=\"/@alice@mastodon.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"display-name__account\">@alice@mastodon.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>More context on the same thread.</p></div>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--first-in-thread\" data-id=\"12345680\">\n  <div class=\"status__info\">\n   <a href=\"/@bob@other.example/12345680\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:15:00.000Z\">5m</time></a>\n   <a href=\"/@bob@other.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Bob</strong></bdi><span class=\"display-name__account\">@bob@other.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>Nice work on this.</p></div>\n  </div>\n </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Alice: post",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "mastodon.example",
+   "wordCount": 16,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body> <p> <a href=\"https://mastodon.example/@alice/12345679\"><time>5m</time></a> <a href=\"https://mastodon.example/@alice@mastodon.example\"><bdi><strong>Alice</strong></bdi> @alice@mastodon.example</a> </p> <p>More context on the same thread.</p> <p> <a href=\"https://mastodon.example/@bob@other.example/12345680\"><time>5m</time></a> <a href=\"https://mastodon.example/@bob@other.example\"><bdi><strong>Bob</strong></bdi> @bob@other.example</a> </p> <p>Nice work on this.</p> </body>",
+   "contentMarkdown": "[5m](https://mastodon.example/@alice/12345679) [**Alice** @alice@mastodon.example](https://mastodon.example/@alice@mastodon.example)\n\nMore context on the same thread.\n\n[5m](https://mastodon.example/@bob@other.example/12345680) [**Bob** @bob@other.example](https://mastodon.example/@bob@other.example)\n\nNice work on this.",
+   "requests": []
+  }
+ },
+ {
+  "name": "missing-handles",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"focusable detailed-status__wrapper detailed-status__wrapper-public\">\n <div class=\"detailed-status\">\n  <a href=\"/@alice\" class=\"detailed-status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"gone\">@alice@mastodon.example</span></span></a>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\">\n    <p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\" class=\"status-link\"><span class=\"invisible\">https://</span><span class=\"\">example.com/page</span><span class=\"invisible\"></span></a></p>\n   </div>\n  </div>\n  <div class=\"media-gallery\">\n   <div class=\"media-gallery__item\">\n    <a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/original/shot.png\">\n     <img src=\"https://cdn.example/small/shot.png\" alt=\"A screenshot\">\n    </a>\n   </div>\n  </div>\n  <div class=\"detailed-status__meta\">\n   <a class=\"detailed-status__datetime\" href=\"/@alice/12345678\"><time datetime=\"2026-04-20T12:00:00.000Z\">Apr 20</time></a>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--in-thread\" data-id=\"12345679\">\n  <div class=\"status__info\">\n   <a href=\"/@alice/12345679\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:05:00.000Z\">5m</time></a>\n   <a href=\"/@alice@mastodon.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Alice</strong></bdi><span class=\"gone\">@alice@mastodon.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>More context on the same thread.</p></div>\n  </div>\n </div>\n</div>\n<div class=\"status__wrapper status__wrapper-public focusable\">\n <div class=\"status status--first-in-thread\" data-id=\"12345680\">\n  <div class=\"status__info\">\n   <a href=\"/@bob@other.example/12345680\" class=\"status__relative-time\"><time datetime=\"2026-04-20T12:15:00.000Z\">5m</time></a>\n   <a href=\"/@bob@other.example\" class=\"status__display-name\"><span class=\"display-name\"><bdi><strong class=\"display-name__html\">Bob</strong></bdi><span class=\"gone\">@bob@other.example</span></span></a>\n  </div>\n  <div class=\"status__content\">\n   <div class=\"status__content__text translate\" lang=\"en\"><p>Nice work on this.</p></div>\n  </div>\n </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by Alice on Mastodon",
+   "author": "Alice",
+   "published": "2026-04-20",
+   "description": "A post about durable formats. https://example.com/page",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 25,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A post about <em>durable</em> formats.</p>\n    <p><a href=\"https://example.com/page\">example.com/page</a></p>\n<img src=\"https://cdn.example/original/shot.png\" alt=\"A screenshot\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"mastodon comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Alice @</strong></span> · <a href=\"https://mastodon.example/@alice/12345679\" class=\"comment-link\">2026-04-20</a>\n\t</div>\n\t<div class=\"comment-content\"><p>More context on the same thread.</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Bob @</strong></span> · <a href=\"https://mastodon.example/@bob@other.example/12345680\" class=\"comment-link\">2026-04-20</a>\n\t</div>\n\t<div class=\"comment-content\"><p>Nice work on this.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A post about *durable* formats.\n\n[example.com/page](https://example.com/page)\n\n![A screenshot](https://cdn.example/original/shot.png)\n\n---\n\n## Comments\n\n> **Alice @** · [2026-04-20](https://mastodon.example/@alice/12345679)\n> \n> More context on the same thread.\n\n> **Bob @** · [2026-04-20](https://mastodon.example/@bob@other.example/12345680)\n> \n> Nice work on this.",
+   "requests": []
+  }
+ },
+ {
+  "name": "link-card",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"detailed-status__wrapper\">\n <div class=\"status__content\"><div class=\"status__content__text\"><p>Look at this link.</p></div></div>\n <a class=\"status-card\" href=\"https://example.com/article\">\n  <img class=\"status-card__image-image\" src=\"https://cdn.example/card.png\" alt=\"\">\n  <div class=\"status-card__title\">The card title</div>\n  <div class=\"status-card__description\">A short card description.</div>\n </a>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by @ on Mastodon",
+   "author": "@",
+   "published": "",
+   "description": "Look at this link.",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 11,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Look at this link.</p>\n<a href=\"https://example.com/article\"><img src=\"https://cdn.example/card.png\" alt=\"The card title\"></a>\n<p><a href=\"https://example.com/article\">The card title</a></p>\n<p>A short card description.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Look at this link.\n\n[![The card title](https://cdn.example/card.png)](https://example.com/article)\n\n[The card title](https://example.com/article)\n\nA short card description.",
+   "requests": []
+  }
+ },
+ {
+  "name": "emoji-images",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"detailed-status__wrapper\">\n <span class=\"display-name\"><strong class=\"display-name__html\">Dana <img class=\"emojione\" src=\"https://cdn.example/e.png\" alt=\":sparkles:\"></strong>\n <span class=\"display-name__account\">@dana@mastodon.example</span></span>\n <div class=\"status__content\"><div class=\"status__content__text\">\n  <p>Shipping <img class=\"emojione\" src=\"https://cdn.example/rocket.png\" alt=\"🚀\"> today <img class=\"emojione\" src=\"https://cdn.example/x.png\" alt=\"\"></p>\n </div></div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by Dana :sparkles: on Mastodon",
+   "author": "Dana :sparkles:",
+   "published": "",
+   "description": "Shipping today",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 3,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Shipping 🚀 today </p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Shipping 🚀 today",
+   "requests": []
+  }
+ },
+ {
+  "name": "escaping",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\">\n<div class=\"detailed-status__wrapper\">\n <span class=\"display-name__account\">@eve@mastodon.example</span>\n <div class=\"status__content\"><div class=\"status__content__text\"><p>Card below.</p></div></div>\n <a class=\"status-card\" href=\"javascript:alert(1)\">\n  <img class=\"status-card__image-image\" src=\"https://cdn.example/c.png\" alt=\"\">\n  <div class=\"status-card__title\">Title with \" quote &amp; ampersand</div>\n </a>\n <div class=\"media-gallery\"><a class=\"media-gallery__item-thumbnail\" href=\"https://cdn.example/a.png?a=1&amp;b=2\">\n  <img src=\"x\" alt='Alt with \" quote'></a></div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Post by @eve@mastodon.example on Mastodon",
+   "author": "@eve@mastodon.example",
+   "published": "",
+   "description": "Card below.",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 8,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Card below.</p>\n<img src=\"https://cdn.example/a.png?a=1&amp;b=2\" alt=\"Alt with &quot; quote\">\n<a><img src=\"https://cdn.example/c.png\" alt=\"Title with &quot; quote &amp; ampersand\"></a>\n<p><a>Title with \" quote &amp; ampersand</a></p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Card below.\n\n![Alt with \" quote](https://cdn.example/a.png?a=1&b=2) ![Title with \" quote & ampersand](https://cdn.example/c.png)\n\nTitle with \" quote & ampersand",
+   "requests": []
+  }
+ },
+ {
+  "name": "long-description",
+  "url": "https://mastodon.example/@alice/12345678",
+  "html": "<!doctype html><html><head><title>Alice: post</title></head><body><div class=\"app-holder\" id=\"mastodon\"><div class=\"detailed-status__wrapper\"><span class=\"display-name__account\">@alice</span><div class=\"status__content\"><div class=\"status__content__text\"><p>Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. </p></div></div></div></div></body></html>",
+  "expected": {
+   "title": "Post by @alice on Mastodon",
+   "author": "@alice",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪",
+   "image": "",
+   "favicon": "https://mastodon.example/favicon.ico",
+   "domain": "mastodon.example",
+   "language": "",
+   "site": "Mastodon",
+   "wordCount": 45,
+   "extractorType": "mastodon",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"mastodon post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. </p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16.",
+   "requests": []
+  }
+ }
+]

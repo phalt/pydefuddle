@@ -1,0 +1,22 @@
+{
+  "title": "City Approves Transit Expansion",
+  "author": "Jordan Blake",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://logo-substring-wrapper/favicon.ico",
+  "domain": "logo-substring-wrapper",
+  "language": "",
+  "site": "Example Daily",
+  "wordCount": 520,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jordan Blake"
+    }
+  ]
+}

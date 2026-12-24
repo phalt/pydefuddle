@@ -1,0 +1,27 @@
+{
+  "title": "Learning Through Practice",
+  "author": "",
+  "published": "2026-10-27",
+  "description": "",
+  "image": "",
+  "favicon": "https://example.com/favicon.ico",
+  "domain": "example.com",
+  "language": "en",
+  "site": "Example Blog",
+  "wordCount": 50,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Blog"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-10-27"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "开发者 - Obsidian 中文帮助",
+  "author": "",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://obsidian-publish-cjk/favicon.ico",
+  "domain": "obsidian-publish-cjk",
+  "language": "en",
+  "site": "Obsidian 中文帮助",
+  "wordCount": 73,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Obsidian 中文帮助"
+    }
+  ]
+}

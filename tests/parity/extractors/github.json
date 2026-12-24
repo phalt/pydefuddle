@@ -1,0 +1,272 @@
+[
+ {
+  "name": "issue",
+  "url": "https://github.com/wren/reader/issues/318",
+  "html": "<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"expected-hostname\" content=\"github.com\">\n<title>Content is dropped after an unclosed table · Issue #318 · wren/reader</title></head><body>\n<div data-testid=\"issue-viewer-issue-container\">\n  <div data-testid=\"issue-metadata-sticky\"><a data-testid=\"issue-body-header-author\" href=\"/wren-keeper\">wren-keeper</a>\n    <relative-time datetime=\"2026-02-11T08:15:00Z\">Feb 11, 2026</relative-time></div>\n  <div data-testid=\"issue-body-viewer\"><div class=\"markdown-body\">\n    <h2>What happened</h2>\n    <p>The parser drops the rest of a document after it meets a table with no closing tag, which\n    loses about half of the article on three of the pages I tried.</p>\n    <div class=\"highlight highlight-source-ts\" data-snippet-clipboard-copy-content=\"const x = 1;\">\n      <pre><span class=\"pl-k\">const</span> x = <span class=\"pl-c1\">1</span>;</pre></div>\n    <button data-testid=\"copy-button\">Copy</button>\n    <div class=\"zeroclipboard-container\"></div>\n  </div></div>\n</div>\n<div data-wrapper-timeline-id=\"IC_1\"><div class=\"react-issue-comment\">\n  <a class=\"ActivityHeader-module__AuthorLink--iofTU\" href=\"/field-mouse\">field-mouse</a>\n  <relative-time datetime=\"2026-02-11T09:00:00Z\">Feb 11, 2026</relative-time>\n  <div class=\"markdown-body\"><p>I can reproduce this on the same three pages, and on one more where\n  the table is inside a figure.</p></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_1\"><div class=\"react-issue-comment\">\n  <a class=\"ActivityHeader-module__AuthorLink--iofTU\" href=\"/duplicate\">duplicate</a>\n  <div class=\"markdown-body\"><p>A repeated timeline id, which is only counted once.</p></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_2\"><div class=\"react-issue-comment\">\n  <a href=\"https://github.com/far-field?tab=overview\" data-hovercard-url=\"/users/far-field\">far-field</a>\n  <relative-time datetime=\"2026-02-12T14:20:00Z\">Feb 12, 2026</relative-time>\n  <div class=\"markdown-body\"><p>The fix is to keep the remaining siblings when the table parse fails.</p></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_3\"><div class=\"react-issue-comment\">\n  <a class=\"ActivityHeader-module__AuthorLink--iofTU\">no href at all</a>\n  <div class=\"markdown-body\"><button>only a button</button></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_4\"><div class=\"not-a-comment\">\n  <div class=\"markdown-body\"><p>Not a comment container, so it is skipped.</p></div>\n</div></div>\n</body></html>",
+  "expected": {
+   "title": "Content is dropped after an unclosed table · Issue #318 · wren/reader",
+   "author": "wren-keeper",
+   "published": "2026-02-11T08:15:00Z",
+   "description": "What happened The parser drops the rest of a document after it meets a table with no closing tag, which loses about half of the arti",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "GitHub - wren/reader",
+   "wordCount": 77,
+   "extractorType": "github",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "expected-hostname",
+     "property": null,
+     "content": "github.com"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"github post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<h2>What happened</h2>\n    <p>The parser drops the rest of a document after it meets a table with no closing tag, which\n    loses about half of the article on three of the pages I tried.</p>\n    <pre><code class=\"language-ts\" data-lang=\"ts\">const x = 1;</code></pre>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"github comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>field-mouse</strong></span> · <span class=\"comment-date\">2026-02-11</span>\n\t</div>\n\t<div class=\"comment-content\"><p>I can reproduce this on the same three pages, and on one more where\n  the table is inside a figure.</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Unknown</strong></span> · <span class=\"comment-date\">2026-02-12</span>\n\t</div>\n\t<div class=\"comment-content\"><p>The fix is to keep the remaining siblings when the table parse fails.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "## What happened\n\nThe parser drops the rest of a document after it meets a table with no closing tag, which loses about half of the article on three of the pages I tried.\n\n```ts\nconst x = 1;\n```\n\n---\n\n## Comments\n\n> **field-mouse** · 2026-02-11\n> \n> I can reproduce this on the same three pages, and on one more where the table is inside a figure.\n\n> **Unknown** · 2026-02-12\n> \n> The fix is to keep the remaining siblings when the table parse fails.",
+   "requests": []
+  }
+ },
+ {
+  "name": "issue-without-replies",
+  "url": "https://github.com/wren/reader/issues/318",
+  "html": "<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"expected-hostname\" content=\"github.com\">\n<title>Content is dropped after an unclosed table · Issue #318 · wren/reader</title></head><body>\n<div data-testid=\"issue-viewer-issue-container\">\n  <div data-testid=\"issue-metadata-sticky\"><a data-testid=\"issue-body-header-author\" href=\"/wren-keeper\">wren-keeper</a>\n    <relative-time datetime=\"2026-02-11T08:15:00Z\">Feb 11, 2026</relative-time></div>\n  <div data-testid=\"issue-body-viewer\"><div class=\"markdown-body\">\n    <h2>What happened</h2>\n    <p>The parser drops the rest of a document after it meets a table with no closing tag, which\n    loses about half of the article on three of the pages I tried.</p>\n    <div class=\"highlight highlight-source-ts\" data-snippet-clipboard-copy-content=\"const x = 1;\">\n      <pre><span class=\"pl-k\">const</span> x = <span class=\"pl-c1\">1</span>;</pre></div>\n    <button data-testid=\"copy-button\">Copy</button>\n    <div class=\"zeroclipboard-container\"></div>\n  </div></div>\n</div>\n<div data-wrapper-timeline-id=\"IC_1\"><div class=\"react-issue-comment\">\n  <a class=\"ActivityHeader-module__AuthorLink--iofTU\" href=\"/field-mouse\">field-mouse</a>\n  <relative-time datetime=\"2026-02-11T09:00:00Z\">Feb 11, 2026</relative-time>\n  <div class=\"markdown-body\"><p>I can reproduce this on the same three pages, and on one more where\n  the table is inside a figure.</p></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_1\"><div class=\"react-issue-comment\">\n  <a class=\"ActivityHeader-module__AuthorLink--iofTU\" href=\"/duplicate\">duplicate</a>\n  <div class=\"markdown-body\"><p>A repeated timeline id, which is only counted once.</p></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_2\"><div class=\"react-issue-comment\">\n  <a href=\"https://github.com/far-field?tab=overview\" data-hovercard-url=\"/users/far-field\">far-field</a>\n  <relative-time datetime=\"2026-02-12T14:20:00Z\">Feb 12, 2026</relative-time>\n  <div class=\"markdown-body\"><p>The fix is to keep the remaining siblings when the table parse fails.</p></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_3\"><div class=\"react-issue-comment\">\n  <a class=\"ActivityHeader-module__AuthorLink--iofTU\">no href at all</a>\n  <div class=\"markdown-body\"><button>only a button</button></div>\n</div></div>\n<div data-wrapper-timeline-id=\"IC_4\"><div class=\"not-a-comment\">\n  <div class=\"markdown-body\"><p>Not a comment container, so it is skipped.</p></div>\n</div></div>\n</body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "Content is dropped after an unclosed table · Issue #318 · wren/reader",
+   "author": "wren-keeper",
+   "published": "2026-02-11T08:15:00Z",
+   "description": "What happened The parser drops the rest of a document after it meets a table with no closing tag, which loses about half of the arti",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "GitHub - wren/reader",
+   "wordCount": 37,
+   "extractorType": "github",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "expected-hostname",
+     "property": null,
+     "content": "github.com"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"github post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<h2>What happened</h2>\n    <p>The parser drops the rest of a document after it meets a table with no closing tag, which\n    loses about half of the article on three of the pages I tried.</p>\n    <pre><code class=\"language-ts\" data-lang=\"ts\">const x = 1;</code></pre>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "## What happened\n\nThe parser drops the rest of a document after it meets a table with no closing tag, which loses about half of the article on three of the pages I tried.\n\n```ts\nconst x = 1;\n```",
+   "requests": []
+  }
+ },
+ {
+  "name": "issue-author-fallbacks",
+  "url": "https://github.com/wren/reader/issues/318",
+  "html": "<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"expected-hostname\" content=\"github.com\">\n<title>Content is dropped after an unclosed table · Issue #318 · wren/reader</title></head><body>\n<div data-testid=\"issue-viewer-issue-container\">\n  <div data-testid=\"issue-metadata-sticky\"><a aria-label=\"wren-keeper profile\">wren-keeper</a>\n    <relative-time datetime=\"2026-02-11T08:15:00Z\">Feb 11, 2026</relative-time></div>\n  <div data-testid=\"issue-body-viewer\"><div class=\"markdown-body\">\n    <h2>What happened</h2>\n    <p>The parser drops the rest of a document after it meets a table with no closing tag, which\n    loses about half of the article on three of the pages I tried.</p>\n    <div class=\"highlight highlight-source-ts\" data-snippet-clipboard-copy-content=\"const x = 1;\">\n      <pre><span class=\"pl-k\">const</span> x = <span class=\"pl-c1\">1</span>;</pre></div>\n    <button data-testid=\"copy-button\">Copy</button>\n    <div class=\"zeroclipboard-container\"></div>\n  </div></div>\n</div></body></html>",
+  "expected": {
+   "title": "Content is dropped after an unclosed table · Issue #318 · wren/reader",
+   "author": "Unknown",
+   "published": "2026-02-11T08:15:00Z",
+   "description": "What happened The parser drops the rest of a document after it meets a table with no closing tag, which loses about half of the arti",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "GitHub - wren/reader",
+   "wordCount": 37,
+   "extractorType": "github",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "expected-hostname",
+     "property": null,
+     "content": "github.com"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"github post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<h2>What happened</h2>\n    <p>The parser drops the rest of a document after it meets a table with no closing tag, which\n    loses about half of the article on three of the pages I tried.</p>\n    <pre><code class=\"language-ts\" data-lang=\"ts\">const x = 1;</code></pre>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "## What happened\n\nThe parser drops the rest of a document after it meets a table with no closing tag, which loses about half of the article on three of the pages I tried.\n\n```ts\nconst x = 1;\n```",
+   "requests": []
+  }
+ },
+ {
+  "name": "issue-without-container",
+  "url": "https://github.com/wren/reader/issues/318",
+  "html": "<html lang=\"en\"><head><meta charset=\"utf-8\">\n<meta name=\"expected-hostname\" content=\"github.com\">\n<title>Content is dropped after an unclosed table · Issue #318 · wren/reader</title></head><body></body></html>",
+  "expected": {
+   "title": "Content is dropped after an unclosed table · Issue #318",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "wren/reader",
+   "wordCount": 0,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "expected-hostname",
+     "property": null,
+     "content": "github.com"
+    }
+   ],
+   "content": "<body></body>",
+   "contentMarkdown": "",
+   "requests": []
+  }
+ },
+ {
+  "name": "pull-request",
+  "url": "https://github.com/wren/reader/pull/42",
+  "html": "<html lang=\"en\"><head><meta name=\"octolytics-url\" content=\"https://collector.github.com/github/collect\">\n<title>Keep the siblings of an unclosed table &#183; Pull Request #42 &#183; wren/reader</title></head><body>\n<div class=\"pull-discussion-timeline\">\n<div class=\"timeline-comment-group\" id=\"issue-1001\">\n  <div id=\"pullrequest-2001\" class=\"timeline-comment\">\n    <h3><strong><a class=\"author\" href=\"/wren-keeper\">wren-keeper</a></strong> commented\n      <relative-time datetime=\"2026-02-13T10:30:00Z\">Feb 13, 2026</relative-time></h3>\n    <div class=\"comment-body markdown-body\">\n      <h2>Summary</h2>\n      <p>Keeps every sibling after a table that never closes, which is what the browser does when it\n      parses the same markup.</p>\n      <div class=\"highlight\"><pre>if (!table.closed) keep(siblings);</pre></div>\n    </div>\n  </div>\n</div>\n<div class=\"timeline-comment\" id=\"issuecomment-3001\">\n  <h3><a class=\"author\" href=\"/field-mouse\">field-mouse</a> commented\n    <relative-time datetime=\"2026-02-13T11:00:00Z\">Feb 13, 2026</relative-time></h3>\n  <div class=\"comment-body markdown-body\"><p>Looks right. Could you add the figure case to the tests as\n  well, since that is the one I hit first?</p></div>\n</div>\n<div class=\"review-comment\" id=\"discussion_r4001\">\n  <h3><a class=\"author\" href=\"/far-field\">far-field</a> reviewed\n    <relative-time datetime=\"2026-02-13T12:00:00Z\">Feb 13, 2026</relative-time></h3>\n  <div class=\"comment-body markdown-body\"><p>Nit: the helper reads better as a guard clause.</p></div>\n</div>\n<div class=\"review-comment\" id=\"discussion_r4002\">\n  <h3><a class=\"author\" href=\"/empty\">empty</a></h3>\n  <div class=\"comment-body markdown-body\"><button>no prose</button></div>\n</div>\n<div class=\"review-comment\" id=\"discussion_r4003\">\n  <h3><a class=\"author\" href=\"/nobody\">nobody</a></h3>\n</div>\n</div>\n</body></html>",
+  "expected": {
+   "title": "Keep the siblings of an unclosed table · Pull Request #42 · wren/reader",
+   "author": "wren-keeper",
+   "published": "2026-02-13T10:30:00Z",
+   "description": "Summary Keeps every sibling after a table that never closes, which is what the browser does when it parses the same markup. ",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "GitHub - wren/reader",
+   "wordCount": 62,
+   "extractorType": "github",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "octolytics-url",
+     "property": null,
+     "content": "https://collector.github.com/github/collect"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"github post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<h2>Summary</h2>\n      <p>Keeps every sibling after a table that never closes, which is what the browser does when it\n      parses the same markup.</p>\n      <pre><code>if (!table.closed) keep(siblings);</code></pre>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"github comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>field-mouse</strong></span> · <span class=\"comment-date\">2026-02-13</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Looks right. Could you add the figure case to the tests as\n  well, since that is the one I hit first?</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>far-field</strong></span> · <span class=\"comment-date\">2026-02-13</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Nit: the helper reads better as a guard clause.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "## Summary\n\nKeeps every sibling after a table that never closes, which is what the browser does when it parses the same markup.\n\n```\nif (!table.closed) keep(siblings);\n```\n\n---\n\n## Comments\n\n> **field-mouse** · 2026-02-13\n> \n> Looks right. Could you add the figure case to the tests as well, since that is the one I hit first?\n\n> **far-field** · 2026-02-13\n> \n> Nit: the helper reads better as a guard clause.",
+   "requests": []
+  }
+ },
+ {
+  "name": "pull-request-without-replies",
+  "url": "https://github.com/wren/reader/pull/42",
+  "html": "<html lang=\"en\"><head><meta name=\"octolytics-url\" content=\"https://collector.github.com/github/collect\">\n<title>Keep the siblings of an unclosed table &#183; Pull Request #42 &#183; wren/reader</title></head><body>\n<div class=\"pull-discussion-timeline\">\n<div class=\"timeline-comment-group\" id=\"issue-1001\">\n  <div id=\"pullrequest-2001\" class=\"timeline-comment\">\n    <h3><strong><a class=\"author\" href=\"/wren-keeper\">wren-keeper</a></strong> commented\n      <relative-time datetime=\"2026-02-13T10:30:00Z\">Feb 13, 2026</relative-time></h3>\n    <div class=\"comment-body markdown-body\">\n      <h2>Summary</h2>\n      <p>Keeps every sibling after a table that never closes, which is what the browser does when it\n      parses the same markup.</p>\n      <div class=\"highlight\"><pre>if (!table.closed) keep(siblings);</pre></div>\n    </div>\n  </div>\n</div>\n<div class=\"timeline-comment\" id=\"issuecomment-3001\">\n  <h3><a class=\"author\" href=\"/field-mouse\">field-mouse</a> commented\n    <relative-time datetime=\"2026-02-13T11:00:00Z\">Feb 13, 2026</relative-time></h3>\n  <div class=\"comment-body markdown-body\"><p>Looks right. Could you add the figure case to the tests as\n  well, since that is the one I hit first?</p></div>\n</div>\n<div class=\"review-comment\" id=\"discussion_r4001\">\n  <h3><a class=\"author\" href=\"/far-field\">far-field</a> reviewed\n    <relative-time datetime=\"2026-02-13T12:00:00Z\">Feb 13, 2026</relative-time></h3>\n  <div class=\"comment-body markdown-body\"><p>Nit: the helper reads better as a guard clause.</p></div>\n</div>\n<div class=\"review-comment\" id=\"discussion_r4002\">\n  <h3><a class=\"author\" href=\"/empty\">empty</a></h3>\n  <div class=\"comment-body markdown-body\"><button>no prose</button></div>\n</div>\n<div class=\"review-comment\" id=\"discussion_r4003\">\n  <h3><a class=\"author\" href=\"/nobody\">nobody</a></h3>\n</div>\n</div>\n</body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "Keep the siblings of an unclosed table · Pull Request #42 · wren/reader",
+   "author": "wren-keeper",
+   "published": "2026-02-13T10:30:00Z",
+   "description": "Summary Keeps every sibling after a table that never closes, which is what the browser does when it parses the same markup. ",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "GitHub - wren/reader",
+   "wordCount": 25,
+   "extractorType": "github",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "octolytics-url",
+     "property": null,
+     "content": "https://collector.github.com/github/collect"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"github post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<h2>Summary</h2>\n      <p>Keeps every sibling after a table that never closes, which is what the browser does when it\n      parses the same markup.</p>\n      <pre><code>if (!table.closed) keep(siblings);</code></pre>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "## Summary\n\nKeeps every sibling after a table that never closes, which is what the browser does when it parses the same markup.\n\n```\nif (!table.closed) keep(siblings);\n```",
+   "requests": []
+  }
+ },
+ {
+  "name": "pull-request-header-only",
+  "url": "https://github.com/wren/reader/pull/7",
+  "html": "<html lang=\"en\"><head><meta name=\"github-keyboard-shortcuts\" content=\"repository\">\n<title>A pull request with no body container &#183; Pull Request #7 &#183; wren/reader</title></head><body>\n<div class=\"gh-header-title\"><span class=\"js-issue-title\">A pull request with no body container</span></div>\n<div class=\"gh-header-meta\"><a class=\"author\" href=\"/wren-keeper\">wren-keeper</a> wants to merge 1 commit</div>\n<div class=\"discussion-timeline\"><p>No comment body anywhere, so the post content comes out empty.</p></div>\n</body></html>",
+  "expected": {
+   "title": "A pull request with no body container · Pull Request #7 · wren/reader",
+   "author": "wren-keeper",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "GitHub - wren/reader",
+   "wordCount": 0,
+   "extractorType": "github",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "github-keyboard-shortcuts",
+     "property": null,
+     "content": "repository"
+    }
+   ],
+   "content": "",
+   "contentMarkdown": "",
+   "requests": []
+  }
+ },
+ {
+  "name": "not-github",
+  "url": "https://github.com/wren/reader/issues/318",
+  "html": "<html><head><title>Content is dropped &#183; Issue #318 &#183; wren/reader</title></head><body>\n<article><p>A page on a GitHub mirror with none of the GitHub markers, so the site extractor declines it\nand the generic pipeline reads this article instead.</p></article></body></html>",
+  "expected": {
+   "title": "Content is dropped · Issue #318",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "",
+   "site": "wren/reader",
+   "wordCount": 26,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>A page on a GitHub mirror with none of the GitHub markers, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "A page on a GitHub mirror with none of the GitHub markers, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ },
+ {
+  "name": "repository-page",
+  "url": "https://github.com/wren/reader",
+  "html": "<html lang=\"en\"><head><meta name=\"expected-hostname\" content=\"github.com\">\n<title>wren/reader: a reader for long pages</title></head><body>\n<div id=\"js-repo-pjax-container\"><article class=\"markdown-body\"><p>The repository front page is neither an\nissue nor a pull request, so the site extractor declines it.</p></article></div></body></html>",
+  "expected": {
+   "title": "wren/reader: a reader for long pages",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://github.com/favicon.ico",
+   "domain": "github.com",
+   "language": "en",
+   "site": "github.com",
+   "wordCount": 18,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "expected-hostname",
+     "property": null,
+     "content": "github.com"
+    }
+   ],
+   "content": "<article><p>The repository front page is neither an issue nor a pull request, so the site extractor declines it.</p></article>",
+   "contentMarkdown": "The repository front page is neither an issue nor a pull request, so the site extractor declines it.",
+   "requests": []
+  }
+ }
+]

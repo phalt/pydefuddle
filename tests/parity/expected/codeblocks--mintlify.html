@@ -1,0 +1,15 @@
+<div> <p>The <code>mode</code> prop controls how <code>SanityImage</code> handles aspect ratio changes when you specify both <code>width</code> and <code>height</code>. Understanding the difference between <code>cover</code> and <code>contain</code> is essential for getting the exact image behavior you need.</p> <h2>The Two Modes</h2> <h3>Contain Mode (Default)</h3> <p><strong>Contain</strong> mode treats the dimensions you provide as boundaries, resizing the image to fit inside of them. The output image will match the aspect ratio of the original image—no cropping will occur.</p> <div><pre><code data-lang="tsx" class="language-tsx">&lt;SanityImage
+  id={image._id}
+  baseUrl="https://cdn.sanity.io/images/abcd1234/production/"
+  width={500}
+  height={300}
+  mode="contain" // or omit, as this is the default
+  alt="Product image"
+/&gt;</code></pre></div> <p>With contain mode, if your original image is 1200×800 (3:2 ratio) and you request 500×300 (5:3 ratio), the image will be resized to fit within those boundaries while maintaining its 3:2 aspect ratio.</p> <h3>Cover Mode</h3> <p><strong>Cover</strong> mode treats the dimensions you provide as a container, resizing the image to completely fill the dimensions. The output image will match the aspect ratio of the dimensions you provide.</p> <div><pre><code data-lang="tsx" class="language-tsx">&lt;SanityImage
+  id={image._id}
+  baseUrl="https://cdn.sanity.io/images/abcd1234/production/"
+  width={500}
+  height={300}
+  mode="cover"
+  alt="Product image"
+/&gt;</code></pre></div> <p>With cover mode, if your original image is 1200×800 (3:2 ratio) and you request 500×300 (5:3 ratio), the image will be cropped to exactly 500×300 to match your requested aspect ratio.</p> <h2>Choosing the Right Mode</h2> <p>Use <strong>contain</strong> when:</p> <ul> <li>You want to preserve the full image without any cropping</li> <li>The image might have a different aspect ratio than the display area</li> <li>You are displaying photos where every part of the image matters</li> </ul> <p>Use <strong>cover</strong> when:</p> <ul> <li>You need the image to fill a specific area completely</li> <li>Some cropping is acceptable</li> <li>You are creating thumbnails or hero images with fixed dimensions</li> </ul>   </div>

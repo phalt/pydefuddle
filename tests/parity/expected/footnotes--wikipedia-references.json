@@ -1,0 +1,27 @@
+{
+  "title": "Placeholder topic",
+  "author": "",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://en.wikipedia.org/static/favicon/wikipedia.ico",
+  "domain": "wikipedia-references",
+  "language": "",
+  "site": "Wikipedia",
+  "wordCount": 125,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Placeholder topic - Wikipedia"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Wikipedia"
+    }
+  ]
+}

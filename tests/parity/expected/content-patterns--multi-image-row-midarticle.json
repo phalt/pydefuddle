@@ -1,0 +1,16 @@
+{
+  "title": "Example Topic",
+  "author": "",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://encyclopedia.example.com/favicon.ico",
+  "domain": "encyclopedia.example.com",
+  "language": "",
+  "site": "encyclopedia.example.com",
+  "wordCount": 321,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
+}

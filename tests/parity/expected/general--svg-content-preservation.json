@@ -1,0 +1,22 @@
+{
+  "title": "Understanding Neural Networks",
+  "author": "Jane Smith",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://example.com/favicon.ico",
+  "domain": "example.com",
+  "language": "en",
+  "site": "Jane Smith",
+  "wordCount": 74,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Smith"
+    }
+  ]
+}

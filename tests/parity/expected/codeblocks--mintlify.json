@@ -1,0 +1,27 @@
+{
+  "title": "Cover vs Contain Modes",
+  "author": "",
+  "published": "",
+  "description": "Learn the difference between cover and contain modes and when to use each one",
+  "image": "",
+  "favicon": "https://mintlify/favicon.ico",
+  "domain": "mintlify",
+  "language": "en",
+  "site": "Sanity Image",
+  "wordCount": 263,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Learn the difference between cover and contain modes and when to use each one"
+    }
+  ]
+}

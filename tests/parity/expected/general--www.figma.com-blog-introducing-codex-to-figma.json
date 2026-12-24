@@ -1,0 +1,107 @@
+{
+  "title": "Building Frontend UIs with Codex and Figma",
+  "author": "",
+  "published": "February 26, 2026",
+  "description": "With Codex to Figma, teams can bring real, running interfaces into Figma to explore, refine, and make decisions together, then bring it back to Codex with design context intact.",
+  "image": "https://cdn.sanity.io/images/599r6htc/regionalized/985cfd1d6705cd02fe869198648dbd4acfa3468a-3200x1800.png?w=1200&q=70&fit=max&auto=format",
+  "favicon": "https://www.figma.com-blog-introducing-codex-to-figma/favicon.ico",
+  "domain": "figma.com-blog-introducing-codex-to-figma",
+  "language": "en",
+  "site": "Figma",
+  "wordCount": 878,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#ffffff"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "With Codex to Figma, teams can bring real, running interfaces into Figma to explore, refine, and make decisions together, then bring it back to Codex with design context intact."
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Building Frontend UIs with Codex and Figma | Figma Blog"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "With Codex to Figma, teams can bring real, running interfaces into Figma to explore, refine, and make decisions together, then bring it back to Codex with design context intact."
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://www.figma.com/blog/introducing-codex-to-figma/"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Figma"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://cdn.sanity.io/images/599r6htc/regionalized/985cfd1d6705cd02fe869198648dbd4acfa3468a-3200x1800.png?w=1200&q=70&fit=max&auto=format"
+    },
+    {
+      "name": null,
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": null,
+      "property": "og:image:height",
+      "content": "675"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:site",
+      "property": null,
+      "content": "@figma"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "Building Frontend UIs with Codex and Figma | Figma Blog"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "With Codex to Figma, teams can bring real, running interfaces into Figma to explore, refine, and make decisions together, then bring it back to Codex with design context intact."
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://cdn.sanity.io/images/599r6htc/regionalized/985cfd1d6705cd02fe869198648dbd4acfa3468a-3200x1800.png?w=1200&q=70&fit=max&auto=format"
+    },
+    {
+      "name": "twitter:image:width",
+      "property": null,
+      "content": "1200"
+    },
+    {
+      "name": "twitter:image:height",
+      "property": null,
+      "content": "675"
+    }
+  ]
+}

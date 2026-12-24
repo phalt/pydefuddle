@@ -1,0 +1,27 @@
+{
+  "title": "Weekly Project Review",
+  "author": "Jane Smith",
+  "published": "",
+  "description": "Test for rehype-pretty-copy injected button and style elements inside code blocks",
+  "image": "",
+  "favicon": "https://rehype-pretty-copy/favicon.ico",
+  "domain": "rehype-pretty-copy",
+  "language": "",
+  "site": "Jane Smith",
+  "wordCount": 127,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Test for rehype-pretty-copy injected button and style elements inside code blocks"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Smith"
+    }
+  ]
+}

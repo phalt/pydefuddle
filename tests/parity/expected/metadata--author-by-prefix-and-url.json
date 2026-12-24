@@ -1,0 +1,22 @@
+{
+  "title": "The Future of Cloud Storage",
+  "author": "Dr Jane Smith",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://blog.example.com/favicon.ico",
+  "domain": "blog.example.com",
+  "language": "en",
+  "site": "Dr Jane Smith",
+  "wordCount": 56,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Dr Jane Smith - https://blog.example.com/"
+    }
+  ]
+}

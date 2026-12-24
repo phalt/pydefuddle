@@ -1,0 +1,22 @@
+{
+  "title": "Installation Guide — Example Blog",
+  "author": "Jane Doe",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://www.example.org/favicon.ico",
+  "domain": "example.org",
+  "language": "en",
+  "site": "Jane Doe",
+  "wordCount": 297,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Doe"
+    }
+  ]
+}

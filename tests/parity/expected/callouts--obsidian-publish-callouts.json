@@ -1,0 +1,22 @@
+{
+  "title": "Callouts",
+  "author": "",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://publish.example.com/favicon.ico",
+  "domain": "publish.example.com",
+  "language": "en",
+  "site": "Example Help",
+  "wordCount": 110,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Help"
+    }
+  ]
+}

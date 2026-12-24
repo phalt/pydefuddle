@@ -1,0 +1,22 @@
+{
+  "title": "Array - JavaScript",
+  "author": "",
+  "published": "",
+  "description": "The Array object enables storing a collection of multiple items under a single variable name.",
+  "image": "",
+  "favicon": "https://developer.mozilla.org-en-us-docs-web-javascript-reference-global_objects-array/favicon.ico",
+  "domain": "developer.mozilla.org-en-us-docs-web-javascript-reference-global_objects-array",
+  "language": "",
+  "site": "MDN",
+  "wordCount": 340,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "The Array object enables storing a collection of multiple items under a single variable name."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Oil Prices Rise After New Trade Agreement",
+  "author": "Jane Reporter",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://example.com/favicon.ico",
+  "domain": "example.com",
+  "language": "en",
+  "site": "Jane Reporter",
+  "wordCount": 46,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Reporter"
+    }
+  ]
+}

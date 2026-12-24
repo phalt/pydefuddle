@@ -1,0 +1,16 @@
+{
+  "title": "A Sample Article",
+  "author": "author_one",
+  "published": "2025-01-15",
+  "description": "A Sample Article - by author_one on Hacker News",
+  "image": "",
+  "favicon": "https://news.ycombinator.com/favicon.ico",
+  "domain": "news.ycombinator.com",
+  "language": "",
+  "site": "Hacker News",
+  "wordCount": 83,
+  "extractorType": "hackernews",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
+}

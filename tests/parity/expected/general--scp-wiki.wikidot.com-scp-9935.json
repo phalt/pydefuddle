@@ -1,0 +1,27 @@
+{
+  "title": "SCP-9935 - SCP Foundation",
+  "author": "",
+  "published": "",
+  "description": "The SCP Foundation's 'top-secret' archives, declassified for your enjoyment.",
+  "image": "",
+  "favicon": "https://scp-wiki.wikidot.com-scp-9935/favicon.ico",
+  "domain": "scp-wiki.wikidot.com-scp-9935",
+  "language": "en",
+  "site": "scp-wiki.wikidot.com-scp-9935",
+  "wordCount": 237,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "The SCP Foundation's 'top-secret' archives, declassified for your enjoyment."
+    },
+    {
+      "name": "keywords",
+      "property": null,
+      "content": "scp, foundation, wiki"
+    }
+  ]
+}

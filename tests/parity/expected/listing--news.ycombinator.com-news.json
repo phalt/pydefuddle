@@ -1,0 +1,16 @@
+{
+  "title": "Hacker News",
+  "author": "",
+  "published": "",
+  "description": "",
+  "image": "",
+  "favicon": "https://news.ycombinator.com/favicon.ico",
+  "domain": "news.ycombinator.com",
+  "language": "",
+  "site": "Hacker News",
+  "wordCount": 82,
+  "extractorType": "hackernews",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
+}

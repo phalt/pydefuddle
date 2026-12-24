@@ -1,0 +1,32 @@
+{
+  "title": "Notes on Distributed Training Methods This Week",
+  "author": "",
+  "published": "2026-04-15T00:00:00.000Z",
+  "description": "",
+  "image": "",
+  "favicon": "https://linked-category/favicon.ico",
+  "domain": "linked-category",
+  "language": "en",
+  "site": "Example Newsletter",
+  "wordCount": 283,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Notes on Distributed Training Methods This Week"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Newsletter"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-04-15T00:00:00.000Z"
+    }
+  ]
+}

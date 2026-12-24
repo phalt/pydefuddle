@@ -1,0 +1,52 @@
+{
+  "title": "Post by Alice on mastodon.example",
+  "author": "Alice",
+  "published": "2026-04-20",
+  "description": "This is a sample post about something interesting. Check out this link! https://example.com/interesting",
+  "image": "",
+  "favicon": "https://mastodon.example/favicon.ico",
+  "domain": "mastodon.example",
+  "language": "en",
+  "site": "mastodon.example",
+  "wordCount": 76,
+  "extractorType": "mastodon",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "mastodon.example"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Alice (@alice@mastodon.example)"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://mastodon.example/@alice/12345678"
+    },
+    {
+      "name": null,
+      "property": "og:published_time",
+      "content": "2026-04-20T12:00:00Z"
+    },
+    {
+      "name": null,
+      "property": "profile:username",
+      "content": "alice@mastodon.example"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "This is a sample post about something interesting. Check out this link!"
+    }
+  ]
+}

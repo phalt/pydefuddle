@@ -1,0 +1,8 @@
+<main>  <p>Here is a generator-based implementation:</p>  <pre><code data-lang="python" class="language-python">def fibonacci_generator(n):
+    a, b = 0, 1
+    for _ in range(n):
+        yield a
+        a, b = b, a + b
+
+for num in fibonacci_generator(10):
+    print(num)</code></pre> <p>This uses Python's <code>yield</code> keyword to lazily produce each number.</p> </main>
