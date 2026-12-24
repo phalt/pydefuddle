@@ -7,14 +7,8 @@ from typing import Any
 from pydefuddle._js import JsRegExp, js_re, trim, utf16
 from pydefuddle._url import parse_url
 from pydefuddle.dom import Document, Element
+from pydefuddle.types import MetaTagItem
 from pydefuddle.utils import count_words
-
-
-@dataclass
-class MetaTagItem:
-    name: str | None = None
-    property: str | None = None
-    content: str | None = None
 
 
 @dataclass

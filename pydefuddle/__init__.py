@@ -1,5 +1,14 @@
-from pydefuddle.defuddle import Defuddle, defuddle
+from pydefuddle.defuddle import Defuddle, defuddle, defuddle_async
 from pydefuddle.markdown import html_to_markdown
-from pydefuddle.types import DebugRemoval, DefuddleOptions, DefuddleResult
+from pydefuddle.types import DebugRemoval, DefuddleOptions, DefuddleResult, MetaTagItem
 
-__all__ = ["DebugRemoval", "Defuddle", "DefuddleOptions", "DefuddleResult", "defuddle", "html_to_markdown"]
+__all__ = [
+    "DebugRemoval",
+    "Defuddle",
+    "DefuddleOptions",
+    "DefuddleResult",
+    "MetaTagItem",
+    "defuddle",
+    "defuddle_async",
+    "html_to_markdown",
+]
