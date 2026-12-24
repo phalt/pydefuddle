@@ -1,18 +1,23 @@
 # pydefuddle
 
-Python implementation of [Defuddle](https://github.com/kepano/defuddle) — extract and clean web content as Markdown.
+Extract the main content of a web page as clean Markdown, with its metadata.
 
-Pass any HTML string (or a URL via the CLI) and get back clean, readable Markdown with rich metadata extracted from the page.
+pydefuddle is a Python port of [Defuddle](https://github.com/kepano/defuddle). It follows Defuddle 0.19.13 and gives the
+same Markdown, character by character, on all 232 of upstream's test pages that do not need a site extractor. See
+[docs/parity.md](docs/parity.md) for the results, the known gaps and the way to update.
 
 ## Features
 
-- **Content extraction** — finds the main article body, removes ads, navbars, sidebars, comments, cookie notices, paywalls, and other clutter
-- **Metadata extraction** — title, author, published date, description, image, favicon, domain, language, site name via OpenGraph, Twitter Cards, Schema.org, and DOM fallbacks
-- **Markdown conversion** — clean ATX-style Markdown with properly fenced code blocks (with language tags), tables, figures, and footnotes
-- **Code block handling** — detects syntax highlighter markup from Prism, Highlight.js, Shiki, and others; normalises indentation and strips UI chrome (copy buttons, toolbars)
-- **Image processing** — promotes lazy-loaded images, picks the highest-res srcset source, removes tracking pixels
-- **CLI** — fetch any URL and copy the Markdown to your clipboard in one command
-- **Raw Python** — only standard library + BeautifulSoup4, markdownify, click, httpx, rich, pyperclip
+- **Content extraction.** Finds the article. Removes ads, navigation, sidebars, cookie notices and other clutter.
+- **Metadata.** Title, author, date, description, image, favicon, domain, language and site name.
+- **Markdown.** Tables, code blocks with their language, footnotes, callouts, figures, and embedded videos and posts.
+- **Math.** Converts MathML, KaTeX and MathJax to LaTeX.
+- **Images.** Resolves lazy images, uses the largest `srcset` source and removes tracking pixels.
+- **CLI.** Fetches a URL and copies its Markdown to the clipboard.
+- **Pure Python.** There is no Node and no compiled extension.
+
+Site extractors, for example for Hacker News, Reddit, X and GitHub, are not ported. pydefuddle uses the generic pipeline
+on those sites.
 
 ## Installation
 
@@ -42,16 +47,21 @@ print(result.published)  # "2024-03-15"
 print(result.markdown)   # Clean Markdown string
 ```
 
-### `defuddle(html, url="", **options)` — convenience function
+### `defuddle(html, url="", **options)`
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `markdown` | bool | `True` | Convert to Markdown (set `False` for clean HTML only) |
-| `remove_low_scoring` | bool | `True` | Remove low-signal blocks via content scoring |
-| `remove_small_images` | bool | `True` | Remove tracking pixels and tiny images |
+| `markdown` | bool | `True` | Convert to Markdown. `False` gives clean HTML only |
+| `content_selector` | str | `None` | CSS selector of the main content. Turns off content detection |
+| `remove_exact_selectors` | bool | `True` | Remove elements that match known clutter selectors |
+| `remove_partial_selectors` | bool | `True` | Remove elements with a class or id that looks like clutter |
 | `remove_hidden_elements` | bool | `True` | Remove elements hidden with CSS |
-| `content_selector` | str | `None` | Override content discovery with a CSS selector |
-| `debug` | bool | `False` | Include removal debug info in result |
+| `remove_low_scoring` | bool | `True` | Remove blocks with a low content score |
+| `remove_small_images` | bool | `True` | Remove tracking pixels and very small images |
+| `remove_content_patterns` | bool | `True` | Remove bylines, read times, related posts and similar text |
+| `remove_images` | bool | `False` | Remove all images |
+| `standardize` | bool | `True` | Clean footnotes, code blocks, headings and other elements |
+| `debug` | bool | `False` | List each removed element in `result.debug` |
 
 ### `Defuddle` class
 
@@ -62,8 +72,12 @@ opts = DefuddleOptions(markdown=True, debug=True, content_selector="article")
 result = Defuddle(html, url="https://example.com", options=opts).parse()
 
 for removal in result.debug:
-    print(removal.name, removal.count, removal.selector)
+    print(removal.name, removal.selector, removal.reason, removal.text)
 ```
+
+### `html_to_markdown(html)`
+
+Converts HTML to Markdown without extraction.
 
 ### `DefuddleResult` fields
 
@@ -116,10 +130,15 @@ pydefuddle parse page.html --output article.md
 ```bash
 git clone https://github.com/phalt/pydefuddle
 cd pydefuddle
-make install   # install deps with uv
-make test      # run tests with coverage
-make format    # ruff format + lint
+make install         # install dependencies and git hooks
+make test            # run tests with coverage
+make format          # format and lint
+make parity-install  # install upstream Defuddle, needs Node
+make parity          # compare with upstream on random HTML
 ```
+
+The hooks run ruff on commit and all tests on push. [docs/parity.md](docs/parity.md) explains the parity tests and how to
+move to a new upstream release.
 
 ## Credits
 
@@ -127,4 +146,4 @@ Based on [Defuddle](https://github.com/kepano/defuddle) by Steph Ango ([@kepano]
 
 ## License
 
-MIT
+MIT. [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES) lists the projects that this code is ported from.
