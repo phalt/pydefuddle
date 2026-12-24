@@ -1,4 +1,4 @@
-.PHONY: help install format check test parity parity-install sync-upstream clean open-coverage-report release
+.PHONY: help install format check test pages parity parity-install sync-upstream clean open-coverage-report release
 
 help: ## Show this help
 	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | sort | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-20s\033[0m %s\n", $$1, $$2}'
@@ -14,6 +14,9 @@ format: ## Format and lint code with ruff
 check: ## Check format and lint, as the pre-commit hook does
 	uv run ruff format --check .
 	uv run ruff check .
+
+pages: ## Compare the output for every stored web page with upstream's (no Node needed)
+	uv run pytest -q tests/parity/test_fixtures.py tests/parity/test_extractors.py
 
 parity-install: ## Install the pinned upstream Defuddle (needs Node)
 	npm ci --ignore-scripts --prefix parity

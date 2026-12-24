@@ -12,8 +12,19 @@ pydefuddle is now a direct port of Defuddle 0.19.13, tested against that release
 - The title keeps text such as "| Site Name" when the page does not name the site, as upstream does.
 - `justhtml` and `idna` replace `beautifulsoup4`, `lxml` and `markdownify`.
 
+- A step that fails no longer raises. pydefuddle records the error in `result.errors` and goes on, as upstream does.
+- The CLI prints text about the page to stderr, and an HTTP request accepts at most 5 MB of HTML.
+
 ### Added
 
+- All 26 of upstream's site extractors. `defuddle_async` and `Defuddle.parse_async` also make the network requests that
+  some of them need. `defuddle` makes none.
+- LaTeX as MathML in `result.content`, through a port of temml.
+- Options `include_replies`, `language`, `use_async`, `fetch` and `profile`.
+- Result fields `extractor_type`, `variables`, `schema_org_data`, `meta_tags`, `errors`, `content_selector` and
+  `profile`.
+- CLI options `--json`, `--frontmatter`, `--property`, `--lang`, `--user-agent` and `--markdown`. `parse` also reads a
+  URL or stdin.
 - `html_to_markdown`, which converts HTML without extraction.
 - Options `remove_exact_selectors`, `remove_partial_selectors`, `remove_content_patterns`, `remove_images`
   and `standardize`.

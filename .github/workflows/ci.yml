@@ -1,15 +1,20 @@
 name: CI
 
+# Every branch, so that a push shows its result before there is a pull request.
 on:
   push:
-    branches: [main]
   pull_request:
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
 
 jobs:
   test:
+    name: Tests, Python ${{ matrix.python }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -22,9 +27,26 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: uv sync --all-extras --locked
       - run: make check
-      - run: uv run pytest -q
+      - run: uv run pytest -q --ignore=tests/parity
 
-  parity:
+  pages:
+    name: Web pages, Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: uv sync --all-extras --locked
+      - name: Compare every web page with the output of upstream
+        run: make pages
+
+  upstream:
+    name: Live upstream
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -36,7 +58,7 @@ jobs:
       - run: make sync-upstream
       - name: The committed upstream data must equal a fresh regeneration
         run: git add --all && git diff --cached --exit-code --stat
-      - name: Compare with upstream on generated HTML
+      - name: Compare with upstream on random HTML
         run: make parity
         env:
           PARITY_CASES: 5000
