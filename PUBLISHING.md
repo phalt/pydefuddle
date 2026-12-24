@@ -81,6 +81,9 @@ uv run pydefuddle --version
 
 ## Commit and push
 
+The `main-protection` ruleset needs signed commits, so the commit is signed. The push goes directly to `main` with your
+admin bypass.
+
 If the version and changelog are already committed, there is nothing to commit. That is true when you run a failed
 release again after this step. If `make install` installed the git hooks, each push runs all the tests again.
 
@@ -88,7 +91,7 @@ release again after this step. If `make install` installed the git hooks, each p
 if git diff --quiet HEAD; then
   echo "Nothing to commit"
 else
-  git commit -am "version <VERSION>"
+  git commit -S -am "version <VERSION>"
 fi
 git push origin main
 ```
