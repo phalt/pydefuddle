@@ -1,0 +1,329 @@
+[
+ {
+  "name": "page-with-date",
+  "url": "https://wiki.c2.com/?HarborPattern",
+  "html": "<html><head><title>Harbor Pattern</title></head><body><p>Loading the page.</p></body></html>",
+  "responses": [
+   {
+    "match": "pages/HarborPattern",
+    "body": "{\"text\": \"A pattern about harbors.\\nIt has two lines.\", \"date\": \"2004-02-18\"}"
+   }
+  ],
+  "expected": {
+   "title": "Harbor Pattern",
+   "author": "",
+   "published": "2004-02-18",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "C2 Wiki",
+   "wordCount": 11,
+   "extractorType": "c2wiki",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "A pattern about harbors.\nIt has two lines.<hr><p>Last edit 2004-02-18</p>",
+   "contentMarkdown": "A pattern about harbors. It has two lines.\n\n---\n\nLast edit 2004-02-18",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/HarborPattern",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-query-defaults-to-welcome-visitors",
+  "url": "https://wiki.c2.com/",
+  "html": "<html><head><title>C2</title></head><body><p>Loading.</p></body></html>",
+  "responses": [
+   {
+    "match": "pages/WelcomeVisitors",
+    "body": "{\"text\": \"Welcome to the wiki.\"}"
+   }
+  ],
+  "expected": {
+   "title": "Welcome Visitors",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "C2 Wiki",
+   "wordCount": 4,
+   "extractorType": "c2wiki",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "Welcome to the wiki.",
+   "contentMarkdown": "Welcome to the wiki.",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/WelcomeVisitors",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "lists-and-inline-markup",
+  "url": "https://wiki.c2.com/?ListPage",
+  "html": "<html><head><title>List Page</title></head><body><p>Loading.</p></body></html>",
+  "responses": [
+   {
+    "match": "pages/ListPage",
+    "body": "{\"text\": \"Intro line with '''bold''' and ''italic'' words.\\n*First\\n**Nested\\n*Second\\nAfter the list.\\n\\n-------\\nSee http://example.com/p?a=1&b=2 for details.\\nA picture http://example.com/photo.PNG here.\"}"
+   }
+  ],
+  "expected": {
+   "title": "List Page",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "C2 Wiki",
+   "wordCount": 20,
+   "extractorType": "c2wiki",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "Intro line with <strong>bold</strong> and <em>italic</em> words.\n<ul><li>First\n<ul><li>Nested\n</li></ul></li><li>Second\n</li></ul>After the list.\n\n<hr>\nSee <a href=\"http://example.com/p?a=1&amp;b=2\">http://example.com/p?a=1&amp;b=2</a> for details.\nA picture <img src=\"http://example.com/photo.PNG\"> here.",
+   "contentMarkdown": "Intro line with **bold** and *italic* words.\n- First\n\t- Nested\n- Second\nAfter the list.\n\n---\n\nSee [http://example.com/p?a=1&b=2](http://example.com/p?a=1&b=2) for details. A picture ![](http://example.com/photo.PNG) here.",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/ListPage",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "deep-list-jump-and-tabs",
+  "url": "https://wiki.c2.com/?TabPage",
+  "html": "<html><head><title>Tab Page</title></head><body><p>Loading.</p></body></html>",
+  "responses": [
+   {
+    "match": "pages/TabPage",
+    "body": "{\"text\": \"**First\\n**Second\\n\\tTerm:\\tThe definition.\\n\\t1. Numbered item\\n\\t* Tab bullet\\n  indented code\\nPlain tail\"}"
+   }
+  ],
+  "expected": {
+   "title": "Tab Page",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "C2 Wiki",
+   "wordCount": 13,
+   "extractorType": "c2wiki",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<ul><ul><li>First\n</li><li>Second\n</li></ul></ul><dl><dt>Term</dt><dd>The definition.\n</dd></dl><ol><li> Numbered item\n</li></ol><ul><li> Tab bullet\n</li></ul><pre>  indented code\n</pre>Plain tail",
+   "contentMarkdown": "- First\n\t- Second\n\nTerm\n\nThe definition.\n\n1. Numbered item\n- Tab bullet\n  indented code\nPlain tail",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/TabPage",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "line-continuation-and-blank-in-list",
+  "url": "https://wiki.c2.com/?ContinuedPage",
+  "html": "<html><head><title>Continued</title></head><body><p>Loading.</p></body></html>",
+  "responses": [
+   {
+    "match": "pages/ContinuedPage",
+    "body": "{\"text\": \"*Item one\\\\\\ncontinued here\\n\\n*Item two\\n\\nOut of the list.\\n\\nSecond paragraph.\"}"
+   }
+  ],
+  "expected": {
+   "title": "Continued Page",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "C2 Wiki",
+   "wordCount": 12,
+   "extractorType": "c2wiki",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<ul><li>Item one continued here\n\n</li><li>Item two\n\n</li></ul>Out of the list.\n\nSecond paragraph.",
+   "contentMarkdown": "- Item one continued here\n- Item two\nOut of the list. Second paragraph.",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/ContinuedPage",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "escapes-wiki-source",
+  "url": "https://wiki.c2.com/?XssPage",
+  "html": "<html><head><title>Xss</title></head><body><p>Loading.</p></body></html>",
+  "responses": [
+   {
+    "match": "pages/XssPage",
+    "body": "{\"text\": \"Some text <img src=x onerror=alert(1)> more text\\nIntro <script>alert(1)</script> outro\\nIntro <svg><template><img src=x onerror=alert(1)></template></svg> outro\\nSee http://example.com/p<b>x</b>\\nAnd javascript:alert(1) stays\"}"
+   }
+  ],
+  "expected": {
+   "title": "Xss Page",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "C2 Wiki",
+   "wordCount": 21,
+   "extractorType": "c2wiki",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "Some text &lt;img src=x onerror=alert(1)&gt; more text\nIntro &lt;script&gt;alert(1)&lt;/script&gt; outro\nIntro &lt;svg&gt;&lt;template&gt;&lt;img src=x onerror=alert(1)&gt;&lt;/template&gt;&lt;/svg&gt; outro\nSee <a href=\"http://example.com/p\">http://example.com/p</a>&lt;b&gt;x&lt;/b&gt;\nAnd javascript:alert(1) stays",
+   "contentMarkdown": "Some text \\<img src=x onerror=alert(1)> more text Intro \\<script>alert(1)\\</script> outro Intro \\<svg>\\<template>\\<img src=x onerror=alert(1)>\\</template>\\</svg> outro See [http://example.com/p](http://example.com/p)\\<b>x\\</b> And javascript:alert(1) stays",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/XssPage",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "empty-text-gives-nothing",
+  "url": "https://wiki.c2.com/?EmptyPage",
+  "html": "<html><head><title>Empty Page</title></head><body><article><p>The page body that the generic pipeline keeps when the extractor gives nothing at all.</p></article></body></html>",
+  "responses": [
+   {
+    "match": "pages/EmptyPage",
+    "body": "{\"text\": \"\", \"date\": \"2004-02-18\"}"
+   }
+  ],
+  "expected": {
+   "title": "Empty Page",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "wiki.c2.com",
+   "wordCount": 15,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>The page body that the generic pipeline keeps when the extractor gives nothing at all.</p></article>",
+   "contentMarkdown": "The page body that the generic pipeline keeps when the extractor gives nothing at all.",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/EmptyPage",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "request-fails",
+  "url": "https://wiki.c2.com/?OfflinePage",
+  "html": "<html><head><title>Offline Page</title></head><body><article><p>The page body that the generic pipeline keeps when the request for the wiki source fails.</p></article></body></html>",
+  "expected": {
+   "title": "Offline Page",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "wiki.c2.com",
+   "wordCount": 16,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>The page body that the generic pipeline keeps when the request for the wiki source fails.</p></article>",
+   "contentMarkdown": "The page body that the generic pipeline keeps when the request for the wiki source fails.",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/OfflinePage",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "invalid-json",
+  "url": "https://wiki.c2.com/?BrokenPage",
+  "html": "<html><head><title>Broken Page</title></head><body><article><p>The page body that the generic pipeline keeps when the wiki answers with something that is not JSON.</p></article></body></html>",
+  "responses": [
+   {
+    "match": "pages/BrokenPage",
+    "body": "<html>not json</html>"
+   }
+  ],
+  "expected": {
+   "title": "Broken Page",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://wiki.c2.com/favicon.ico",
+   "domain": "wiki.c2.com",
+   "language": "",
+   "site": "wiki.c2.com",
+   "wordCount": 18,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>The page body that the generic pipeline keeps when the wiki answers with something that is not JSON.</p></article>",
+   "contentMarkdown": "The page body that the generic pipeline keeps when the wiki answers with something that is not JSON.",
+   "requests": [
+    {
+     "url": "https://c2.com/wiki/remodel/pages/BrokenPage",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ }
+]

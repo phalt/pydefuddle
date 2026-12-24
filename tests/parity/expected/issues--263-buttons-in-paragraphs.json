@@ -9,5 +9,14 @@
   "language": "",
   "site": "LeetCode",
   "wordCount": 50,
-  "extractorType": "leetcode"
+  "extractorType": "leetcode",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Longest Special Sequence - LeetCode"
+    }
+  ]
 }

@@ -8,5 +8,9 @@
   "domain": "small-equation-image",
   "language": "en",
   "site": "small-equation-image",
-  "wordCount": 86
+  "wordCount": 86,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

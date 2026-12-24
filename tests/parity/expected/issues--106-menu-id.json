@@ -8,5 +8,15 @@
   "domain": "106-menu-id",
   "language": "",
   "site": "106-menu-id",
-  "wordCount": 66
+  "wordCount": 66,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Our restaurant menu with appetizers, main courses, and desserts."
+    }
+  ]
 }

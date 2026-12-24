@@ -8,5 +8,15 @@
   "domain": "tailwind-hidden-blog-index",
   "language": "",
   "site": "tailwind-hidden-blog-index",
-  "wordCount": 150
+  "wordCount": 150,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Latest posts from Acme Corp engineering blog."
+    }
+  ]
 }

@@ -8,5 +8,9 @@
   "domain": "whitespace-newlines",
   "language": "en",
   "site": "whitespace-newlines",
-  "wordCount": 65
+  "wordCount": 65,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

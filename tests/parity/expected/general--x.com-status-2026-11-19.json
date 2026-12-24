@@ -9,5 +9,259 @@
   "language": "en",
   "site": "X (Twitter)",
   "wordCount": 124,
-  "extractorType": "twitter"
+  "extractorType": "twitter",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover"
+    },
+    {
+      "name": "color-scheme",
+      "property": null,
+      "content": "light dark"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#FFFFFF"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#000000"
+    },
+    {
+      "name": null,
+      "property": "csp-nonce",
+      "content": "VIgupVXlaOksF9NjdypR0Q=="
+    },
+    {
+      "name": "robots",
+      "property": null,
+      "content": "index, follow"
+    },
+    {
+      "name": null,
+      "property": "fb:app_id",
+      "content": "2231777543"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "X (formerly Twitter)"
+    },
+    {
+      "name": null,
+      "property": "og:locale",
+      "content": "en_US"
+    },
+    {
+      "name": "application-name",
+      "property": null,
+      "content": "X (formerly Twitter)"
+    },
+    {
+      "name": "google-site-verification",
+      "property": null,
+      "content": "reUF-TgZq93ZGtzImw42sfYglI2hY0QiGRmfc4jeKbs"
+    },
+    {
+      "name": "facebook-domain-verification",
+      "property": null,
+      "content": "x6sdcc8b5ju3bh8nbm59eswogvg6t1"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "https://twitter3e4tixl4xyajtrzo62zg5vztmjuricljdp2c5kshju4avyoid.onion/"
+    },
+    {
+      "name": null,
+      "property": "al:ios:app_store_id",
+      "content": "333903271"
+    },
+    {
+      "name": null,
+      "property": "al:ios:app_name",
+      "content": "X"
+    },
+    {
+      "name": null,
+      "property": "al:android:package",
+      "content": "com.twitter.android"
+    },
+    {
+      "name": null,
+      "property": "al:android:app_name",
+      "content": "X"
+    },
+    {
+      "name": "apple-itunes-app",
+      "property": null,
+      "content": "app-id=333903271"
+    },
+    {
+      "name": "apple-mobile-web-app-title",
+      "property": null,
+      "content": "X (formerly Twitter)"
+    },
+    {
+      "name": "apple-mobile-web-app-capable",
+      "property": null,
+      "content": "yes"
+    },
+    {
+      "name": "apple-mobile-web-app-status-bar-style",
+      "property": null,
+      "content": "default"
+    },
+    {
+      "name": "mobile-web-app-capable",
+      "property": null,
+      "content": "yes"
+    },
+    {
+      "name": "app-version",
+      "property": null,
+      "content": "8e8fca623aea6f7bae1e03a343d93b9857ea49c4"
+    },
+    {
+      "name": "twitter-site-verification",
+      "property": null,
+      "content": "18RIGEVmvTAli9BEZw82UAXAGFBhCwpb0hWAplq4ZntSUZ5Q/FA4zQvWynLbsKrp"
+    },
+    {
+      "name": "sentry-trace",
+      "property": null,
+      "content": "db2514985a324b8cac162705efa66e11-a5ee1cd1c3fa388a-0"
+    },
+    {
+      "name": "baggage",
+      "property": null,
+      "content": "sentry-environment=production,sentry-release=8e8fca623aea6f7bae1e03a343d93b9857ea49c4,sentry-public_key=b523016f172e2f101d4f771b022ba96c,sentry-trace_id=db2514985a324b8cac162705efa66e11,sentry-org_id=30969,sentry-sampled=false,sentry-sample_rand=0.7598344217907037,sentry-sample_rate=0.003"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://x.com/kepano/status/2120597035028255136"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-11-11T19:18:26.000Z"
+    },
+    {
+      "name": null,
+      "property": "article:author",
+      "content": "https://x.com/kepano"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "kepano (@kepano) on X"
+    },
+    {
+      "name": "title",
+      "property": null,
+      "content": "kepano (@kepano) on X"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "kepano (@kepano) on X"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "corollary: if your data is stored in a database that a company can freely read and access (i.e. not end-to-end encrypted), it's only one breach away\n\ncf. Notion breach"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "corollary: if your data is stored in a database that a company can freely read and access (i.e. not end-to-end encrypted), it's only one breach away\n\ncf. Notion breach"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "corollary: if your data is stored in a database that a company can freely read and access (i.e. not end-to-end encrypted), it's only one breach away\n\ncf. Notion breach"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://pbs.twimg.com/media/HW3fUAvbAAAAhfJ?format=webp&name=large"
+    },
+    {
+      "name": null,
+      "property": "og:image:secure_url",
+      "content": "https://pbs.twimg.com/media/HW3fUAvbAAAAhfJ?format=webp&name=large"
+    },
+    {
+      "name": null,
+      "property": "og:image:type",
+      "content": "image/webp"
+    },
+    {
+      "name": null,
+      "property": "og:image:width",
+      "content": "1266"
+    },
+    {
+      "name": null,
+      "property": "og:image:height",
+      "content": "822"
+    },
+    {
+      "name": null,
+      "property": "og:image:alt",
+      "content": "We’re on Enterprise. Notion promises and advertises zero data retention with its AI providers. We still got the Fireworks notice, and I checked the export. It had both sides of the conversation, in detail. The amount of substantive information in there is insane.\n\nNotion says it used Fireworks to categorise conversations for “Insights.” Risking private Enterprise chats, after promising zero retention, so you can put those chats into categories for a usage dashboard is one of the stupidest calls I’ve seen in cybersecurity.\n\nAnd they’re trying to soften the announcement by calling the chats “unattributable.” Everyone knows that details about your org, what you're doing, and your clients, etc... end up in the conversation itself. The whole point of Enterprise zero retention is to actually fucking protect this data.\n\nThe exposure is far more serious than Notion’s wording makes it sound. It’s a massive disgrace, it deserves far more publicity than it’s getting, and I honestly don’t know how"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:site",
+      "property": null,
+      "content": "@x"
+    },
+    {
+      "name": "twitter:creator",
+      "property": null,
+      "content": "@kepano"
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://pbs.twimg.com/media/HW3fUAvbAAAAhfJ?format=webp&name=large"
+    },
+    {
+      "name": "twitter:image:alt",
+      "property": null,
+      "content": "We’re on Enterprise. Notion promises and advertises zero data retention with its AI providers. We still got the Fireworks notice, and I checked the export. It had both sides of the conversation, in detail. The amount of substantive information in there is insane.\n\nNotion says it used Fireworks to categorise conversations for “Insights.” Risking private Enterprise chats, after promising zero retention, so you can put those chats into categories for a usage dashboard is one of the stupidest calls I’ve seen in cybersecurity.\n\nAnd they’re trying to soften the announcement by calling the chats “unattributable.” Everyone knows that details about your org, what you're doing, and your clients, etc... end up in the conversation itself. The whole point of Enterprise zero retention is to actually fucking protect this data.\n\nThe exposure is far more serious than Notion’s wording makes it sound. It’s a massive disgrace, it deserves far more publicity than it’s getting, and I honestly don’t know how"
+    },
+    {
+      "name": null,
+      "property": "al:ios:url",
+      "content": "twitter://status?id=2120597035028255136"
+    },
+    {
+      "name": null,
+      "property": "al:android:url",
+      "content": "twitter://status?id=2120597035028255136"
+    },
+    {
+      "name": "color-scheme",
+      "property": null,
+      "content": "light"
+    }
+  ]
 }

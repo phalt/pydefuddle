@@ -1,0 +1,104 @@
+[
+ {
+  "name": "conversation",
+  "url": "https://grok.com/chat/abc123",
+  "html": "<!doctype html><html><head><title>Ferry timetables - Grok</title></head><body>\n<div class=\"relative group flex flex-col justify-center w-full items-end\"><div class=\"message-bubble\"><span>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</span></div></div>\n<div class=\"relative group flex flex-col justify-center w-full items-start\"><div class=\"message-bubble\">\n  <p>The western route runs four sailings a day in winter, as the\n  <a href=\"https://www.example.com/timetable\" target=\"_blank\">operator's timetable</a> sets out, and the\n  <a href=\"https://www.example.com/timetable\">same page</a> lists the summer times.</p>\n  <p>The <a href=\"https://example.org/notes\">harbour notes</a> disagree about the last sailing, and so does\n  <a href=\"#footnote\">this anchor</a>, <a href=\"mailto:harbour@example.com\">this address</a> and\n  <a href=\"https://\">this unparsable URL</a> and\n  <a href=\"https://example.com/&quot; onmouseenter=&quot;alert(1)\">this poisoned one</a>.</p>\n  <div class=\"relative border border-border-l1 bg-surface-base\"><p>A DeepSearch artifact, which goes.</p></div>\n</div></div>\n<div class=\"relative group flex flex-col justify-center w-full\"><div class=\"message-bubble\">Neither user nor assistant, so it is skipped.</div></div>\n<div class=\"relative group flex flex-col justify-center w-full items-start\"><p>No message bubble, so it is skipped too.</p></div>\n<div class=\"relative group flex flex-col justify-center w-full items-end\"><div class=\"message-bubble\">   </div></div>\n</body></html>",
+  "expected": {
+   "title": "Ferry timetables",
+   "author": "",
+   "published": "",
+   "description": "Grok conversation with 5 messages",
+   "image": "",
+   "favicon": "https://grok.com/favicon.ico",
+   "domain": "grok.com",
+   "language": "",
+   "site": "Grok",
+   "wordCount": 87,
+   "extractorType": "grok",
+   "variables": {
+    "wordCount": "87"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p>   <hr>   <p><strong>Grok</strong></p>   <p>The western route runs four sailings a day in winter, as the operator's timetable<sup id=\"fnref:1\"><a href=\"#fn:1\">1</a></sup> sets out, and the same page<sup id=\"fnref:1-2\"><a href=\"#fn:1\">1</a></sup> lists the summer times.</p> <p>The harbour notes<sup id=\"fnref:2\"><a href=\"#fn:2\">2</a></sup> disagree about the last sailing, and so does <a href=\"#footnote\">this anchor</a>, <a href=\"mailto:harbour@example.com\">this address</a> and this unparsable URL<sup id=\"fnref:3\"><a href=\"#fn:3\">3</a></sup> and this poisoned one<sup id=\"fnref:4\"><a href=\"#fn:4\">4</a></sup>.</p>   <div id=\"footnotes\"><ol><li id=\"fn:1\"><p> <a href=\"https://www.example.com/timetable\">example.com</a> <a href=\"#fnref:1\" title=\"return to article\" class=\"footnote-backref\">↩</a> <a href=\"#fnref:1-2\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:2\"><p> <a href=\"https://example.org/notes\">example.org</a> <a href=\"#fnref:2\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:3\"><p> <a href=\"https://\">https://</a> <a href=\"#fnref:3\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:4\"><p> <a href=\"https://example.com/&amp;quot;%20onmouseenter=&amp;quot;alert(1)\">example.com</a> <a href=\"#fnref:4\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li></ol></div></article>",
+   "contentMarkdown": "**You**\n\nWhat is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?\n\n---\n\n**Grok**\n\nThe western route runs four sailings a day in winter, as the operator's timetable[^1] sets out, and the same page[^1] lists the summer times.\n\nThe harbour notes[^2] disagree about the last sailing, and so does [this anchor](#footnote), [this address](mailto:harbour@example.com) and this unparsable URL[^3] and this poisoned one[^4].\n\n[^1]: [example.com](https://www.example.com/timetable)\n\n[^2]: [example.org](https://example.org/notes)\n\n[^3]: [https://](https://)\n\n[^4]: [example.com](https://example.com/&amp;quot;%20onmouseenter=&amp;quot;alert\\(1\\))",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-first-message",
+  "url": "https://grok.com/share/abc123",
+  "html": "<!doctype html><html><head><title>Grok by xAI</title></head><body>\n<div class=\"relative group flex flex-col justify-center w-full items-end\"><div class=\"message-bubble\"><span>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</span></div></div>\n</body></html>",
+  "expected": {
+   "title": "What is retrieval augmented generation, and when i...",
+   "author": "",
+   "published": "",
+   "description": "Grok conversation with 1 messages",
+   "image": "",
+   "favicon": "https://grok.com/favicon.ico",
+   "domain": "grok.com",
+   "language": "",
+   "site": "Grok",
+   "wordCount": 23,
+   "extractorType": "grok",
+   "variables": {
+    "wordCount": "23"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p>  </article>",
+   "contentMarkdown": "**You**\n\nWhat is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-short-message",
+  "url": "https://grok.com/chat/abc123",
+  "html": "<!doctype html><html><head><title>Grok</title></head><body>\n<div class=\"relative group flex flex-col justify-center w-full items-end\"><div class=\"message-bubble\"><span>Short enough.</span></div></div>\n<div class=\"relative group flex flex-col justify-center w-full items-start\"><div class=\"message-bubble\"><p>A short answer about the ferry\ntimetable.</p></div></div>\n</body></html>",
+  "expected": {
+   "title": "Short enough.",
+   "author": "",
+   "published": "",
+   "description": "Grok conversation with 2 messages",
+   "image": "",
+   "favicon": "https://grok.com/favicon.ico",
+   "domain": "grok.com",
+   "language": "",
+   "site": "Grok",
+   "wordCount": 11,
+   "extractorType": "grok",
+   "variables": {
+    "wordCount": "11"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>Short enough.</p>   <hr>   <p><strong>Grok</strong></p>   <p>A short answer about the ferry timetable.</p>  </article>",
+   "contentMarkdown": "**You**\n\nShort enough.\n\n---\n\n**Grok**\n\nA short answer about the ferry timetable.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-bubbles",
+  "url": "https://grok.com/chat/abc123",
+  "html": "<!doctype html><html><head><title>Grok</title></head><body><article><p>A chat page with no\nmessage bubbles, so the site extractor declines it and the generic pipeline reads this article\ninstead.</p></article></body></html>",
+  "expected": {
+   "title": "Grok",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://grok.com/favicon.ico",
+   "domain": "grok.com",
+   "language": "",
+   "site": "grok.com",
+   "wordCount": 21,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>A chat page with no message bubbles, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "A chat page with no message bubbles, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ }
+]

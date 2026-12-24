@@ -8,5 +8,9 @@
   "domain": "141-arxiv-equation-tables",
   "language": "en",
   "site": "141-arxiv-equation-tables",
-  "wordCount": 68
+  "wordCount": 68,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

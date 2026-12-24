@@ -9,5 +9,10 @@
   "language": "",
   "site": "ChatGPT",
   "wordCount": 45,
-  "extractorType": "chatgpt"
+  "extractorType": "chatgpt",
+  "variables": {
+    "wordCount": "45"
+  },
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -5,13 +5,17 @@ as it is in CI. ``PARITY_CASES`` sets the number of documents, ``PARITY_SEED`` t
 """
 
 import os
+import random
 from collections.abc import Iterator
 
 import pytest
 
-from pydefuddle import Defuddle
+from pydefuddle import Defuddle, DefuddleResult
+from pydefuddle._date import parse_date, to_iso_string
+from pydefuddle.frontmatter import build_frontmatter
 from pydefuddle.markdown import html_to_markdown
-from tests.parity.cases import METADATA_FIELDS, assert_same_text, fixture_names, load_case
+from pydefuddle.page import clean_markdown_content, extract_raw_markdown
+from tests.parity.cases import assert_same_text, fixture_names, load_case, our_metadata, upstream_metadata
 from tests.parity.html_generator import HtmlGenerator
 from tests.parity.oracle import Oracle, is_available
 
@@ -71,8 +75,51 @@ def test_pipeline(oracle: Oracle, kind: str):
         if theirs["contentMarkdown"].startswith(UPSTREAM_CRASH):
             continue
         assert_same_text(ours.markdown, theirs["contentMarkdown"], f"seed {seed}")
-        # Upstream also counts the words in the MathML that temml renders from LaTeX.
-        skipped = {"wordCount"} if "data-latex" in theirs["content"] else set()
-        fields = METADATA_FIELDS.keys() - skipped
-        metadata = {key: getattr(ours, METADATA_FIELDS[key]) for key in fields}
-        assert metadata == {key: theirs[key] for key in fields}, f"seed {seed}"
+        assert_same_text(ours.content, theirs["content"], f"seed {seed}")
+        assert our_metadata(ours) == upstream_metadata(theirs), f"seed {seed}"
+
+
+def test_page_helpers(oracle: Oracle):
+    r = random.Random(SEED)
+    parts = [
+        "# T\n",
+        "\n\n\n",
+        "- a **b**\n",
+        "```\n",
+        "[x](y) ",
+        "&amp;lt;",
+        "<b>x</b>",
+        "<script>1</script>",
+        "1. q\n",
+        " ",
+    ]
+    words = ["word", "\u65e5\u672c", '"q"', "\n", "x\u00a0y", "\U0001f600", "\t"]
+    for _ in range(CASES):
+        text = "".join(r.choices(parts, k=r.randint(1, 12)))
+        html = f"<body class=a>{text}</body>"
+        assert extract_raw_markdown(html) == oracle.request(
+            "function", module="fetch.js", fn="extractRawMarkdown", args=[html]
+        )
+        assert clean_markdown_content(text) == oracle.request(
+            "function", module="fetch.js", fn="cleanMarkdownContent", args=[text]
+        )
+        description = " ".join(r.choices(words, k=r.randint(0, 500)))
+        result = DefuddleResult("", "", title='a "b"\nc', site_title="S", description=description, word_count=3)
+        fields = {"title": result.title, "site": "S", "description": description, "wordCount": 3}
+        assert build_frontmatter(result, URL) == oracle.request(
+            "function", module="frontmatter.js", fn="buildFrontmatter", args=[fields, URL]
+        )
+
+
+def test_dates(oracle: Oracle):
+    r = random.Random(SEED)
+    parts = [
+        *("2024", "99", "3", "03", "15", "31", "Mar", "March", "mon,", "T", "10:30", "10:30:45", "10:30:45.123", "PM"),
+        *("am", "Z", "GMT", "+0200", "-05:00", "EST", "(foo)", "at", "-", "/", ",", "2024-03-15", "2024-3-5"),
+        *("3/15/2024", "15.3.2024", "th", "24:00", "T10:30:00Z", "\u65e5", "\u00a0"),
+    ]
+    for _ in range(CASES * 4):
+        # Glued parts such as "10:3015.3.2024" can differ, but are not dates that a page holds.
+        text = r.choice([" ", ", ", "\n"]).join(r.choices(parts, k=r.randint(1, 5)))
+        date = parse_date(text)
+        assert (date and to_iso_string(date)) == oracle.request("date", text=text), repr(text)

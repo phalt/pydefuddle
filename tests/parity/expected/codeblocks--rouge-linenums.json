@@ -8,5 +8,9 @@
   "domain": "rouge-linenums",
   "language": "en",
   "site": "rouge-linenums",
-  "wordCount": 51
+  "wordCount": 51,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

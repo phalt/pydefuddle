@@ -8,5 +8,9 @@
   "domain": "no-false-positive-equation-refs",
   "language": "",
   "site": "no-false-positive-equation-refs",
-  "wordCount": 83
+  "wordCount": 83,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

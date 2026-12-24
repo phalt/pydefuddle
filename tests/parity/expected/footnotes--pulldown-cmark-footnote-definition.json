@@ -8,5 +8,9 @@
   "domain": "pulldown-cmark-footnote-definition",
   "language": "",
   "site": "pulldown-cmark-footnote-definition",
-  "wordCount": 108
+  "wordCount": 108,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

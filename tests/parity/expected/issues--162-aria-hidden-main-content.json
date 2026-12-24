@@ -8,5 +8,9 @@
   "domain": "earendil.com",
   "language": "en",
   "site": "earendil.com",
-  "wordCount": 84
+  "wordCount": 84,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

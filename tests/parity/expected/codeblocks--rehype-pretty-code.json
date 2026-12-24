@@ -8,5 +8,20 @@
   "domain": "rehype-pretty-code",
   "language": "",
   "site": "Dan Abramov",
-  "wordCount": 122
+  "wordCount": 122,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Test for rehype-pretty-code data-line spans"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "Dan Abramov"
+    }
+  ]
 }

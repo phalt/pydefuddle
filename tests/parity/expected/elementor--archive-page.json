@@ -8,5 +8,15 @@
   "domain": "example.com",
   "language": "vi",
   "site": "example.com",
-  "wordCount": 538
+  "wordCount": 538,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "List of premium apartments currently for sale."
+    }
+  ]
 }

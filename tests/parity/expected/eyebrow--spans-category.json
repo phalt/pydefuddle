@@ -8,5 +8,25 @@
   "domain": "spans-category",
   "language": "en",
   "site": "Example News",
-  "wordCount": 248
+  "wordCount": 248,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Introducing the New Widget Platform"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example News"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-04-16T00:00:00.000Z"
+    }
+  ]
 }

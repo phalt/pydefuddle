@@ -1,0 +1,173 @@
+[
+ {
+  "name": "post",
+  "url": "https://www.linkedin.com/posts/danaquill_allotments-activity-7300000000000000000-abcd",
+  "html": "<html><head><title>Dana Quill on LinkedIn: allotments</title></head><body>\n<div role=\"article\" class=\"feed-shared-update-v2\" data-urn=\"urn:li:activity:7300000000000000000\">\n<div class=\"update-components-actor__title\"><span dir=\"ltr\"><span aria-hidden=\"true\">Dana Quill</span>\n<span class=\"visually-hidden\">Dana Quill</span></span>\n<span class=\"text-view-model__verified-icon\">verified</span>\n<span class=\"update-components-actor__supplementary-actor-info\">· 3rd+</span></div>\n<div class=\"update-components-text update-components-update-v2__commentary\">\n  <span class=\"break-words\"><span dir=\"ltr\">We finished the survey of the eleven year allotment waiting list\n  this morning.<!-- a stray comment --><br><br>Three boroughs have lists so long that a plot handed over today\n  was requested when the applicant's children were at <a href=\"https://example.com/schools?trk=feed\" class=\"app-aware-link\">primary school</a>.\n  <span class=\"visually-hidden\">hashtag</span><a href=\"https://www.linkedin.com/feed/hashtag/allotments\"></a><br><br>\n  Full numbers in the comments.</span></span>\n  <button class=\"feed-shared-inline-show-more-text__see-more-less-toggle\">see more</button>\n</div>\n<div class=\"update-components-image\">\n  <img src=\"https://media.example.com/waiting-list.png\" alt=\"A chart of the waiting lists\">\n  <img src=\"https://media.example.com/profile-displayphoto-shrink_100/dana.jpg\" alt=\"Dana Quill\">\n  <img src=\"https://media.example.com/avm-avatar/robin.jpg\" alt=\"Robin Vetch\">\n  <img alt=\"An image with no source\">\n</div>\n<div class=\"update-components-linkedin-video\">\n  <video poster=\"https://media.example.com/poster.jpg\" controls></video>\n</div>\n<article class=\"comments-comment-entity\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"/in/robinvetch?trk=comment\"><span class=\"comments-comment-meta__description-title\">Robin Vetch</span></a>\n    <time class=\"comments-comment-meta__data\">2w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">Eleven years is the figure for this borough too.</span></div></div>\n  <div class=\"comments-comment-social-bar__reactions-count--cr\"><span class=\"v-align-middle\">12</span></div>\n  <div class=\"comments-replies-list\"></div>\n</article>\n<article class=\"comments-comment-entity\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"/in/robinvetch?trk=comment\"><span class=\"comments-comment-meta__description-title\">Sam Birch</span></a>\n    <time class=\"comments-comment-meta__data\">2w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">Is the survey published anywhere?</span></div></div>\n  \n  <div class=\"comments-replies-list\">\n<article class=\"comments-comment-entity comments-comment-entity--reply\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"https://www.linkedin.com/in/danaquill\"><span class=\"comments-comment-meta__description-title\">Dana Quill</span></a>\n    <time class=\"comments-comment-meta__data\">1w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">Thank you, the full table is on the site now.</span></div></div>\n  \n  <div class=\"comments-replies-list\"></div>\n</article>\n<article class=\"comments-comment-entity comments-comment-entity--reply\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"/in/nobody\"></a>\n    <time class=\"comments-comment-meta__data\">2w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">A reply with no author, which is skipped.</span></div></div>\n  \n  <div class=\"comments-replies-list\"></div>\n</article></div>\n</article></div>\n</body></html>",
+  "expected": {
+   "title": "Post by Dana Quill on LinkedIn",
+   "author": "Dana Quill",
+   "published": "2w",
+   "description": "We finished the survey of the eleven year allotment waiting list this morning.Three boroughs have lists so long that a plot handed over to",
+   "image": "",
+   "favicon": "https://www.linkedin.com/favicon.ico",
+   "domain": "linkedin.com",
+   "language": "",
+   "site": "LinkedIn",
+   "wordCount": 81,
+   "extractorType": "linkedin",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"linkedin post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>We finished the survey of the eleven year allotment waiting list this morning.</p>\n<p>Three boroughs have lists so long that a plot handed over today was requested when the applicant's children were at <a href=\"https://example.com/schools?trk=feed\">primary school</a>.</p>\n<p>Full numbers in the comments.</p>\n<img src=\"https://media.example.com/waiting-list.png\" alt=\"A chart of the waiting lists\">\n<img src=\"https://media.example.com/poster.jpg\" alt=\"Video thumbnail\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"linkedin comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Robin Vetch</strong></span> · <a href=\"https://www.linkedin.com/in/robinvetch\" class=\"comment-link\">2w</a> · <span class=\"comment-points\">12 reactions</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Eleven years is the figure for this borough too.</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Sam Birch</strong></span> · <a href=\"https://www.linkedin.com/in/robinvetch\" class=\"comment-link\">2w</a>\n\t</div>\n\t<div class=\"comment-content\"><p>Is the survey published anywhere?</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Dana Quill</strong></span> · <a href=\"https://www.linkedin.com/in/danaquill\" class=\"comment-link\">1w</a>\n\t</div>\n\t<div class=\"comment-content\"><p>Thank you, the full table is on the site now.</p></div>\n</div></blockquote></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "We finished the survey of the eleven year allotment waiting list this morning.\n\nThree boroughs have lists so long that a plot handed over today was requested when the applicant's children were at [primary school](https://example.com/schools?trk=feed).\n\nFull numbers in the comments.\n\n![A chart of the waiting lists](https://media.example.com/waiting-list.png) ![Video thumbnail](https://media.example.com/poster.jpg)\n\n---\n\n## Comments\n\n> **Robin Vetch** · [2w](https://www.linkedin.com/in/robinvetch) · 12 reactions\n> \n> Eleven years is the figure for this borough too.\n\n> **Sam Birch** · [2w](https://www.linkedin.com/in/robinvetch)\n> \n> Is the survey published anywhere?\n> \n> > **Dana Quill** · [1w](https://www.linkedin.com/in/danaquill)\n> > \n> > Thank you, the full table is on the site now.",
+   "requests": []
+  }
+ },
+ {
+  "name": "post-without-replies",
+  "url": "https://www.linkedin.com/posts/danaquill_allotments-activity-7300000000000000000-abcd",
+  "html": "<html><head><title>Dana Quill on LinkedIn: allotments</title></head><body>\n<div role=\"article\" class=\"feed-shared-update-v2\" data-urn=\"urn:li:activity:7300000000000000000\">\n<div class=\"update-components-actor__title\"><span dir=\"ltr\"><span aria-hidden=\"true\">Dana Quill</span>\n<span class=\"visually-hidden\">Dana Quill</span></span>\n<span class=\"text-view-model__verified-icon\">verified</span>\n<span class=\"update-components-actor__supplementary-actor-info\">· 3rd+</span></div>\n<div class=\"update-components-text update-components-update-v2__commentary\">\n  <span class=\"break-words\"><span dir=\"ltr\">We finished the survey of the eleven year allotment waiting list\n  this morning.<!-- a stray comment --><br><br>Three boroughs have lists so long that a plot handed over today\n  was requested when the applicant's children were at <a href=\"https://example.com/schools?trk=feed\" class=\"app-aware-link\">primary school</a>.\n  <span class=\"visually-hidden\">hashtag</span><a href=\"https://www.linkedin.com/feed/hashtag/allotments\"></a><br><br>\n  Full numbers in the comments.</span></span>\n  <button class=\"feed-shared-inline-show-more-text__see-more-less-toggle\">see more</button>\n</div>\n<div class=\"update-components-image\">\n  <img src=\"https://media.example.com/waiting-list.png\" alt=\"A chart of the waiting lists\">\n  <img src=\"https://media.example.com/profile-displayphoto-shrink_100/dana.jpg\" alt=\"Dana Quill\">\n  <img src=\"https://media.example.com/avm-avatar/robin.jpg\" alt=\"Robin Vetch\">\n  <img alt=\"An image with no source\">\n</div>\n<div class=\"update-components-linkedin-video\">\n  <video poster=\"https://media.example.com/poster.jpg\" controls></video>\n</div>\n<article class=\"comments-comment-entity\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"/in/robinvetch?trk=comment\"><span class=\"comments-comment-meta__description-title\">Robin Vetch</span></a>\n    <time class=\"comments-comment-meta__data\">2w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">Eleven years is the figure for this borough too.</span></div></div>\n  <div class=\"comments-comment-social-bar__reactions-count--cr\"><span class=\"v-align-middle\">12</span></div>\n  <div class=\"comments-replies-list\"></div>\n</article>\n<article class=\"comments-comment-entity\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"/in/robinvetch?trk=comment\"><span class=\"comments-comment-meta__description-title\">Sam Birch</span></a>\n    <time class=\"comments-comment-meta__data\">2w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">Is the survey published anywhere?</span></div></div>\n  \n  <div class=\"comments-replies-list\">\n<article class=\"comments-comment-entity comments-comment-entity--reply\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"https://www.linkedin.com/in/danaquill\"><span class=\"comments-comment-meta__description-title\">Dana Quill</span></a>\n    <time class=\"comments-comment-meta__data\">1w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">Thank you, the full table is on the site now.</span></div></div>\n  \n  <div class=\"comments-replies-list\"></div>\n</article>\n<article class=\"comments-comment-entity comments-comment-entity--reply\">\n  <div class=\"comments-comment-meta\"><a class=\"comments-comment-meta__description-container\" href=\"/in/nobody\"></a>\n    <time class=\"comments-comment-meta__data\">2w</time></div>\n  <div class=\"comments-comment-entity__content\"><div class=\"update-components-text\">\n    <span dir=\"ltr\">A reply with no author, which is skipped.</span></div></div>\n  \n  <div class=\"comments-replies-list\"></div>\n</article></div>\n</article></div>\n</body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "Post by Dana Quill on LinkedIn",
+   "author": "Dana Quill",
+   "published": "2w",
+   "description": "We finished the survey of the eleven year allotment waiting list this morning.Three boroughs have lists so long that a plot handed over to",
+   "image": "",
+   "favicon": "https://www.linkedin.com/favicon.ico",
+   "domain": "linkedin.com",
+   "language": "",
+   "site": "LinkedIn",
+   "wordCount": 41,
+   "extractorType": "linkedin",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"linkedin post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>We finished the survey of the eleven year allotment waiting list this morning.</p>\n<p>Three boroughs have lists so long that a plot handed over today was requested when the applicant's children were at <a href=\"https://example.com/schools?trk=feed\">primary school</a>.</p>\n<p>Full numbers in the comments.</p>\n<img src=\"https://media.example.com/waiting-list.png\" alt=\"A chart of the waiting lists\">\n<img src=\"https://media.example.com/poster.jpg\" alt=\"Video thumbnail\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "We finished the survey of the eleven year allotment waiting list this morning.\n\nThree boroughs have lists so long that a plot handed over today was requested when the applicant's children were at [primary school](https://example.com/schools?trk=feed).\n\nFull numbers in the comments.\n\n![A chart of the waiting lists](https://media.example.com/waiting-list.png) ![Video thumbnail](https://media.example.com/poster.jpg)",
+   "requests": []
+  }
+ },
+ {
+  "name": "repost",
+  "url": "https://www.linkedin.com/posts/danaquill_allotments-activity-7300000000000000000-abcd",
+  "html": "<html><head><title>Dana Quill on LinkedIn: allotments</title></head><body>\n<div role=\"article\" class=\"feed-shared-update-v2\" data-urn=\"urn:li:activity:7300000000000000000\">\n<div class=\"update-components-actor__title\"><span dir=\"ltr\"><span aria-hidden=\"true\">Dana Quill</span>\n<span class=\"visually-hidden\">Dana Quill</span></span>\n<span class=\"text-view-model__verified-icon\">verified</span>\n<span class=\"update-components-actor__supplementary-actor-info\">· 3rd+</span></div>\n<div class=\"feed-shared-update-v2__update-content-wrapper\">\n  <div class=\"update-components-mini-update-v2\">\n    <div class=\"update-components-actor__title\"><span aria-hidden=\"true\">Robin Vetch</span>\n      <span class=\"visually-hidden\">Robin Vetch</span>\n      <span class=\"update-components-actor__supplementary-actor-info\">· 2nd</span></div>\n    <div class=\"update-components-actor__sub-description\"><span aria-hidden=\"true\">1w • 🌐</span></div>\n    <div class=\"update-components-text update-components-update-v2__commentary\">\n      <span dir=\"ltr\">The original thread about the waiting lists.</span></div>\n    <a class=\"update-components-mini-update-v2__link-to-details-page\" href=\"/feed/update/urn:li:activity:7200000000000000000?utm=share\"></a>\n  </div>\n</div></div>\n</body></html>",
+  "expected": {
+   "title": "Post by Dana Quill on LinkedIn",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.linkedin.com/favicon.ico",
+   "domain": "linkedin.com",
+   "language": "",
+   "site": "LinkedIn",
+   "wordCount": 12,
+   "extractorType": "linkedin",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"linkedin post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t\n<blockquote class=\"quoted-post\"><p><strong>Robin Vetch</strong> · 1w</p><p>The original thread about the waiting lists.</p>\n<p><a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000\">https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000</a></p></blockquote>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "> **Robin Vetch** · 1w\n> \n> The original thread about the waiting lists.\n> \n> [https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000](https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000)",
+   "requests": []
+  }
+ },
+ {
+  "name": "repost-with-commentary",
+  "url": "https://www.linkedin.com/posts/danaquill_allotments-activity-7300000000000000000-abcd",
+  "html": "<html><head><title>Dana Quill on LinkedIn: allotments</title></head><body>\n<div role=\"article\" class=\"feed-shared-update-v2\" data-urn=\"urn:li:activity:7300000000000000000\">\n<div class=\"update-components-actor__title\"><span dir=\"ltr\"><span aria-hidden=\"true\">Dana Quill</span>\n<span class=\"visually-hidden\">Dana Quill</span></span>\n<span class=\"text-view-model__verified-icon\">verified</span>\n<span class=\"update-components-actor__supplementary-actor-info\">· 3rd+</span></div>\n<div class=\"update-components-text update-components-update-v2__commentary\">\n  <span class=\"break-words\"><span dir=\"ltr\">We finished the survey of the eleven year allotment waiting list\n  this morning.<!-- a stray comment --><br><br>Three boroughs have lists so long that a plot handed over today\n  was requested when the applicant's children were at <a href=\"https://example.com/schools?trk=feed\" class=\"app-aware-link\">primary school</a>.\n  <span class=\"visually-hidden\">hashtag</span><a href=\"https://www.linkedin.com/feed/hashtag/allotments\"></a><br><br>\n  Full numbers in the comments.</span></span>\n  <button class=\"feed-shared-inline-show-more-text__see-more-less-toggle\">see more</button>\n</div>\n<div class=\"feed-shared-update-v2__update-content-wrapper\">\n  <div class=\"update-components-mini-update-v2\">\n    <div class=\"update-components-actor__title\"><span aria-hidden=\"true\">Robin Vetch</span>\n      <span class=\"visually-hidden\">Robin Vetch</span>\n      <span class=\"update-components-actor__supplementary-actor-info\">· 2nd</span></div>\n    <div class=\"update-components-actor__sub-description\"><span aria-hidden=\"true\">1w • 🌐</span></div>\n    <div class=\"update-components-text update-components-update-v2__commentary\">\n      <span dir=\"ltr\">The original thread about the waiting lists.</span></div>\n    <a class=\"update-components-mini-update-v2__link-to-details-page\" href=\"/feed/update/urn:li:activity:7200000000000000000?utm=share\"></a>\n  </div>\n</div></div>\n</body></html>",
+  "expected": {
+   "title": "Post by Dana Quill on LinkedIn",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "We finished the survey of the eleven year allotment waiting list this morning.Three boroughs have lists so long that a plot handed over to",
+   "image": "",
+   "favicon": "https://www.linkedin.com/favicon.ico",
+   "domain": "linkedin.com",
+   "language": "",
+   "site": "LinkedIn",
+   "wordCount": 53,
+   "extractorType": "linkedin",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"linkedin post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>We finished the survey of the eleven year allotment waiting list this morning.</p>\n<p>Three boroughs have lists so long that a plot handed over today was requested when the applicant's children were at <a href=\"https://example.com/schools?trk=feed\">primary school</a>.</p>\n<p>Full numbers in the comments.</p>\n<blockquote class=\"quoted-post\"><p><strong>Robin Vetch</strong> · 1w</p><p>The original thread about the waiting lists.</p>\n<p><a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000\">https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000</a></p></blockquote>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "We finished the survey of the eleven year allotment waiting list this morning.\n\nThree boroughs have lists so long that a plot handed over today was requested when the applicant's children were at [primary school](https://example.com/schools?trk=feed).\n\nFull numbers in the comments.\n\n> **Robin Vetch** · 1w\n> \n> The original thread about the waiting lists.\n> \n> [https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000](https://www.linkedin.com/feed/update/urn:li:activity:7200000000000000000)",
+   "requests": []
+  }
+ },
+ {
+  "name": "quoted-post-without-metadata",
+  "url": "https://www.linkedin.com/posts/danaquill_allotments-activity-7300000000000000000-abcd",
+  "html": "<html><head><title>Dana Quill on LinkedIn: allotments</title></head><body>\n<div role=\"article\" class=\"feed-shared-update-v2\" data-urn=\"urn:li:activity:7300000000000000000\">\n<div class=\"update-components-actor__title\"><span dir=\"ltr\"><span aria-hidden=\"true\">Dana Quill</span>\n<span class=\"visually-hidden\">Dana Quill</span></span>\n<span class=\"text-view-model__verified-icon\">verified</span>\n<span class=\"update-components-actor__supplementary-actor-info\">· 3rd+</span></div>\n<div class=\"feed-shared-update-v2__update-content-wrapper\">\n  <div class=\"update-components-text update-components-update-v2__commentary\">\n    <span dir=\"ltr\">A quoted post with no actor, no date and no link.</span></div>\n</div></div>\n</body></html>",
+  "expected": {
+   "title": "Post by Dana Quill on LinkedIn",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.linkedin.com/favicon.ico",
+   "domain": "linkedin.com",
+   "language": "",
+   "site": "LinkedIn",
+   "wordCount": 11,
+   "extractorType": "linkedin",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"linkedin post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t\n<blockquote class=\"quoted-post\"><p>A quoted post with no actor, no date and no link.</p></blockquote>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "> A quoted post with no actor, no date and no link.",
+   "requests": []
+  }
+ },
+ {
+  "name": "post-without-text",
+  "url": "https://www.linkedin.com/posts/danaquill_allotments-activity-7300000000000000000-abcd",
+  "html": "<html><head><title>Dana Quill on LinkedIn: allotments</title></head><body>\n<div role=\"article\" class=\"feed-shared-update-v2\" >\n<div class=\"update-components-actor__title\"><span dir=\"ltr\"><span aria-hidden=\"true\">Dana Quill</span>\n<span class=\"visually-hidden\">Dana Quill</span></span>\n<span class=\"text-view-model__verified-icon\">verified</span>\n<span class=\"update-components-actor__supplementary-actor-info\">· 3rd+</span></div>\n<div class=\"update-components-image\">\n  <img src=\"https://media.example.com/waiting-list.png\" alt=\"A chart of the waiting lists\">\n  <img src=\"https://media.example.com/profile-displayphoto-shrink_100/dana.jpg\" alt=\"Dana Quill\">\n  <img src=\"https://media.example.com/avm-avatar/robin.jpg\" alt=\"Robin Vetch\">\n  <img alt=\"An image with no source\">\n</div></div>\n</body></html>",
+  "expected": {
+   "title": "Post by Dana Quill on LinkedIn",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.linkedin.com/favicon.ico",
+   "domain": "linkedin.com",
+   "language": "",
+   "site": "LinkedIn",
+   "wordCount": 0,
+   "extractorType": "linkedin",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"linkedin post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t\n<img src=\"https://media.example.com/waiting-list.png\" alt=\"A chart of the waiting lists\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "![A chart of the waiting lists](https://media.example.com/waiting-list.png)",
+   "requests": []
+  }
+ },
+ {
+  "name": "not-a-post",
+  "url": "https://www.linkedin.com/feed/",
+  "html": "<html><head><title>Feed | LinkedIn</title></head><body><article><p>The feed page has no single post article, so the site extractor declines it and the generic pipeline reads this article instead.</p></article></body></html>",
+  "expected": {
+   "title": "Feed | LinkedIn",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.linkedin.com/favicon.ico",
+   "domain": "linkedin.com",
+   "language": "",
+   "site": "linkedin.com",
+   "wordCount": 22,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>The feed page has no single post article, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "The feed page has no single post article, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ }
+]

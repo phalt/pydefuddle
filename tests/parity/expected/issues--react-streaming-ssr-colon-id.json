@@ -8,5 +8,15 @@
   "domain": "example.com",
   "language": "en",
   "site": "Example Travel",
-  "wordCount": 234
+  "wordCount": 234,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "A look at how airports are counted."
+    }
+  ]
 }

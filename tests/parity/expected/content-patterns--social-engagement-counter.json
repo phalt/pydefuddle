@@ -8,5 +8,9 @@
   "domain": "content-patterns--social-engagement-counter",
   "language": "",
   "site": "content-patterns--social-engagement-counter",
-  "wordCount": 77
+  "wordCount": 77,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -1,0 +1,196 @@
+[
+ {
+  "name": "metered-content",
+  "url": "https://medium.com/example-journal/the-long-walk-to-the-kiln-abc123",
+  "html": "<html><head>\n<title>The long walk to the kiln - Example Journal - Medium</title>\n<meta property=\"og:site_name\" content=\"Example Journal\">\n<meta property=\"al:android:app_name\" content=\"Medium\">\n</head><body>\n<article class=\"meteredContent\">\n<div><h1 data-testid=\"storyTitle\">The long walk to the kiln</h1></div>\n<h2 class=\"pw-subtitle-paragraph\">What a winter of firing pots taught me about patience</h2>\n<div><div data-testid=\"authorPhoto\"><img src=\"https://cdn.example.com/avatar.png\" alt=\"\"></div>\n<div role=\"tooltip\"><a data-testid=\"authorName\" href=\"/@potter\">Dana Quill</a></div>\n<span data-testid=\"storyReadTime\">9 min read</span><span>·</span><span>Mar 4, 2026</span></div>\n<p>Member-only story</p>\n<div><button data-testid=\"headerClapButton\">Clap</button><button data-testid=\"headerBookmarkButton\">Save</button>\n<div data-testid=\"headerSocialShareButton\">Share</div></div>\n<p>The kiln sits at the far end of a field that floods every spring, so the walk out there with a crate of\ngreenware is a negotiation with the mud as much as with the clay.</p>\n<figure><div role=\"button\" tabindex=\"0\"><img src=\"https://cdn.example.com/kiln.jpg\" alt=\"The kiln\"></div>\n<figcaption>Press enter or click to view image in full size</figcaption></figure>\n<p>Firing takes two days. The first is spent coaxing the temperature up slowly enough that the water still\ntrapped in the walls of each pot can leave without splitting them open.</p>\n<div><a href=\"https://medium.com/plans?source=upgrade_membership\">Upgrade to read without limits</a></div>\n<p>· 3 days ago</p>\n<div data-testid=\"post-preview\"><h3>More from Example Journal</h3><p>A kiln of one's own</p></div>\n<div data-testid=\"footerResponseButton\">Responses (12)</div>\n</article>\n</body></html>",
+  "expected": {
+   "title": "The long walk to the kiln",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "What a winter of firing pots taught me about patience",
+   "image": "",
+   "favicon": "https://medium.com/favicon.ico",
+   "domain": "medium.com",
+   "language": "",
+   "site": "Example Journal",
+   "wordCount": 93,
+   "extractorType": "medium",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Journal"
+    },
+    {
+     "name": null,
+     "property": "al:android:app_name",
+     "content": "Medium"
+    }
+   ],
+   "content": "<article> <h2>The long walk to the kiln</h2> <h2>What a winter of firing pots taught me about patience</h2>      <p>The kiln sits at the far end of a field that floods every spring, so the walk out there with a crate of greenware is a negotiation with the mud as much as with the clay.</p> <figure><img src=\"https://cdn.example.com/kiln.jpg\" alt=\"The kiln\"> <figcaption>Press enter or click to view image in full size</figcaption></figure> <p>Firing takes two days. The first is spent coaxing the temperature up slowly enough that the water still trapped in the walls of each pot can leave without splitting them open.</p>     </article>",
+   "contentMarkdown": "## The long walk to the kiln\n\n## What a winter of firing pots taught me about patience\n\nThe kiln sits at the far end of a field that floods every spring, so the walk out there with a crate of greenware is a negotiation with the mud as much as with the clay.\n\n![The kiln](https://cdn.example.com/kiln.jpg)\n\nPress enter or click to view image in full size\n\nFiring takes two days. The first is spent coaxing the temperature up slowly enough that the water still trapped in the walls of each pot can leave without splitting them open.",
+   "requests": []
+  }
+ },
+ {
+  "name": "plain-article",
+  "url": "https://medium.com/@baker/notes-on-sourdough-def456",
+  "html": "<html><head>\n<title>Notes on sourdough</title>\n<meta property=\"og:site_name\" content=\"Medium\">\n</head><body>\n<article>\n<h1>Notes on sourdough</h1>\n<p>·</p>\n<p>42</p>\n<p>A starter is a colony, and like any colony it keeps its own hours: feed it late and it will rise late,\nwhatever the recipe promises about a twelve hour proof.</p>\n<p>The loaves that come out best are the ones made on a day with nothing else in it, because the dough sets\nthe schedule and the baker only follows along behind it.</p>\n</article>\n</body></html>",
+  "expected": {
+   "title": "Notes on sourdough",
+   "author": "",
+   "published": "",
+   "description": "A starter is a colony, and like any colony it keeps its own hours: feed it late and it will rise late, whatever the recipe promises about a ",
+   "image": "",
+   "favicon": "https://medium.com/favicon.ico",
+   "domain": "medium.com",
+   "language": "",
+   "site": "Medium",
+   "wordCount": 64,
+   "extractorType": "medium",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Medium"
+    }
+   ],
+   "content": "<article>   <p>42</p> <p>A starter is a colony, and like any colony it keeps its own hours: feed it late and it will rise late, whatever the recipe promises about a twelve hour proof.</p> <p>The loaves that come out best are the ones made on a day with nothing else in it, because the dough sets the schedule and the baker only follows along behind it.</p> </article>",
+   "contentMarkdown": "42\n\nA starter is a colony, and like any colony it keeps its own hours: feed it late and it will rise late, whatever the recipe promises about a twelve hour proof.\n\nThe loaves that come out best are the ones made on a day with nothing else in it, because the dough sets the schedule and the baker only follows along behind it.",
+   "requests": []
+  }
+ },
+ {
+  "name": "android-app-name",
+  "url": "https://example.medium.com/the-slow-train-ghi789",
+  "html": "<html><head>\n<title>The slow train</title>\n<meta property=\"al:android:app_name\" content=\"Medium\">\n</head><body>\n<article>\n<h1>The slow train</h1>\n<p>The branch line takes an hour longer than the coach and costs twice as much, and I take it anyway for the\ntwenty minutes where the track runs beside the estuary and the birds come up off the mud in sheets.</p>\n</article>\n</body></html>",
+  "expected": {
+   "title": "The slow train",
+   "author": "",
+   "published": "",
+   "description": "The branch line takes an hour longer than the coach and costs twice as much, and I take it anyway for the twenty minutes where the track run",
+   "image": "",
+   "favicon": "https://example.medium.com/favicon.ico",
+   "domain": "example.medium.com",
+   "language": "",
+   "site": "Medium",
+   "wordCount": 41,
+   "extractorType": "medium",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "al:android:app_name",
+     "content": "Medium"
+    }
+   ],
+   "content": "<article>  <p>The branch line takes an hour longer than the coach and costs twice as much, and I take it anyway for the twenty minutes where the track runs beside the estuary and the birds come up off the mud in sheets.</p> </article>",
+   "contentMarkdown": "The branch line takes an hour longer than the coach and costs twice as much, and I take it anyway for the twenty minutes where the track runs beside the estuary and the birds come up off the mud in sheets.",
+   "requests": []
+  }
+ },
+ {
+  "name": "publication-from-schema",
+  "url": "https://medium.com/@field/on-gleaning-jkl012",
+  "html": "<html><head>\n<title>On gleaning</title>\n<meta property=\"og:site_name\" content=\"Medium\">\n<script type=\"application/ld+json\">{\"@type\":\"NewsArticle\",\"headline\":\"On gleaning\",\n\"publisher\":{\"@type\":\"Organization\",\"name\":\"The Field Review\"}}</script>\n</head><body>\n<article class=\"meteredContent\">\n<h1 data-testid=\"storyTitle\">On gleaning</h1>\n<p>After the harvester has gone through, the field still holds enough wheat to fill a car boot, and for two\nweeks anyone may walk in and take it, which almost nobody now does.</p>\n</article>\n</body></html>",
+  "expected": {
+   "title": "On gleaning",
+   "author": "",
+   "published": "",
+   "description": "After the harvester has gone through, the field still holds enough wheat to fill a car boot, and for two weeks anyone may walk in and take i",
+   "image": "",
+   "favicon": "https://medium.com/favicon.ico",
+   "domain": "medium.com",
+   "language": "",
+   "site": "The Field Review",
+   "wordCount": 33,
+   "extractorType": "medium",
+   "variables": {},
+   "schemaOrgData": [
+    {
+     "@type": "NewsArticle",
+     "headline": "On gleaning",
+     "publisher": {
+      "@type": "Organization",
+      "name": "The Field Review"
+     }
+    }
+   ],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Medium"
+    }
+   ],
+   "content": "<article>  <p>After the harvester has gone through, the field still holds enough wheat to fill a car boot, and for two weeks anyone may walk in and take it, which almost nobody now does.</p> </article>",
+   "contentMarkdown": "After the harvester has gone through, the field still holds enough wheat to fill a car boot, and for two weeks anyone may walk in and take it, which almost nobody now does.",
+   "requests": []
+  }
+ },
+ {
+  "name": "not-medium",
+  "url": "https://medium.com/@someone/garden-notes-mno345",
+  "html": "<html><head>\n<title>Garden notes</title>\n<meta property=\"og:site_name\" content=\"Garden Notes Weekly\">\n</head><body>\n<article>\n<h1>Garden notes</h1>\n<p>The hedge needs cutting twice a year, once in early summer before the birds have finished nesting and once\nagain in the autumn when the growth has hardened off and will not bleed.</p>\n</article>\n</body></html>",
+  "expected": {
+   "title": "Garden notes",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://medium.com/favicon.ico",
+   "domain": "medium.com",
+   "language": "",
+   "site": "Garden Notes Weekly",
+   "wordCount": 33,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Garden Notes Weekly"
+    }
+   ],
+   "content": "<article>  <p>The hedge needs cutting twice a year, once in early summer before the birds have finished nesting and once again in the autumn when the growth has hardened off and will not bleed.</p> </article>",
+   "contentMarkdown": "The hedge needs cutting twice a year, once in early summer before the birds have finished nesting and once again in the autumn when the growth has hardened off and will not bleed.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-article",
+  "url": "https://medium.com/tag/pottery",
+  "html": "<html><head>\n<title>Medium</title>\n<meta property=\"og:site_name\" content=\"Medium\">\n</head><body>\n<main><section><p>A listing page with no article element at all, which the site extractor declines because it\nhas nothing to run the standard pipeline on.</p></section></main>\n</body></html>",
+  "expected": {
+   "title": "Medium",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://medium.com/favicon.ico",
+   "domain": "medium.com",
+   "language": "",
+   "site": "Medium",
+   "wordCount": 24,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Medium"
+    }
+   ],
+   "content": "<main><p>A listing page with no article element at all, which the site extractor declines because it has nothing to run the standard pipeline on.</p></main>",
+   "contentMarkdown": "A listing page with no article element at all, which the site extractor declines because it has nothing to run the standard pipeline on.",
+   "requests": []
+  }
+ }
+]

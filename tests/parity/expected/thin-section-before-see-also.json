@@ -8,5 +8,25 @@
   "domain": "thin-section-before-see-also",
   "language": "",
   "site": "Encyclopedia",
-  "wordCount": 151
+  "wordCount": 151,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "An encyclopedia article about a concept."
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Example Concept"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Encyclopedia"
+    }
+  ]
 }

@@ -8,5 +8,25 @@
   "domain": "example.com",
   "language": "",
   "site": "Example Docs",
-  "wordCount": 39
+  "wordCount": 39,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Get started quickly."
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Quickstart | Example Docs"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Docs"
+    }
+  ]
 }

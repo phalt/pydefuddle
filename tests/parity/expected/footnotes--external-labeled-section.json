@@ -8,5 +8,9 @@
   "domain": "external-labeled-section",
   "language": "",
   "site": "external-labeled-section",
-  "wordCount": 92
+  "wordCount": 92,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,15 @@
   "domain": "katex",
   "language": "en",
   "site": "Murray Bourne",
-  "wordCount": 319
+  "wordCount": 319,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Murray Bourne"
+    }
+  ]
 }

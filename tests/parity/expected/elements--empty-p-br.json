@@ -8,5 +8,9 @@
   "domain": "empty-p-br",
   "language": "",
   "site": "empty-p-br",
-  "wordCount": 9
+  "wordCount": 9,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

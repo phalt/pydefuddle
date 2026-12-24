@@ -8,5 +8,9 @@
   "domain": "content-patterns--nested-list-after-colon",
   "language": "en",
   "site": "content-patterns--nested-list-after-colon",
-  "wordCount": 65
+  "wordCount": 65,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

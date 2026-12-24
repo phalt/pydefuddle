@@ -8,5 +8,15 @@
   "domain": "example.com",
   "language": "en",
   "site": "example.com",
-  "wordCount": 96
+  "wordCount": 96,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "How cloud sessions work and what is available inside them."
+    }
+  ]
 }

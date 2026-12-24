@@ -8,5 +8,9 @@
   "domain": "142-arxiv-multi-citations",
   "language": "en",
   "site": "142-arxiv-multi-citations",
-  "wordCount": 139
+  "wordCount": 139,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

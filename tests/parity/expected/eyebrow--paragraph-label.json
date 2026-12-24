@@ -8,5 +8,25 @@
   "domain": "paragraph-label",
   "language": "en",
   "site": "Example Blog",
-  "wordCount": 224
+  "wordCount": 224,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "How We Redesigned Our Onboarding Flow"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Blog"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-04-10T00:00:00.000Z"
+    }
+  ]
 }

@@ -8,5 +8,9 @@
   "domain": "hr-strong-numbered",
   "language": "",
   "site": "hr-strong-numbered",
-  "wordCount": 31
+  "wordCount": 31,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,9 @@
   "domain": "embedded-videos",
   "language": "",
   "site": "embedded-videos",
-  "wordCount": 19
+  "wordCount": 19,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

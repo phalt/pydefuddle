@@ -8,5 +8,15 @@
   "domain": "gated-content--cookie-consent",
   "language": "en",
   "site": "Jane Reporter",
-  "wordCount": 282
+  "wordCount": 282,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Reporter"
+    }
+  ]
 }

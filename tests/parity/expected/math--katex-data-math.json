@@ -8,5 +8,9 @@
   "domain": "gemini.google.com",
   "language": "en",
   "site": "gemini.google.com",
-  "wordCount": 44
+  "wordCount": 44,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

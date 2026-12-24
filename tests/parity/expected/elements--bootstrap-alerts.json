@@ -8,5 +8,9 @@
   "domain": "bootstrap-alerts",
   "language": "",
   "site": "bootstrap-alerts",
-  "wordCount": 36
+  "wordCount": 36,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,9 @@
   "domain": "sidenote-inline-with-list",
   "language": "en",
   "site": "sidenote-inline-with-list",
-  "wordCount": 51
+  "wordCount": 51,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

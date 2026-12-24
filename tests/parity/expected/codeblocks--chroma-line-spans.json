@@ -8,5 +8,9 @@
   "domain": "chroma-line-spans",
   "language": "",
   "site": "chroma-line-spans",
-  "wordCount": 26
+  "wordCount": 26,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

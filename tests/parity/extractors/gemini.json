@@ -1,0 +1,104 @@
+[
+ {
+  "name": "conversation",
+  "url": "https://gemini.google.com/app/abc123",
+  "html": "<!doctype html><html><head><title>Ferry timetables</title></head><body>\n<div class=\"conversation-container\">\n  <user-query><div class=\"query-text\"><p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p></div></user-query>\n  <model-response><div class=\"model-response-text\"><div class=\"markdown\">\n    <p>The winter timetable has four sailings a day on the western route.</p>\n    <table class=\"table-content\"><tr><td>Departure</td><td>16:10</td></tr></table>\n  </div></div></model-response>\n</div>\n<div class=\"conversation-container\">\n  <user-query><div class=\"query-text\"><p>And in summer?</p></div></user-query>\n  <model-response><div class=\"model-response-text\"><div class=\"markdown\"><p>Five.</p></div></div>\n    <div id=\"extended-response-markdown-content\"><p>Five sailings, with the extra one at nine in the\n    evening.</p></div></model-response>\n</div>\n<div class=\"conversation-container\"><user-query><p>A query with no query text.</p></user-query>\n  <model-response><p>A response with no content element.</p></model-response></div>\n</body></html>",
+  "expected": {
+   "title": "Ferry timetables",
+   "author": "",
+   "published": "",
+   "description": "Gemini conversation with 4 messages",
+   "image": "",
+   "favicon": "https://gemini.google.com/favicon.ico",
+   "domain": "gemini.google.com",
+   "language": "",
+   "site": "Gemini",
+   "wordCount": 54,
+   "extractorType": "gemini",
+   "variables": {
+    "wordCount": "54"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p>   <hr>   <p><strong>Gemini</strong></p>  <div> <p>The winter timetable has four sailings a day on the western route.</p> <table><tbody><tr><td>Departure</td> <td>16:10</td></tr></tbody></table> </div>  <hr>   <p><strong>You</strong></p>   <p>And in summer?</p>   <hr>   <p><strong>Gemini</strong></p>   <p>Five sailings, with the extra one at nine in the evening.</p>  </article>",
+   "contentMarkdown": "**You**\n\nWhat is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?\n\n---\n\n**Gemini**\n\nThe winter timetable has four sailings a day on the western route.\n\n| Departure | 16:10 |\n| --- | --- |\n\n---\n\n**You**\n\nAnd in summer?\n\n---\n\n**Gemini**\n\nFive sailings, with the extra one at nine in the evening.",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-research",
+  "url": "https://gemini.google.com/app/abc123",
+  "html": "<!doctype html><html><head><title>Gemini</title></head><body>\n<div class=\"title-text\">Deep research on ferry timetables</div>\n<div class=\"conversation-container\"><user-query><div class=\"query-text\"><p>Summarize the timetable\nchanges.</p></div></user-query></div>\n</body></html>",
+  "expected": {
+   "title": "Deep research on ferry timetables",
+   "author": "",
+   "published": "",
+   "description": "Gemini conversation with 1 messages",
+   "image": "",
+   "favicon": "https://gemini.google.com/favicon.ico",
+   "domain": "gemini.google.com",
+   "language": "",
+   "site": "Gemini",
+   "wordCount": 5,
+   "extractorType": "gemini",
+   "variables": {
+    "wordCount": "5"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>Summarize the timetable changes.</p>  </article>",
+   "contentMarkdown": "**You**\n\nSummarize the timetable changes.",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-first-query",
+  "url": "https://gemini.google.com/app/abc123",
+  "html": "<!doctype html><html><head><title>Gemini - chat</title></head><body>\n<div class=\"conversation-container\"><user-query><div class=\"query-text\"><p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p></div>\n</user-query></div>\n</body></html>",
+  "expected": {
+   "title": "What is retrieval augmented generation, and when i...",
+   "author": "",
+   "published": "",
+   "description": "Gemini conversation with 1 messages",
+   "image": "",
+   "favicon": "https://gemini.google.com/favicon.ico",
+   "domain": "gemini.google.com",
+   "language": "",
+   "site": "Gemini",
+   "wordCount": 23,
+   "extractorType": "gemini",
+   "variables": {
+    "wordCount": "23"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p>  </article>",
+   "contentMarkdown": "**You**\n\nWhat is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-containers",
+  "url": "https://gemini.google.com/app/abc123",
+  "html": "<!doctype html><html><head><title>Gemini</title></head><body><article><p>An app page with no\nconversation containers, so the site extractor declines it and the generic pipeline reads this article\ninstead.</p></article></body></html>",
+  "expected": {
+   "title": "Gemini",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://gemini.google.com/favicon.ico",
+   "domain": "gemini.google.com",
+   "language": "",
+   "site": "gemini.google.com",
+   "wordCount": 21,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>An app page with no conversation containers, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "An app page with no conversation containers, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ }
+]

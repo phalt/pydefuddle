@@ -8,5 +8,9 @@
   "domain": "data-table",
   "language": "",
   "site": "data-table",
-  "wordCount": 53
+  "wordCount": 53,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

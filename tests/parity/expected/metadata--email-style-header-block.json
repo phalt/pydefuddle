@@ -8,5 +8,20 @@
   "domain": "example.com",
   "language": "en",
   "site": "Example",
-  "wordCount": 85
+  "wordCount": 85,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Announcement Reflection | EXAMPLE"
+    }
+  ]
 }

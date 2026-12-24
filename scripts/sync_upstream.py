@@ -18,7 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from tests.parity.cases import EXPECTED, FIXTURES, METADATA_FIELDS, page_url  # noqa: E402
+from tests.parity import extractor_cases  # noqa: E402
+from tests.parity.cases import EXPECTED, FIXTURES, page_url, upstream_metadata  # noqa: E402
 from tests.parity.oracle import PARITY_DIR, Oracle  # noqa: E402
 
 REPOSITORY = "https://github.com/kepano/defuddle"
@@ -56,9 +57,7 @@ def write_expected() -> int:
         for page in pages:
             html = page.read_text(encoding="utf-8")
             result = oracle.parse(html, page_url(page.stem, html))
-            metadata = {key: result.get(key, "") for key in METADATA_FIELDS}
-            if result.get("extractorType"):
-                metadata["extractorType"] = result["extractorType"]
+            metadata = upstream_metadata(result)
             target = EXPECTED / page.stem
             Path(f"{target}.json").write_text(json.dumps(metadata, indent=2, ensure_ascii=False) + "\n", "utf-8")
             Path(f"{target}.html").write_text(result["content"], "utf-8")
@@ -72,7 +71,12 @@ def main() -> None:
     run("node", PARITY_DIR / "dump-mathml-tables.mjs")
     copy_fixtures(version)
     run("node", PARITY_DIR / "dump-mathml-cases.mjs")
+    run("node", PARITY_DIR / "dump-temml-tables.mjs")
+    run("node", PARITY_DIR / "dump-temml-cases.mjs")
     count = write_expected()
+    with Oracle() as oracle:
+        for site in sorted(path.stem for path in extractor_cases.CASES.glob("*.json")):
+            extractor_cases.write_expected(oracle, site)
     print(f"Synced to defuddle {version}: {count} fixture pages.")
 
 

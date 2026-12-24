@@ -8,5 +8,15 @@
   "domain": "example.org",
   "language": "en",
   "site": "Jane Doe",
-  "wordCount": 297
+  "wordCount": 297,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Doe"
+    }
+  ]
 }

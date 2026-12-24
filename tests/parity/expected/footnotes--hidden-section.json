@@ -8,5 +8,9 @@
   "domain": "hidden-section",
   "language": "",
   "site": "hidden-section",
-  "wordCount": 44
+  "wordCount": 44,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

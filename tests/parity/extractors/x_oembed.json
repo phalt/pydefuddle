@@ -1,0 +1,823 @@
+[
+ {
+  "name": "emoji-before-url-facet",
+  "url": "https://x.com/examplename/status/2052096219233587451",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"url\": \"https://x.com/examplename/status/2052096219233587451\", \"id\": \"2052096219233587451\", \"text\": \"Example 2026.5.6 \\ud83e\\udd9e\\n\\n\\ud83e\\ude7a doctor leaves OAuth routes alone\\n\\ud83d\\udd0c plugin fetch handles odd headers\\n\\ud83c\\udf10 web_fetch cleans up timeouts\\n\\nSmall maintenance release:\\nhttps://github.com/example/example/releases/tag/v2026.5.6\", \"raw_text\": {\"text\": \"Example 2026.5.6 \\ud83e\\udd9e\\n\\n\\ud83e\\ude7a doctor leaves OAuth routes alone\\n\\ud83d\\udd0c plugin fetch handles odd headers\\n\\ud83c\\udf10 web_fetch cleans up timeouts\\n\\nSmall maintenance release:\\nhttps://t.co/VkjTYkoy7V\", \"display_text_range\": [0, 177], \"facets\": [{\"type\": \"url\", \"indices\": [154, 177], \"original\": \"https://t.co/VkjTYkoy7V\", \"replacement\": \"https://github.com/example/example/releases/tag/v2026.5.6\", \"display\": \"github.com/example/exam\\u2026\"}]}, \"author\": {\"screen_name\": \"examplename\", \"name\": \"Example\\ud83e\\udd9e\"}, \"created_at\": \"2026-05-06T18:40:39.000Z\"}}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-05-06",
+   "description": "Example 2026.5.6 🦞 🩺 doctor leaves OAuth routes alone 🔌 plugin fetch handles odd headers 🌐 web_fetch cleans up timeouts Small maintena",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 25,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Example 2026.5.6 🦞</p>\n<p>🩺 doctor leaves OAuth routes alone<br>🔌 plugin fetch handles odd headers<br>🌐 web_fetch cleans up timeouts</p>\n<p>Small maintenance release:<br>https<a href=\"https://t.co/VkjTYkoy7V\">://t.co/VkjTYkoy7V</a></p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Example 2026.5.6 🦞\n\n🩺 doctor leaves OAuth routes alone  \n🔌 plugin fetch handles odd headers  \n🌐 web\\_fetch cleans up timeouts\n\nSmall maintenance release:  \nhttps[://t.co/VkjTYkoy7V](https://t.co/VkjTYkoy7V)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/2052096219233587451",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-emoji",
+  "url": "https://x.com/testuser/status/999",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"text\": \"Hello world!\\n\\nCheck this out:\\nhttps://example.com/page\", \"raw_text\": {\"text\": \"Hello world!\\n\\nCheck this out:\\nhttps://example.com/page\", \"facets\": [{\"type\": \"url\", \"indices\": [30, 54], \"original\": \"https://example.com/page\", \"display\": \"example.com/page\"}]}, \"author\": {\"screen_name\": \"testuser\", \"name\": \"Test User\"}, \"created_at\": \"2026-01-01T00:00:00.000Z\"}}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @testuser on X",
+   "author": "@testuser",
+   "published": "2026-01-01",
+   "description": "Hello world! Check this out: https://example.com/page",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 6,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Hello world!</p>\n<p>Check this out:<br><a href=\"https://example.com/page\">https://example.com/page</a></p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Hello world!\n\nCheck this out:  \n[https://example.com/page](https://example.com/page)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/testuser/status/999",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "blockquote-mentions-and-media",
+  "url": "https://x.com/examplename/status/1002",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"text\": \"A quote and a mention.\", \"raw_text\": {\"text\": \"> Durable formats\\n> outlast the apps\\n\\nThanks examplename and friend for the <italic> part\\n\\n   \\n\\nhttps://t.co/abc\", \"facets\": [{\"type\": \"mention\", \"indices\": [45, 56], \"text\": \"examplename\"}, {\"type\": \"italic\", \"indices\": [75, 83]}, {\"type\": \"media\", \"indices\": [0, 10], \"original\": \"https://t.co/stale\"}, {\"type\": \"url\", \"indices\": [96, 112], \"original\": \"https://t.co/abc\"}, {\"type\": \"unknown\", \"indices\": [0, 4]}, {\"type\": \"mention\", \"indices\": [61, 67]}]}, \"author\": {\"screen_name\": \"examplename\", \"name\": \"Example Name\"}, \"created_at\": \"2026-02-03T04:05:06.000Z\", \"media\": {\"all\": [{\"type\": \"photo\", \"id\": \"1\", \"url\": \"https://pbs.twimg.com/media/one.jpg\", \"width\": 1, \"height\": 1}], \"photos\": [{\"type\": \"photo\", \"id\": \"1\", \"url\": \"https://pbs.twimg.com/media/one.jpg?a=1&b=2\", \"width\": 1, \"height\": 1}]}}}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "2026-02-03",
+   "description": "A quote and a mention.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 16,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<blockquote><p>Durable formats<br>&gt; outlast the apps</p></blockquote>\n<p>Thanks <a href=\"https://x.com/examplename\">examplename</a> and friend for the<em> &lt;italic</em>&gt; part</p>\n<p><a href=\"https://t.co/abc\">https://t.co/abc</a></p>\n<img src=\"https://pbs.twimg.com/media/one.jpg?a=1&amp;b=2\" alt=\"\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "> Durable formats  \n> \\> outlast the apps\n\nThanks [examplename](https://x.com/examplename) and friend for the *\\<italic*\\> part\n\n[https://t.co/abc](https://t.co/abc)\n\n![](https://pbs.twimg.com/media/one.jpg?a=1&b=2)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1002",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "plain-text-only",
+  "url": "https://x.com/examplename/status/1003",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"text\": \"Only the plain text, with \\ud83e\\uddea an emoji.\", \"author\": {\"screen_name\": \"examplename\", \"name\": \"Example Name\"}}}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Only the plain text, with 🧪 an emoji.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 8,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Only the plain text, with 🧪 an emoji.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Only the plain text, with 🧪 an emoji.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1003",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "long-description",
+  "url": "https://x.com/examplename/status/1004",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"text\": \"Durable formats outlast the apps that read them, and \\ud83e\\uddea emoji count twice in UTF-16. Durable formats outlast the apps that read them, and \\ud83e\\uddea emoji count twice in UTF-16. Durable formats outlast the apps that read them, and \\ud83e\\uddea emoji count twice in UTF-16. \", \"author\": {\"screen_name\": \"examplename\", \"name\": \"Example Name\"}, \"created_at\": \"not a date\"}}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 45,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. </p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1004",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "article",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"author\": {\"screen_name\": \"examplename\", \"name\": \"Example Name\"}, \"created_at\": \"2026-03-01T00:00:00.000Z\", \"text\": \"An article\", \"article\": {\"title\": \"The Article Title\", \"preview_text\": \"A preview of the article.\", \"created_at\": \"2026-02-28T12:00:00.000Z\", \"cover_media\": {\"media_info\": {\"original_img_url\": \"https://pbs.twimg.com/media/cover.jpg?a=1&b=2\"}}, \"content\": {\"blocks\": [{\"key\": \"An \", \"text\": \"An opening paragraph with bold text.\", \"type\": \"unstyled\", \"inlineStyleRanges\": [{\"offset\": 26, \"length\": 4, \"style\": \"Bold\"}, {\"offset\": 0, \"length\": 2, \"style\": \"Italic\"}], \"entityRanges\": [], \"data\": {}}, {\"key\": \"  \", \"text\": \"  \", \"type\": \"unstyled\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \"A h\", \"text\": \"A heading\", \"type\": \"header-two\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \"A s\", \"text\": \"A smaller heading\", \"type\": \"header-three\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \"Fir\", \"text\": \"First item\", \"type\": \"unordered-list-item\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \"Sec\", \"text\": \"Second item\", \"type\": \"unordered-list-item\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \"Aft\", \"text\": \"After the list, see the docs.\", \"type\": \"unstyled\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 0, \"offset\": 20, \"length\": 8}], \"data\": {}}, {\"key\": \"\\ud83e\\uddea e\", \"text\": \"\\ud83e\\uddea emoji then bold.\", \"type\": \"unstyled\", \"inlineStyleRanges\": [{\"offset\": 3, \"length\": 5, \"style\": \"Bold\"}], \"entityRanges\": [], \"data\": {}}, {\"key\": \"Hel\", \"text\": \"Hello name and link.\", \"type\": \"unstyled\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {\"mentions\": [{\"fromIndex\": 6, \"toIndex\": 10, \"text\": \"name\"}], \"urls\": [{\"fromIndex\": 15, \"toIndex\": 19, \"text\": \"https://example.com/l\"}]}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 1, \"offset\": 0, \"length\": 1}], \"data\": {}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 2, \"offset\": 0, \"length\": 1}], \"data\": {}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 3, \"offset\": 0, \"length\": 1}], \"data\": {}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 4, \"offset\": 0, \"length\": 1}], \"data\": {}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 5, \"offset\": 0, \"length\": 1}], \"data\": {}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 9, \"offset\": 0, \"length\": 1}], \"data\": {}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \"A t\", \"text\": \"A trailing paragraph.\", \"type\": \"other-style\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \"k\", \"text\": \"\", \"type\": \"other-style\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}], \"entityMap\": [{\"key\": \"0\", \"value\": {\"type\": \"LINK\", \"mutability\": \"MUTABLE\", \"data\": {\"url\": \"https://example.com/docs\"}}}, {\"key\": \"1\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"caption\": \"A caption with \\\" quote\", \"mediaItems\": [{\"mediaId\": \"11\"}, {\"mediaId\": \"12\"}, {\"mediaId\": \"99\"}]}}}, {\"key\": \"2\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"mediaItems\": [{\"mediaId\": \"11\"}]}}}, {\"key\": \"3\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"caption\": \"Only a caption\"}}}, {\"key\": \"4\", \"value\": {\"type\": \"MARKDOWN\", \"mutability\": \"IMMUTABLE\", \"data\": {\"markdown\": \"```python\\nprint(1)\\n```\"}}}, {\"key\": \"5\", \"value\": {\"type\": \"MARKDOWN\", \"mutability\": \"IMMUTABLE\", \"data\": {\"markdown\": \"not fenced\"}}}, {\"key\": \"6\", \"value\": {\"type\": \"SOMETHING\", \"mutability\": \"IMMUTABLE\", \"data\": {}}}], \"media_entities\": [{\"media_id\": \"11\", \"media_info\": {\"__typename\": \"ApiImage\", \"original_img_url\": \"https://pbs.twimg.com/media/a.jpg\", \"original_img_width\": 100, \"original_img_height\": 80}}, {\"media_id\": \"12\", \"media_info\": {\"__typename\": \"ApiVideo\", \"preview_image\": {\"original_img_url\": \"https://pbs.twimg.com/media/poster.jpg\"}, \"variants\": [{\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/low.mp4\", \"bit_rate\": 320000}, {\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/high.mp4\", \"bit_rate\": 2176000}, {\"content_type\": \"application/x-mpegURL\", \"url\": \"https://video.twimg.com/playlist.m3u8\"}]}}]}}}}"
+   }
+  ],
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "2026-02-28",
+   "description": "A preview of the article.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 45,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><img src=\"https://pbs.twimg.com/media/cover.jpg?a=1&amp;b=2\" alt=\"Cover image\">\n<p>An opening paragraph with <strong>bold</strong> text.</p>\n<h2>A heading</h2>\n<h3>A smaller heading</h3>\n<ul><li>First item</li><li>Second item</li></ul>\n<p>After the list, see <a href=\"https://example.com/docs\">the docs</a>.</p>\n<p>🧪 <strong>emoji</strong> then bold.</p>\n<p>Hello <a href=\"https://x.com/name\">name</a> and <a href=\"https://example.com/l\">link</a>.</p>\n<figure><figcaption>A caption with \" quote</figcaption></figure>\n<figure><figcaption>Only a caption</figcaption></figure>\n<pre><code class=\"language-python\" data-lang=\"python\">print(1)</code></pre>\n<pre><code>not fenced</code></pre>\n<p>A trailing paragraph.</p></article>",
+   "contentMarkdown": "![Cover image](https://pbs.twimg.com/media/cover.jpg?a=1&b=2)\n\nAn opening paragraph with **bold** text.\n\n## A heading\n\n### A smaller heading\n\n- First item\n- Second item\n\nAfter the list, see [the docs](https://example.com/docs).\n\n🧪 **emoji** then bold.\n\nHello [name](https://x.com/name) and [link](https://example.com/l).\n\nA caption with \" quote\n\nOnly a caption\n\n```python\nprint(1)\n```\n```\nnot fenced\n```\n\nA trailing paragraph.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "article-without-its-own-date",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"author\": {\"screen_name\": \"examplename\", \"name\": \"Example Name\"}, \"created_at\": \"2026-03-01T00:00:00.000Z\", \"text\": \"An article\", \"article\": {\"title\": \"The Article Title\", \"preview_text\": \"A preview of the article.\", \"content\": {\"blocks\": [{\"key\": \"Sho\", \"text\": \"Short body.\", \"type\": \"unstyled\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}], \"entityMap\": [{\"key\": \"0\", \"value\": {\"type\": \"LINK\", \"mutability\": \"MUTABLE\", \"data\": {\"url\": \"https://example.com/docs\"}}}, {\"key\": \"1\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"caption\": \"A caption with \\\" quote\", \"mediaItems\": [{\"mediaId\": \"11\"}, {\"mediaId\": \"12\"}, {\"mediaId\": \"99\"}]}}}, {\"key\": \"2\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"mediaItems\": [{\"mediaId\": \"11\"}]}}}, {\"key\": \"3\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"caption\": \"Only a caption\"}}}, {\"key\": \"4\", \"value\": {\"type\": \"MARKDOWN\", \"mutability\": \"IMMUTABLE\", \"data\": {\"markdown\": \"```python\\nprint(1)\\n```\"}}}, {\"key\": \"5\", \"value\": {\"type\": \"MARKDOWN\", \"mutability\": \"IMMUTABLE\", \"data\": {\"markdown\": \"not fenced\"}}}, {\"key\": \"6\", \"value\": {\"type\": \"SOMETHING\", \"mutability\": \"IMMUTABLE\", \"data\": {}}}], \"media_entities\": [{\"media_id\": \"11\", \"media_info\": {\"__typename\": \"ApiImage\", \"original_img_url\": \"https://pbs.twimg.com/media/a.jpg\", \"original_img_width\": 100, \"original_img_height\": 80}}, {\"media_id\": \"12\", \"media_info\": {\"__typename\": \"ApiVideo\", \"preview_image\": {\"original_img_url\": \"https://pbs.twimg.com/media/poster.jpg\"}, \"variants\": [{\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/low.mp4\", \"bit_rate\": 320000}, {\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/high.mp4\", \"bit_rate\": 2176000}, {\"content_type\": \"application/x-mpegURL\", \"url\": \"https://video.twimg.com/playlist.m3u8\"}]}}]}, \"media_entities\": []}}}"
+   }
+  ],
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "2026-03-01",
+   "description": "A preview of the article.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 2,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><p>Short body.</p></article>",
+   "contentMarkdown": "Short body.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "article-video-without-mp4",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"author\": {\"screen_name\": \"examplename\", \"name\": \"Example Name\"}, \"created_at\": \"2026-03-01T00:00:00.000Z\", \"text\": \"An article\", \"article\": {\"title\": \"The Article Title\", \"preview_text\": \"A preview of the article.\", \"created_at\": \"2026-02-28T12:00:00.000Z\", \"cover_media\": {\"media_info\": {\"original_img_url\": \"https://pbs.twimg.com/media/cover.jpg?a=1&b=2\"}}, \"content\": {\"blocks\": [{\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 2, \"offset\": 0, \"length\": 1}], \"data\": {}}], \"entityMap\": [{\"key\": \"2\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"mediaItems\": [{\"mediaId\": \"12\"}]}}}], \"media_entities\": [{\"media_id\": \"11\", \"media_info\": {\"__typename\": \"ApiImage\", \"original_img_url\": \"https://pbs.twimg.com/media/a.jpg\", \"original_img_width\": 100, \"original_img_height\": 80}}, {\"media_id\": \"12\", \"media_info\": {\"__typename\": \"ApiVideo\", \"preview_image\": {\"original_img_url\": \"https://pbs.twimg.com/media/poster.jpg\"}, \"variants\": [{\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/low.mp4\", \"bit_rate\": 320000}, {\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/high.mp4\", \"bit_rate\": 2176000}, {\"content_type\": \"application/x-mpegURL\", \"url\": \"https://video.twimg.com/playlist.m3u8\"}]}}]}, \"media_entities\": [{\"media_id\": \"12\", \"media_info\": {\"__typename\": \"ApiVideo\", \"preview_image\": {\"original_img_url\": \"https://pbs.twimg.com/media/poster.jpg\"}, \"variants\": [{\"content_type\": \"application/x-mpegURL\", \"url\": \"https://video.twimg.com/p.m3u8\"}]}}]}}}"
+   }
+  ],
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "2026-02-28",
+   "description": "A preview of the article.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 0,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><img src=\"https://pbs.twimg.com/media/cover.jpg?a=1&amp;b=2\" alt=\"Cover image\">\n<figure><img src=\"https://pbs.twimg.com/media/poster.jpg\" alt=\"\"></figure></article>",
+   "contentMarkdown": "![Cover image](https://pbs.twimg.com/media/cover.jpg?a=1&b=2)![](https://pbs.twimg.com/media/poster.jpg)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "article-image-only",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"author\": {\"screen_name\": \"examplename\", \"name\": \"Example Name\"}, \"created_at\": \"2026-03-01T00:00:00.000Z\", \"text\": \"An article\", \"article\": {\"title\": \"The Article Title\", \"preview_text\": \"A preview of the article.\", \"created_at\": \"2026-02-28T12:00:00.000Z\", \"cover_media\": {\"media_info\": {\"original_img_url\": \"https://pbs.twimg.com/media/cover.jpg?a=1&b=2\"}}, \"content\": {\"blocks\": [{\"key\": \"A p\", \"text\": \"A paragraph before the picture.\", \"type\": \"unstyled\", \"inlineStyleRanges\": [], \"entityRanges\": [], \"data\": {}}, {\"key\": \" \", \"text\": \" \", \"type\": \"atomic\", \"inlineStyleRanges\": [], \"entityRanges\": [{\"key\": 2, \"offset\": 0, \"length\": 1}], \"data\": {}}], \"entityMap\": [{\"key\": \"2\", \"value\": {\"type\": \"MEDIA\", \"mutability\": \"IMMUTABLE\", \"data\": {\"mediaItems\": [{\"mediaId\": \"11\"}]}}}], \"media_entities\": [{\"media_id\": \"11\", \"media_info\": {\"__typename\": \"ApiImage\", \"original_img_url\": \"https://pbs.twimg.com/media/a.jpg\", \"original_img_width\": 100, \"original_img_height\": 80}}, {\"media_id\": \"12\", \"media_info\": {\"__typename\": \"ApiVideo\", \"preview_image\": {\"original_img_url\": \"https://pbs.twimg.com/media/poster.jpg\"}, \"variants\": [{\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/low.mp4\", \"bit_rate\": 320000}, {\"content_type\": \"video/mp4\", \"url\": \"https://video.twimg.com/high.mp4\", \"bit_rate\": 2176000}, {\"content_type\": \"application/x-mpegURL\", \"url\": \"https://video.twimg.com/playlist.m3u8\"}]}}]}, \"media_entities\": [{\"media_id\": \"11\", \"media_info\": {\"__typename\": \"ApiImage\", \"original_img_url\": \"https://pbs.twimg.com/media/solo.jpg\"}}]}}}"
+   }
+  ],
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "2026-02-28",
+   "description": "A preview of the article.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 5,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><img src=\"https://pbs.twimg.com/media/cover.jpg?a=1&amp;b=2\" alt=\"Cover image\">\n<p>A paragraph before the picture.</p>\n<figure><img src=\"https://pbs.twimg.com/media/solo.jpg\" alt=\"\"></figure></article>",
+   "contentMarkdown": "![Cover image](https://pbs.twimg.com/media/cover.jpg?a=1&b=2)\n\nA paragraph before the picture.\n\n![](https://pbs.twimg.com/media/solo.jpg)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "fxtwitter-empty-falls-back-to-oembed",
+  "url": "https://x.com/examplename/status/1005",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {}}"
+   },
+   {
+    "match": "publish.twitter.com",
+    "status": 200,
+    "body": "{\"html\": \"<blockquote class=\\\"twitter-tweet\\\"><p lang=\\\"en\\\" dir=\\\"ltr\\\">Durable formats outlast the apps that read them.<br><br>A second line with <a href=\\\"https://t.co/abc\\\">a link</a>.</p><p>A second paragraph &amp; more.</p>&mdash; Example Name (@examplename) <a href=\\\"https://twitter.com/examplename/status/1001?ref_src=twsrc%5Etfw\\\">January 2, 2026</a></blockquote>\", \"author_name\": \"Example Name\", \"author_url\": \"https://twitter.com/examplename\", \"provider_name\": \"Twitter\"}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them.A second line with a link. A second paragraph &amp; more.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 20,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.<br><br>A second line with <a href=\"https://t.co/abc\">a link</a>.</p>\n<p>A second paragraph &amp; more.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.  \n  \nA second line with [a link](https://t.co/abc).\n\nA second paragraph & more.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1005",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1005&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "fxtwitter-404-falls-back-to-oembed",
+  "url": "https://x.com/examplename/status/1006",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 404,
+    "body": "{\"error\": \"not found\"}"
+   },
+   {
+    "match": "publish.twitter.com",
+    "status": 200,
+    "body": "{\"html\": \"<blockquote class=\\\"twitter-tweet\\\"><p lang=\\\"en\\\" dir=\\\"ltr\\\">Durable formats outlast the apps that read them.<br><br>A second line with <a href=\\\"https://t.co/abc\\\">a link</a>.</p><p>A second paragraph &amp; more.</p>&mdash; Example Name (@examplename) <a href=\\\"https://twitter.com/examplename/status/1001?ref_src=twsrc%5Etfw\\\">January 2, 2026</a></blockquote>\", \"author_name\": \"Example Name\", \"author_url\": \"https://twitter.com/examplename\", \"provider_name\": \"Twitter\"}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them.A second line with a link. A second paragraph &amp; more.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 20,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.<br><br>A second line with <a href=\"https://t.co/abc\">a link</a>.</p>\n<p>A second paragraph &amp; more.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.  \n  \nA second line with [a link](https://t.co/abc).\n\nA second paragraph & more.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1006",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1006&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "fxtwitter-unparseable-falls-back",
+  "url": "https://x.com/examplename/status/1007",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "not json at all"
+   },
+   {
+    "match": "publish.twitter.com",
+    "status": 200,
+    "body": "{\"html\": \"<blockquote class=\\\"twitter-tweet\\\"><p lang=\\\"en\\\" dir=\\\"ltr\\\">Durable formats outlast the apps that read them.<br><br>A second line with <a href=\\\"https://t.co/abc\\\">a link</a>.</p><p>A second paragraph &amp; more.</p>&mdash; Example Name (@examplename) <a href=\\\"https://twitter.com/examplename/status/1001?ref_src=twsrc%5Etfw\\\">January 2, 2026</a></blockquote>\", \"author_name\": \"Example Name\", \"author_url\": \"https://twitter.com/examplename\", \"provider_name\": \"Twitter\"}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them.A second line with a link. A second paragraph &amp; more.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 20,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.<br><br>A second line with <a href=\"https://t.co/abc\">a link</a>.</p>\n<p>A second paragraph &amp; more.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.  \n  \nA second line with [a link](https://t.co/abc).\n\nA second paragraph & more.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1007",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1007&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "oembed-without-blockquote",
+  "url": "https://x.com/examplename/status/1008",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 404}"
+   },
+   {
+    "match": "publish.twitter.com",
+    "status": 200,
+    "body": "{\"html\": \"<div>No blockquote at all</div>\", \"author_name\": \"Example Name\", \"author_url\": \"https://twitter.com/examplename\", \"provider_name\": \"Twitter\"}"
+   }
+  ],
+  "expected": {
+   "title": "X",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "x.com",
+   "wordCount": 0,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body></body>",
+   "contentMarkdown": "",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1008",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1008&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    },
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1008",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1008&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "oembed-without-author-url",
+  "url": "https://x.com/examplename/status/1009",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 404}"
+   },
+   {
+    "match": "publish.twitter.com",
+    "status": 200,
+    "body": "{\"html\": \"<blockquote><p>Only a name.</p></blockquote>\", \"author_name\": \"Example Name\", \"provider_name\": \"Twitter\"}"
+   }
+  ],
+  "expected": {
+   "title": "Post by Example Name on X",
+   "author": "Example Name",
+   "published": "",
+   "description": "Only a name.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 3,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Only a name.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Only a name.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1009",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1009&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "oembed-404",
+  "url": "https://x.com/examplename/status/1010",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 404}"
+   },
+   {
+    "match": "publish.twitter.com",
+    "status": 404,
+    "body": "{\"error\": \"no\"}"
+   }
+  ],
+  "expected": {
+   "title": "X",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "x.com",
+   "wordCount": 0,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body></body>",
+   "contentMarkdown": "",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1010",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1010&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    },
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1010",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1010&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-network",
+  "url": "https://x.com/examplename/status/1011",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "expected": {
+   "title": "X",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "x.com",
+   "wordCount": 0,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body></body>",
+   "contentMarkdown": "",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1011",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1011&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    },
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/1011",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Fstatus%2F1011&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "url-without-a-post-id",
+  "url": "https://x.com/examplename",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "api.fxtwitter.com",
+    "status": 200,
+    "body": "{\"code\": 200, \"tweet\": {\"text\": \"Hello world!\\n\\nCheck this out:\\nhttps://example.com/page\", \"raw_text\": {\"text\": \"Hello world!\\n\\nCheck this out:\\nhttps://example.com/page\", \"facets\": [{\"type\": \"url\", \"indices\": [30, 54], \"original\": \"https://example.com/page\", \"display\": \"example.com/page\"}]}, \"author\": {\"screen_name\": \"testuser\", \"name\": \"Test User\"}, \"created_at\": \"2026-01-01T00:00:00.000Z\"}}"
+   },
+   {
+    "match": "publish.twitter.com",
+    "status": 200,
+    "body": "{\"html\": \"<blockquote class=\\\"twitter-tweet\\\"><p lang=\\\"en\\\" dir=\\\"ltr\\\">Durable formats outlast the apps that read them.<br><br>A second line with <a href=\\\"https://t.co/abc\\\">a link</a>.</p><p>A second paragraph &amp; more.</p>&mdash; Example Name (@examplename) <a href=\\\"https://twitter.com/examplename/status/1001?ref_src=twsrc%5Etfw\\\">January 2, 2026</a></blockquote>\", \"author_name\": \"Example Name\", \"author_url\": \"https://twitter.com/examplename\", \"provider_name\": \"Twitter\"}"
+   }
+  ],
+  "expected": {
+   "title": "X",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "x.com",
+   "wordCount": 0,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body></body>",
+   "contentMarkdown": "",
+   "requests": []
+  }
+ },
+ {
+  "name": "long-handle-skips-fxtwitter",
+  "url": "https://x.com/averyverylonghandle/status/1012",
+  "html": "<!doctype html><html><head><title>X</title></head><body><div id=\"react-root\"></div></body></html>",
+  "responses": [
+   {
+    "match": "publish.twitter.com",
+    "status": 200,
+    "body": "{\"html\": \"<blockquote class=\\\"twitter-tweet\\\"><p lang=\\\"en\\\" dir=\\\"ltr\\\">Durable formats outlast the apps that read them.<br><br>A second line with <a href=\\\"https://t.co/abc\\\">a link</a>.</p><p>A second paragraph &amp; more.</p>&mdash; Example Name (@examplename) <a href=\\\"https://twitter.com/examplename/status/1001?ref_src=twsrc%5Etfw\\\">January 2, 2026</a></blockquote>\", \"author_name\": \"Example Name\", \"author_url\": \"https://twitter.com/examplename\", \"provider_name\": \"Twitter\"}"
+   }
+  ],
+  "expected": {
+   "title": "Post by @examplename on X",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them.A second line with a link. A second paragraph &amp; more.",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 20,
+   "extractorType": "xoembed",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"twitter post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>Durable formats outlast the apps that read them.<br><br>A second line with <a href=\"https://t.co/abc\">a link</a>.</p>\n<p>A second paragraph &amp; more.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them.  \n  \nA second line with [a link](https://t.co/abc).\n\nA second paragraph & more.",
+   "requests": [
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Faveryverylonghandle%2Fstatus%2F1012&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ }
+]

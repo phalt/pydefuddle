@@ -8,5 +8,9 @@
   "domain": "nested-prose",
   "language": "",
   "site": "nested-prose",
-  "wordCount": 34
+  "wordCount": 34,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

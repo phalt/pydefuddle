@@ -1,0 +1,245 @@
+[
+ {
+  "name": "article-with-nested-comments",
+  "url": "https://lwn.net/Articles/123456/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>A new scheduler for Linux</h1><p class=\"Byline\">By <b>Jane Example</b><br>Posted February 18, 2004</p></div><div class=\"ArticleText\"><main><p>The article opens with a paragraph that is long enough to look like real prose.</p><p>A second paragraph follows it.</p><form action=\"/subscribe\"><input name=\"email\"></form><hr><br clear=\"all\">\n<a name=\"Comments\"></a>\n<details class=\"CommentBox\">\n <summary>\n  <div class=\"CommentPoster\"><b>alice</b> (subscriber, <a href=\"/Articles/123456/\">#123</a>) Posted February 19, 2004 by alice</div>\n  <h3 class=\"CommentTitle\">A new scheduler</h3>\n </summary>\n <div class=\"FormattedComment\"><p>The first comment body.</p></div>\n <details class=\"CommentBox\">\n  <summary>\n   <div class=\"CommentPoster\"><b>bob</b> (guest) Posted February 20, 2004 by bob</div>\n   <h3 class=\"CommentTitle\">A new scheduler</h3>\n  </summary>\n  <div class=\"FormattedComment\"><p>A reply that keeps the parent title.</p></div>\n  <details class=\"CommentBox\">\n   <summary>\n    <div class=\"CommentPoster\"><b>carol</b> (guest) Posted February 21, 2004 by carol</div>\n    <h3 class=\"CommentTitle\">Deeper thoughts</h3>\n   </summary>\n   <a name=\"CommAnchor789\"></a>\n   <p></p>\n   <p>A reply with no formatted body.</p>\n   <div class=\"CommentReplyButton\"><a href=\"/Articles/reply/\">Reply</a></div>\n   <form action=\"/post\"><input name=\"x\"></form>\n  </details>\n </details>\n</details>\n<details class=\"CommentBox\">\n <summary>\n  <div class=\"CommentPoster\"><b>dave</b> (guest) Posted February 22, 2004 by dave</div>\n </summary>\n <div class=\"FormattedComment\"><p>A top level comment without a title.</p></div>\n</details>\n<details class=\"CommentBox\">\n <summary><span>No poster here at all.</span></summary>\n <div class=\"FormattedComment\"><p>This box is skipped.</p></div>\n</details>\n</main></div></body></html>",
+  "expected": {
+   "title": "A new scheduler for Linux",
+   "author": "Jane",
+   "published": "2004-02-18",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "LWN.net",
+   "wordCount": 62,
+   "extractorType": "lwn",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"lwn post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The article opens with a paragraph that is long enough to look like real prose.</p><p>A second paragraph follows it.</p>\n\n\n\n\n\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"lwn comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>alice</strong></span> · <a href=\"https://lwn.net/Articles/123456/\" class=\"comment-link\">2004-02-19</a>\n\t</div>\n\t<div class=\"comment-content\"><p><strong>A new scheduler</strong></p><p>The first comment body.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>bob</strong></span> · <span class=\"comment-date\">2004-02-20</span>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply that keeps the parent title.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>carol</strong></span> · <span class=\"comment-date\">2004-02-21</span>\n\t</div>\n\t<div class=\"comment-content\"><p><strong>Deeper thoughts</strong></p><p>A reply with no formatted body.</p></div>\n</div></blockquote></blockquote></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>dave</strong></span> · <span class=\"comment-date\">2004-02-22</span>\n\t</div>\n\t<div class=\"comment-content\"><p>A top level comment without a title.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The article opens with a paragraph that is long enough to look like real prose.\n\nA second paragraph follows it.\n\n---\n\n## Comments\n\n> **alice** · [2004-02-19](https://lwn.net/Articles/123456/)\n> \n> **A new scheduler**\n> \n> The first comment body.\n> \n> > **bob** · 2004-02-20\n> > \n> > A reply that keeps the parent title.\n> > \n> > > **carol** · 2004-02-21\n> > > \n> > > **Deeper thoughts**\n> > > \n> > > A reply with no formatted body.\n\n> **dave** · 2004-02-22\n> \n> A top level comment without a title.",
+   "requests": []
+  }
+ },
+ {
+  "name": "include-replies-false",
+  "url": "https://lwn.net/Articles/123456/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>A new scheduler for Linux</h1><p class=\"Byline\">By <b>Jane Example</b><br>Posted February 18, 2004</p></div><div class=\"ArticleText\"><main><p>The article opens with a paragraph that is long enough to look like real prose.</p><p>A second paragraph follows it.</p><form action=\"/subscribe\"><input name=\"email\"></form><hr><br clear=\"all\">\n<a name=\"Comments\"></a>\n<details class=\"CommentBox\">\n <summary>\n  <div class=\"CommentPoster\"><b>alice</b> (subscriber, <a href=\"/Articles/123456/\">#123</a>) Posted February 19, 2004 by alice</div>\n  <h3 class=\"CommentTitle\">A new scheduler</h3>\n </summary>\n <div class=\"FormattedComment\"><p>The first comment body.</p></div>\n <details class=\"CommentBox\">\n  <summary>\n   <div class=\"CommentPoster\"><b>bob</b> (guest) Posted February 20, 2004 by bob</div>\n   <h3 class=\"CommentTitle\">A new scheduler</h3>\n  </summary>\n  <div class=\"FormattedComment\"><p>A reply that keeps the parent title.</p></div>\n  <details class=\"CommentBox\">\n   <summary>\n    <div class=\"CommentPoster\"><b>carol</b> (guest) Posted February 21, 2004 by carol</div>\n    <h3 class=\"CommentTitle\">Deeper thoughts</h3>\n   </summary>\n   <a name=\"CommAnchor789\"></a>\n   <p></p>\n   <p>A reply with no formatted body.</p>\n   <div class=\"CommentReplyButton\"><a href=\"/Articles/reply/\">Reply</a></div>\n   <form action=\"/post\"><input name=\"x\"></form>\n  </details>\n </details>\n</details>\n<details class=\"CommentBox\">\n <summary>\n  <div class=\"CommentPoster\"><b>dave</b> (guest) Posted February 22, 2004 by dave</div>\n </summary>\n <div class=\"FormattedComment\"><p>A top level comment without a title.</p></div>\n</details>\n<details class=\"CommentBox\">\n <summary><span>No poster here at all.</span></summary>\n <div class=\"FormattedComment\"><p>This box is skipped.</p></div>\n</details>\n</main></div></body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "A new scheduler for Linux",
+   "author": "Jane",
+   "published": "2004-02-18",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "LWN.net",
+   "wordCount": 20,
+   "extractorType": "lwn",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"lwn post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The article opens with a paragraph that is long enough to look like real prose.</p><p>A second paragraph follows it.</p>\n\n\n\n\n\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The article opens with a paragraph that is long enough to look like real prose.\n\nA second paragraph follows it.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-main-element",
+  "url": "https://lwn.net/Articles/123457/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>A new scheduler for Linux</h1><p class=\"Byline\">By <b>Jane Example</b><br>Posted February 18, 2004</p></div><div class=\"ArticleText\"><p>An article whose text is not wrapped in a main element.</p></div></body></html>",
+  "expected": {
+   "title": "A new scheduler for Linux",
+   "author": "Jane",
+   "published": "2004-02-18",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "LWN.net",
+   "wordCount": 0,
+   "extractorType": "lwn",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "",
+   "contentMarkdown": "",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-article-text-falls-back",
+  "url": "https://lwn.net/Articles/123458/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>A new scheduler for Linux</h1><p class=\"Byline\">By <b>Jane Example</b><br>Posted February 18, 2004</p></div><article><p>The generic pipeline keeps this body because the page has no ArticleText.</p></article></body></html>",
+  "expected": {
+   "title": "LWN.net",
+   "author": "Jane ExamplePosted February 18, 2004",
+   "published": "2004-02-18T00:00:00+00:00",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "lwn.net",
+   "wordCount": 12,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "<article><p>The generic pipeline keeps this body because the page has no ArticleText.</p></article>",
+   "contentMarkdown": "The generic pipeline keeps this body because the page has no ArticleText.",
+   "requests": []
+  }
+ },
+ {
+  "name": "byline-without-a-posted-date",
+  "url": "https://lwn.net/Articles/123459/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>Weekly edition</h1><p class=\"Byline\">Written by Jane Example</p></div><div class=\"ArticleText\"><main><p>A body with no date in the byline at all.</p></main></div></body></html>",
+  "expected": {
+   "title": "Weekly edition",
+   "author": "Jane",
+   "published": "",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "LWN.net",
+   "wordCount": 10,
+   "extractorType": "lwn",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"lwn post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A body with no date in the byline at all.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A body with no date in the byline at all.",
+   "requests": []
+  }
+ },
+ {
+  "name": "comment-without-a-link-or-date",
+  "url": "https://lwn.net/Articles/123460/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>A new scheduler for Linux</h1><p class=\"Byline\">By <b>Jane Example</b><br>Posted February 18, 2004</p></div><div class=\"ArticleText\"><main><p>The body of the article.</p><details class=\"CommentBox\"><summary><div class=\"CommentPoster\"><b>erin</b> (guest)</div><h3 class=\"CommentTitle\">No link and no date</h3></summary><div class=\"FormattedComment\"><p>A comment with neither a permalink nor a date.</p></div></details></main></div></body></html>",
+  "expected": {
+   "title": "A new scheduler for Linux",
+   "author": "Jane",
+   "published": "2004-02-18",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "LWN.net",
+   "wordCount": 22,
+   "extractorType": "lwn",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"lwn post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The body of the article.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"lwn comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>erin</strong></span> · \n\t</div>\n\t<div class=\"comment-content\"><p><strong>No link and no date</strong></p><p>A comment with neither a permalink nor a date.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The body of the article.\n\n---\n\n## Comments\n\n> **erin** ·\n> \n> **No link and no date**\n> \n> A comment with neither a permalink nor a date.",
+   "requests": []
+  }
+ },
+ {
+  "name": "unparsable-posted-date",
+  "url": "https://lwn.net/Articles/123461/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>Broken date</h1><p class=\"Byline\">Posted Febtober 99, 2004</p></div><div class=\"ArticleText\"><main><p>A body whose byline date cannot be read.</p></main></div></body></html>",
+  "expected": {
+   "title": "Broken date",
+   "author": "",
+   "published": "",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "LWN.net",
+   "wordCount": 8,
+   "extractorType": "lwn",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"lwn post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>A body whose byline date cannot be read.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "A body whose byline date cannot be read.",
+   "requests": []
+  }
+ },
+ {
+  "name": "only-trailing-separators",
+  "url": "https://lwn.net/Articles/123462/",
+  "html": "<html><head><title>LWN.net</title><meta property=\"og:description\" content=\"A short summary of the article.\"></head><body><div class=\"PageHeadline\"><h1>A new scheduler for Linux</h1><p class=\"Byline\">By <b>Jane Example</b><br>Posted February 18, 2004</p></div><div class=\"ArticleText\"><main><hr><br clear=\"all\"><hr></main></div></body></html>",
+  "expected": {
+   "title": "A new scheduler for Linux",
+   "author": "Jane",
+   "published": "2004-02-18",
+   "description": "A short summary of the article.",
+   "image": "",
+   "favicon": "https://lwn.net/favicon.ico",
+   "domain": "lwn.net",
+   "language": "",
+   "site": "LWN.net",
+   "wordCount": 0,
+   "extractorType": "lwn",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "A short summary of the article."
+    }
+   ],
+   "content": "",
+   "contentMarkdown": "",
+   "requests": []
+  }
+ }
+]

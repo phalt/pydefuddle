@@ -8,5 +8,15 @@
   "domain": "logo-substring-wrapper",
   "language": "",
   "site": "Example Daily",
-  "wordCount": 520
+  "wordCount": 520,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jordan Blake"
+    }
+  ]
 }

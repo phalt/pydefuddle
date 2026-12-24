@@ -8,5 +8,9 @@
   "domain": "content-patterns--heading-introduced-list",
   "language": "en",
   "site": "content-patterns--heading-introduced-list",
-  "wordCount": 84
+  "wordCount": 84,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

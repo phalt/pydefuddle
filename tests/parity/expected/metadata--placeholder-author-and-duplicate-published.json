@@ -8,5 +8,42 @@
   "domain": "news.example.org",
   "language": "en",
   "site": "Example News",
-  "wordCount": 57
+  "wordCount": 57,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [
+    {
+      "@type": "Article",
+      "datePublished": "2026-04-07T21:47:36+00:00",
+      "author": {
+        "name": ". ."
+      }
+    },
+    {
+      "@type": "WebPage",
+      "datePublished": "2026-04-07T21:47:36+00:00"
+    }
+  ],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example News"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-04-07T21:47:36+00:00"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": ". ."
+    },
+    {
+      "name": "twitter:data1",
+      "property": null,
+      "content": ". ."
+    }
+  ]
 }

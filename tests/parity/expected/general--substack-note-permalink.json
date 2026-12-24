@@ -9,5 +9,34 @@
   "language": "en",
   "site": "Substack",
   "wordCount": 17,
-  "extractorType": "substack"
+  "extractorType": "substack",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Test User (@testuser)"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "This is the main note content on the permalink page."
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://example.com/image/main-note.jpg"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Substack"
+    }
+  ]
 }

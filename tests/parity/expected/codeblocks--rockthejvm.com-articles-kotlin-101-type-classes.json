@@ -8,5 +8,59 @@
   "domain": "rockthejvm.com",
   "language": "en",
   "site": "Rock the JVM",
-  "wordCount": 267
+  "wordCount": 267,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Riccardo Cardin",
+          "url": "https://rockthejvm.com//authors/riccardo-cardin"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Rock the JVM",
+        "url": "https://rockthejvm.com/"
+      },
+      "datePublished": "2024-02-06T00:00:00.000Z",
+      "headline": "Kotlin 101: Type Classes Quickly Explained"
+    }
+  ],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Discover type classes in Kotlin: a powerful pattern to organize your code for improved readability, maintainability, and flexibility"
+    },
+    {
+      "name": null,
+      "property": "article:author",
+      "content": "Riccardo Cardin"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2024-02-06T00:00:00.000Z"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Rock the JVM"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Kotlin 101: Type Classes Quickly Explained"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    }
+  ]
 }

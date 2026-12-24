@@ -8,5 +8,15 @@
   "domain": "psycnet.apa.org",
   "language": "en",
   "site": "Example Author",
-  "wordCount": 443
+  "wordCount": 443,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Example Author"
+    }
+  ]
 }

@@ -8,5 +8,15 @@
   "domain": "complex-tables",
   "language": "",
   "site": "Jordan Lee",
-  "wordCount": 117
+  "wordCount": 117,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jordan Lee"
+    }
+  ]
 }

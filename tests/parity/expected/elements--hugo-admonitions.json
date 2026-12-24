@@ -8,5 +8,9 @@
   "domain": "hugo-admonitions",
   "language": "",
   "site": "hugo-admonitions",
-  "wordCount": 44
+  "wordCount": 44,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

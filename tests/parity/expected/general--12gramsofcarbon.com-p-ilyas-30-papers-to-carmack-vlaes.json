@@ -8,5 +8,154 @@
   "domain": "12gramsofcarbon.com-p-ilyas-30-papers-to-carmack-vlaes",
   "language": "en",
   "site": "12 Grams of Carbon",
-  "wordCount": 3832
+  "wordCount": 3832,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "url": "https://12gramsofcarbon.com/p/ilyas-30-papers-to-carmack-vlaes",
+      "mainEntityOfPage": "https://12gramsofcarbon.com/p/ilyas-30-papers-to-carmack-vlaes",
+      "headline": "Ilya's Papers to Carmack: VLAEs",
+      "description": "",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://substackcdn.com/image/fetch/$s_!Hs9y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffb5afd7-ffc8-402d-8eaa-4060938fe1d2_1035x449.png"
+        }
+      ],
+      "datePublished": "2025-03-06T12:48:40+00:00",
+      "dateModified": "2025-03-06T12:48:40+00:00",
+      "isAccessibleForFree": true,
+      "author": [
+        {
+          "@type": "Person",
+          "name": "theahura",
+          "url": "https://substack.com/@theahura",
+          "description": "amolkapoor.com",
+          "identifier": "user:9744387",
+          "image": {
+            "@type": "ImageObject",
+            "contentUrl": "https://substackcdn.com/image/fetch/$s_!CBgA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6094382e-58ce-4e35-8f47-e189e1ff0b7c_540x540.png",
+            "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!CBgA!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6094382e-58ce-4e35-8f47-e189e1ff0b7c_540x540.png"
+          }
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "12 Grams of Carbon",
+        "url": "https://12gramsofcarbon.com",
+        "description": "I'm increasingly certain no one knows anything about anything. Previous founder \n@ SOOT. Before that was googling.\n\nWrites about programming, AI, startups, video games, and misc other things.",
+        "interactionStatistic": {
+          "@type": "InteractionCounter",
+          "name": "Subscribers",
+          "interactionType": "https://schema.org/SubscribeAction",
+          "userInteractionCount": 1000
+        },
+        "identifier": "pub:1830559",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://substackcdn.com/image/fetch/$s_!gBHe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcd3ac2a-1029-4838-afb3-085f4a7d0583_540x540.png",
+          "contentUrl": "https://substackcdn.com/image/fetch/$s_!gBHe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcd3ac2a-1029-4838-afb3-085f4a7d0583_540x540.png",
+          "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!gBHe!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcd3ac2a-1029-4838-afb3-085f4a7d0583_540x540.png"
+        },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://substackcdn.com/image/fetch/$s_!gBHe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcd3ac2a-1029-4838-afb3-085f4a7d0583_540x540.png",
+          "contentUrl": "https://substackcdn.com/image/fetch/$s_!gBHe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcd3ac2a-1029-4838-afb3-085f4a7d0583_540x540.png",
+          "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!gBHe!,w_128,h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcd3ac2a-1029-4838-afb3-085f4a7d0583_540x540.png"
+        }
+      },
+      "interactionStatistic": [
+        {
+          "@type": "InteractionCounter",
+          "interactionType": "https://schema.org/LikeAction",
+          "userInteractionCount": 9
+        },
+        {
+          "@type": "InteractionCounter",
+          "interactionType": "https://schema.org/ShareAction",
+          "userInteractionCount": 2
+        },
+        {
+          "@type": "InteractionCounter",
+          "interactionType": "https://schema.org/CommentAction",
+          "userInteractionCount": 0
+        }
+      ]
+    }
+  ],
+  "metaTags": [
+    {
+      "name": "norton-safeweb-site-verification",
+      "property": null,
+      "content": "24usqpep0ejc5w6hod3dulxwciwp0djs6c6ufp96av3t4whuxovj72wfkdjxu82yacb7430qjm8adbd5ezlt4592dq4zrvadcn9j9n-0btgdzpiojfzno16-fnsnu7xd"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#f5f5f5"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Ilya's Papers to Carmack: VLAEs"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "Ilya's Papers to Carmack: VLAEs"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "I'm increasingly certain no one knows anything about anything. Previous founder \n@ SOOT. Before that was googling.\nWrites about programming, AI, startups, video games, and misc other things."
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "I'm increasingly certain no one knows anything about anything. Previous founder \n@ SOOT. Before that was googling.\nWrites about programming, AI, startups, video games, and misc other things."
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "I'm increasingly certain no one knows anything about anything. Previous founder \n@ SOOT. Before that was googling.\nWrites about programming, AI, startups, video games, and misc other things."
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://substackcdn.com/image/fetch/$s_!Hs9y!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fffb5afd7-ffc8-402d-8eaa-4060938fe1d2_1035x449.png"
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://substackcdn.com/image/fetch/$s_!O_eF!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Ftheahura.substack.com%2Fapi%2Fv1%2Fpost_preview%2F158324559%2Ftwitter.jpg%3Fversion%3D4"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, viewport-fit=cover"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "theahura"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://12gramsofcarbon.com/p/ilyas-30-papers-to-carmack-vlaes"
+    }
+  ]
 }

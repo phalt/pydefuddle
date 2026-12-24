@@ -8,5 +8,9 @@
   "domain": "lean-lang.org",
   "language": "en",
   "site": "lean-lang.org",
-  "wordCount": 40
+  "wordCount": 40,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,25 @@
   "domain": "mathjax",
   "language": "en",
   "site": "mathjax",
-  "wordCount": 393
+  "wordCount": 393,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": null,
+      "content": "text/html; charset=utf-8"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "ie=edge"
+    },
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width"
+    }
+  ]
 }

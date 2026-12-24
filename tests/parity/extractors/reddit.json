@@ -1,0 +1,536 @@
+[
+ {
+  "name": "new-reddit",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><head><title>Welcome to Reddit</title></head><body><form id=\"login\"></form></body></html>",
+    "url": "https://old.reddit.com/login/?reason=lor2"
+   },
+   {
+    "match": ".rss",
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n\t<title>Eleven year waiting list : allotments</title>\n\t<entry>\n\t\t<author><name>/u/plot_holder</name><uri>https://www.reddit.com/user/plot_holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;The council wrote back today: the list is eleven years long.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t3_abc123</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T09:00:00+00:00</updated>\n\t\t<title>Eleven year waiting list &amp;amp; the vacant plots</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/seed_swap</name><uri>https://www.reddit.com/user/seed_swap</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_FIRST_COMMENT, ours is nine years.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c1</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/seed_swap on Eleven year waiting list</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/plot&#x5f;holder</name><uri>https://www.reddit.com/user/plot&#x5f;holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_SECOND_COMMENT &amp;lt;b&amp;gt;not bold&amp;lt;/b&amp;gt;.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c2</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/plot_holder on &#39;Eleven&#39; years</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/robot</name><uri>https://www.reddit.com/user/robot</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;Ignored.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t5_other</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>A kind of entry the extractor ignores</title>\n\t</entry>\n</feed>"
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list &amp; the vacant plots",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The council wrote back today: the list is eleven years long.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 26,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list is eleven years long.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" class=\"comment-link\">2026-03-04</a>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>plot_holder</strong></span> · <a href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\" class=\"comment-link\">2026-03-04</a>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_SECOND_COMMENT &lt;b&gt;not bold&lt;/b&gt;.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list is eleven years long.\n\n---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/)\n> \n> MARKER\\_FIRST\\_COMMENT, ours is nine years.\n\n> **plot\\_holder** · [2026-03-04](https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/)\n> \n> MARKER\\_SECOND\\_COMMENT \\<b>not bold\\</b>.",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/.rss",
+     "method": "GET",
+     "headers": {
+      "accept": "application/atom+xml, application/rss+xml, application/xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "new-reddit-without-replies",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><head><title>Welcome to Reddit</title></head><body><form id=\"login\"></form></body></html>",
+    "url": "https://old.reddit.com/login/?reason=lor2"
+   },
+   {
+    "match": ".rss",
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n\t<title>Eleven year waiting list : allotments</title>\n\t<entry>\n\t\t<author><name>/u/plot_holder</name><uri>https://www.reddit.com/user/plot_holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;The council wrote back today: the list is eleven years long.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t3_abc123</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T09:00:00+00:00</updated>\n\t\t<title>Eleven year waiting list &amp;amp; the vacant plots</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/seed_swap</name><uri>https://www.reddit.com/user/seed_swap</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_FIRST_COMMENT, ours is nine years.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c1</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/seed_swap on Eleven year waiting list</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/plot&#x5f;holder</name><uri>https://www.reddit.com/user/plot&#x5f;holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_SECOND_COMMENT &amp;lt;b&amp;gt;not bold&amp;lt;/b&amp;gt;.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c2</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/plot_holder on &#39;Eleven&#39; years</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/robot</name><uri>https://www.reddit.com/user/robot</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;Ignored.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t5_other</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>A kind of entry the extractor ignores</title>\n\t</entry>\n</feed>"
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list &amp; the vacant plots",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The council wrote back today: the list is eleven years long.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 11,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list is eleven years long.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list is eleven years long.",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/.rss",
+     "method": "GET",
+     "headers": {
+      "accept": "application/atom+xml, application/rss+xml, application/xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "old-reddit-page",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<div class=\"thing link\" data-author=\"plot_holder\" data-subreddit=\"allotments\">\n  <a class=\"title\" href=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">Eleven year waiting list</a>\n  <div class=\"usertext-body\"><div class=\"md\"><p>The council wrote back today: the list for this site is\n  eleven years long.</p></div></div>\n</div>\n<div class=\"commentarea\"><div class=\"sitetable\">\n  <div class=\"thing comment\" data-author=\"seed_swap\" data-permalink=\"/r/allotments/comments/abc123/c1/\">\n    <div class=\"entry\">\n      <div class=\"tagline\"><span class=\"score unvoted\">88 points</span>\n        <time datetime=\"2026-03-04T10:00:00Z\">1 hour ago</time></div>\n      <div class=\"usertext-body\"><div class=\"md\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div></div>\n    </div>\n    <div class=\"child\"><div class=\"sitetable\">\n      <div class=\"thing comment\" data-author=\"plot_holder\" data-permalink=\"/r/allotments/comments/abc123/c2/\">\n        <div class=\"entry\"><div class=\"tagline\"><span class=\"score unvoted\">12 points</span></div>\n          <div class=\"usertext-body\"><div class=\"md\"><p>MARKER_REPLY, do you have the letter?</p></div></div>\n        </div>\n      </div>\n    </div></div>\n  </div>\n  <div class=\"thing comment\" data-author=\"deleted_user\">\n    <div class=\"entry\"><div class=\"tagline\"></div></div>\n  </div>\n</div></div></body></html>",
+  "expected": {
+   "title": "Eleven year waiting list",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:00:00Z",
+   "description": "The council wrote back today: the list for this site is eleven years long.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 39,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list for this site is\n  eleven years long.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/c1/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">88 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>plot_holder</strong></span> ·  · <span class=\"comment-points\">12 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_REPLY, do you have the letter?</p></div>\n</div></blockquote></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>deleted_user</strong></span> · \n\t</div>\n\t\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list for this site is eleven years long.\n\n---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/c1/) · 88 points\n> \n> MARKER\\_FIRST\\_COMMENT, ours is nine years.\n> \n> > **plot\\_holder** · · 12 points\n> > \n> > MARKER\\_REPLY, do you have the letter?\n\n> **deleted\\_user** ·",
+   "requests": []
+  }
+ },
+ {
+  "name": "old-reddit-page-without-replies",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<div class=\"thing link\" data-author=\"plot_holder\" data-subreddit=\"allotments\">\n  <a class=\"title\" href=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">Eleven year waiting list</a>\n  <div class=\"usertext-body\"><div class=\"md\"><p>The council wrote back today: the list for this site is\n  eleven years long.</p></div></div>\n</div>\n<div class=\"commentarea\"><div class=\"sitetable\">\n  <div class=\"thing comment\" data-author=\"seed_swap\" data-permalink=\"/r/allotments/comments/abc123/c1/\">\n    <div class=\"entry\">\n      <div class=\"tagline\"><span class=\"score unvoted\">88 points</span>\n        <time datetime=\"2026-03-04T10:00:00Z\">1 hour ago</time></div>\n      <div class=\"usertext-body\"><div class=\"md\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div></div>\n    </div>\n    <div class=\"child\"><div class=\"sitetable\">\n      <div class=\"thing comment\" data-author=\"plot_holder\" data-permalink=\"/r/allotments/comments/abc123/c2/\">\n        <div class=\"entry\"><div class=\"tagline\"><span class=\"score unvoted\">12 points</span></div>\n          <div class=\"usertext-body\"><div class=\"md\"><p>MARKER_REPLY, do you have the letter?</p></div></div>\n        </div>\n      </div>\n    </div></div>\n  </div>\n  <div class=\"thing comment\" data-author=\"deleted_user\">\n    <div class=\"entry\"><div class=\"tagline\"></div></div>\n  </div>\n</div></div></body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "Eleven year waiting list",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:00:00Z",
+   "description": "The council wrote back today: the list for this site is eleven years long.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 14,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list for this site is\n  eleven years long.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list for this site is eleven years long.",
+   "requests": []
+  }
+ },
+ {
+  "name": "fetched-old-reddit",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><body>\n<div class=\"thing link\" data-author=\"plot_holder\" data-subreddit=\"allotments\">\n  <a class=\"title\" href=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">Eleven year waiting list</a>\n  <div class=\"usertext-body\"><div class=\"md\"><p>The council wrote back today: the list for this site is\n  eleven years long.</p></div></div>\n</div>\n<div class=\"commentarea\"><div class=\"sitetable\">\n  <div class=\"thing comment\" data-author=\"seed_swap\" data-permalink=\"/r/allotments/comments/abc123/c1/\">\n    <div class=\"entry\">\n      <div class=\"tagline\"><span class=\"score unvoted\">88 points</span>\n        <time datetime=\"2026-03-04T10:00:00Z\">1 hour ago</time></div>\n      <div class=\"usertext-body\"><div class=\"md\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div></div>\n    </div>\n    <div class=\"child\"><div class=\"sitetable\">\n      <div class=\"thing comment\" data-author=\"plot_holder\" data-permalink=\"/r/allotments/comments/abc123/c2/\">\n        <div class=\"entry\"><div class=\"tagline\"><span class=\"score unvoted\">12 points</span></div>\n          <div class=\"usertext-body\"><div class=\"md\"><p>MARKER_REPLY, do you have the letter?</p></div></div>\n        </div>\n      </div>\n    </div></div>\n  </div>\n  <div class=\"thing comment\" data-author=\"deleted_user\">\n    <div class=\"entry\"><div class=\"tagline\"></div></div>\n  </div>\n</div></div></body></html>",
+    "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/"
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The council wrote back today: the list for this site is eleven years long.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 39,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list for this site is\n  eleven years long.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/c1/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">88 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>plot_holder</strong></span> ·  · <span class=\"comment-points\">12 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_REPLY, do you have the letter?</p></div>\n</div></blockquote></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>deleted_user</strong></span> · \n\t</div>\n\t\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list for this site is eleven years long.\n\n---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/c1/) · 88 points\n> \n> MARKER\\_FIRST\\_COMMENT, ours is nine years.\n> \n> > **plot\\_holder** · · 12 points\n> > \n> > MARKER\\_REPLY, do you have the letter?\n\n> **deleted\\_user** ·",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "fetched-old-reddit-without-post",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><head><title>Welcome to Reddit</title></head><body><form id=\"login\"></form></body></html>",
+    "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/"
+   },
+   {
+    "match": ".rss",
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n\t<title>Eleven year waiting list : allotments</title>\n\t<entry>\n\t\t<author><name>/u/plot_holder</name><uri>https://www.reddit.com/user/plot_holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;The council wrote back today: the list is eleven years long.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t3_abc123</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T09:00:00+00:00</updated>\n\t\t<title>Eleven year waiting list &amp;amp; the vacant plots</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/seed_swap</name><uri>https://www.reddit.com/user/seed_swap</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_FIRST_COMMENT, ours is nine years.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c1</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/seed_swap on Eleven year waiting list</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/plot&#x5f;holder</name><uri>https://www.reddit.com/user/plot&#x5f;holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_SECOND_COMMENT &amp;lt;b&amp;gt;not bold&amp;lt;/b&amp;gt;.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c2</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/plot_holder on &#39;Eleven&#39; years</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/robot</name><uri>https://www.reddit.com/user/robot</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;Ignored.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t5_other</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>A kind of entry the extractor ignores</title>\n\t</entry>\n</feed>"
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list &amp; the vacant plots",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The council wrote back today: the list is eleven years long.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 26,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list is eleven years long.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" class=\"comment-link\">2026-03-04</a>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>plot_holder</strong></span> · <a href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\" class=\"comment-link\">2026-03-04</a>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_SECOND_COMMENT &lt;b&gt;not bold&lt;/b&gt;.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list is eleven years long.\n\n---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/)\n> \n> MARKER\\_FIRST\\_COMMENT, ours is nine years.\n\n> **plot\\_holder** · [2026-03-04](https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/)\n> \n> MARKER\\_SECOND\\_COMMENT \\<b>not bold\\</b>.",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/.rss",
+     "method": "GET",
+     "headers": {
+      "accept": "application/atom+xml, application/rss+xml, application/xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "feed-without-post-entry",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><head><title>Welcome to Reddit</title></head><body><form id=\"login\"></form></body></html>",
+    "url": "https://old.reddit.com/login/?reason=lor2"
+   },
+   {
+    "match": ".rss",
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n\t<title>Eleven year waiting list : allotments</title>\n\t<entry>\n\t\t<author><name>/u/seed_swap</name><uri>https://www.reddit.com/user/seed_swap</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_FIRST_COMMENT, ours is nine years.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c1</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/seed_swap on Eleven year waiting list</title>\n\t</entry>\n</feed>"
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list : allotments",
+   "author": "",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 9,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" class=\"comment-link\">2026-03-04</a>\n\t</div>\n\t<div class=\"comment-content\"><p>MARKER_FIRST_COMMENT, ours is nine years.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/)\n> \n> MARKER\\_FIRST\\_COMMENT, ours is nine years.",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/.rss",
+     "method": "GET",
+     "headers": {
+      "accept": "application/atom+xml, application/rss+xml, application/xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "feed-without-md-wrapper",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><head><title>Welcome to Reddit</title></head><body><form id=\"login\"></form></body></html>",
+    "url": "https://old.reddit.com/login/?reason=lor2"
+   },
+   {
+    "match": ".rss",
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n\t<entry>\n\t\t<author><name>/u/plot_holder</name><uri>https://www.reddit.com/user/plot_holder</uri></author>\n\t\t<content type=\"html\">&lt;p&gt;The whole container is used instead of the usual wrapper.&lt;/p&gt;</content>\n\t\t<id>t3_abc123</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>A post whose body has no div.md wrapper</title>\n\t</entry>\n</feed>"
+   }
+  ],
+  "expected": {
+   "title": "A post whose body has no div.md wrapper",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The whole container is used instead of the usual wrapper.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 10,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The whole container is used instead of the usual wrapper.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The whole container is used instead of the usual wrapper.",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/.rss",
+     "method": "GET",
+     "headers": {
+      "accept": "application/atom+xml, application/rss+xml, application/xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "feed-throttled",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><head><title>Welcome to Reddit</title></head><body><form id=\"login\"></form></body></html>",
+    "url": "https://old.reddit.com/login/?reason=lor2"
+   },
+   {
+    "match": ".rss",
+    "body": "",
+    "status": 429
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The council wrote back today: the list for this site is eleven years long, and they will not say how many plots are vacant.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 61,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p><img src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">88 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>plot_holder</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">0 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Do you have the letter? I am collecting them.</p></div>\n</div></blockquote></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>no_body</strong></span> ·  · <span class=\"comment-points\">0 points</span>\n\t</div>\n\t\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list for this site is eleven years long, and they will not say how many plots are vacant.\n\n![The letter](https://i.example.com/letter.jpg)\n\n---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/) · 88 points\n> \n> Ours is nine years and they stopped publishing the figure.\n> \n> > **plot\\_holder** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/) · 0 points\n> > \n> > Do you have the letter? I am collecting them.\n\n> **no\\_body** · · 0 points",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/.rss",
+     "method": "GET",
+     "headers": {
+      "accept": "application/atom+xml, application/rss+xml, application/xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "old-reddit-refused",
+  "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "",
+    "status": 403
+   },
+   {
+    "match": ".rss",
+    "body": "",
+    "status": 403
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The council wrote back today: the list for this site is eleven years long, and they will not say how many plots are vacant.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 61,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p><img src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">88 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>plot_holder</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">0 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Do you have the letter? I am collecting them.</p></div>\n</div></blockquote></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>no_body</strong></span> ·  · <span class=\"comment-points\">0 points</span>\n\t</div>\n\t\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list for this site is eleven years long, and they will not say how many plots are vacant.\n\n![The letter](https://i.example.com/letter.jpg)\n\n---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/) · 88 points\n> \n> Ours is nine years and they stopped publishing the figure.\n> \n> > **plot\\_holder** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/) · 0 points\n> > \n> > Do you have the letter? I am collecting them.\n\n> **no\\_body** · · 0 points",
+   "requests": [
+    {
+     "url": "https://old.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/",
+     "method": "GET",
+     "headers": {
+      "accept": "text/html,application/xhtml+xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/.rss",
+     "method": "GET",
+     "headers": {
+      "accept": "application/atom+xml, application/rss+xml, application/xml",
+      "user-agent": "defuddle (+https://defuddle.md)"
+     },
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "subreddit-page",
+  "url": "https://www.reddit.com/r/allotments/",
+  "html": "<html><head><title>Eleven year waiting list : allotments</title></head><body>\n<h1>Eleven year waiting list</h1>\n<shreddit-post author=\"plot_holder\" subreddit-prefixed-name=\"r/allotments\" score=\"412\"\n  created-timestamp=\"2026-03-04T09:00:00Z\" permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/\">\n  <div slot=\"text-body\"><p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p></div>\n  <img id=\"post-image\" src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n</shreddit-post>\n<shreddit-comment author=\"seed_swap\" depth=\"0\" score=\"88\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" created=\"2026-03-04T10:00:00Z\">\n  <div slot=\"comment\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</shreddit-comment>\n<shreddit-comment author=\"plot_holder\" depth=\"1\"\n  permalink=\"/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\">\n  <div slot=\"comment\"><p>Do you have the letter? I am collecting them.</p></div>\n  <time datetime=\"2026-03-04T10:30:00Z\">1 hour ago</time>\n</shreddit-comment>\n<shreddit-comment author=\"no_body\" depth=\"0\"></shreddit-comment>\n</body></html>",
+  "responses": [
+   {
+    "match": "old.reddit.com",
+    "body": "<html><head><title>Welcome to Reddit</title></head><body><form id=\"login\"></form></body></html>",
+    "url": "https://old.reddit.com/login/?reason=lor2"
+   },
+   {
+    "match": ".rss",
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n\t<title>Eleven year waiting list : allotments</title>\n\t<entry>\n\t\t<author><name>/u/plot_holder</name><uri>https://www.reddit.com/user/plot_holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;The council wrote back today: the list is eleven years long.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t3_abc123</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T09:00:00+00:00</updated>\n\t\t<title>Eleven year waiting list &amp;amp; the vacant plots</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/seed_swap</name><uri>https://www.reddit.com/user/seed_swap</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_FIRST_COMMENT, ours is nine years.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c1</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/seed_swap on Eleven year waiting list</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/plot&#x5f;holder</name><uri>https://www.reddit.com/user/plot&#x5f;holder</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;MARKER_SECOND_COMMENT &amp;lt;b&amp;gt;not bold&amp;lt;/b&amp;gt;.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t1_c2</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>/u/plot_holder on &#39;Eleven&#39; years</title>\n\t</entry>\n\t<entry>\n\t\t<author><name>/u/robot</name><uri>https://www.reddit.com/user/robot</uri></author>\n\t\t<content type=\"html\">&lt;!-- SC_OFF --&gt;&lt;div class=\"md\"&gt;&lt;p&gt;Ignored.&lt;/p&gt;&lt;/div&gt;&lt;!-- SC_ON --&gt;</content>\n\t\t<id>t5_other</id>\n\t\t<link href=\"https://www.reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/\"/>\n\t\t<updated>2026-03-04T10:00:00+00:00</updated>\n\t\t<title>A kind of entry the extractor ignores</title>\n\t</entry>\n</feed>"
+   }
+  ],
+  "expected": {
+   "title": "Eleven year waiting list",
+   "author": "plot_holder",
+   "published": "2026-03-04T10:30:00Z",
+   "description": "The council wrote back today: the list for this site is eleven years long, and they will not say how many plots are vacant.",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "r/allotments",
+   "wordCount": 61,
+   "extractorType": "reddit",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"reddit post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The council wrote back today: the list for this site is eleven years long, and\n  they will not say how many plots are vacant.</p><img src=\"https://i.example.com/letter.jpg\" alt=\"The letter\">\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"reddit comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>seed_swap</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">88 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Ours is nine years and they stopped publishing the figure.</p></div>\n</div><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>plot_holder</strong></span> · <a href=\"https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/\" class=\"comment-link\">2026-03-04</a> · <span class=\"comment-points\">0 points</span>\n\t</div>\n\t<div class=\"comment-content\"><p>Do you have the letter? I am collecting them.</p></div>\n</div></blockquote></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>no_body</strong></span> ·  · <span class=\"comment-points\">0 points</span>\n\t</div>\n\t\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The council wrote back today: the list for this site is eleven years long, and they will not say how many plots are vacant.\n\n![The letter](https://i.example.com/letter.jpg)\n\n---\n\n## Comments\n\n> **seed\\_swap** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c1/) · 88 points\n> \n> Ours is nine years and they stopped publishing the figure.\n> \n> > **plot\\_holder** · [2026-03-04](https://reddit.com/r/allotments/comments/abc123/eleven_year_waiting_list/c2/) · 0 points\n> > \n> > Do you have the letter? I am collecting them.\n\n> **no\\_body** · · 0 points",
+   "requests": []
+  }
+ },
+ {
+  "name": "not-a-post",
+  "url": "https://www.reddit.com/r/allotments/",
+  "html": "<html><head><title>allotments</title></head><body><article><p>A subreddit page with neither a shreddit post nor an old Reddit thing, so the site extractor declines it and the generic pipeline reads this article instead.</p></article></body></html>",
+  "expected": {
+   "title": "allotments",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://www.reddit.com/favicon.ico",
+   "domain": "reddit.com",
+   "language": "",
+   "site": "reddit.com",
+   "wordCount": 27,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>A subreddit page with neither a shreddit post nor an old Reddit thing, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "A subreddit page with neither a shreddit post nor an old Reddit thing, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ }
+]

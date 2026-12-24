@@ -8,5 +8,9 @@
   "domain": "br-between-blocks",
   "language": "",
   "site": "br-between-blocks",
-  "wordCount": 51
+  "wordCount": 51,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

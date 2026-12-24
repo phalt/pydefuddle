@@ -8,5 +8,9 @@
   "domain": "464-french-punctuation-spacing",
   "language": "fr-FR",
   "site": "464-french-punctuation-spacing",
-  "wordCount": 58
+  "wordCount": 58,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

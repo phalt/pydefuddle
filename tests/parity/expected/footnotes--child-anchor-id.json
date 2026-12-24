@@ -8,5 +8,9 @@
   "domain": "child-anchor-id",
   "language": "en",
   "site": "child-anchor-id",
-  "wordCount": 155
+  "wordCount": 155,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

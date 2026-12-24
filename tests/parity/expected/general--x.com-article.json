@@ -9,5 +9,19 @@
   "language": "en",
   "site": "X (Twitter)",
   "wordCount": 57,
-  "extractorType": "xarticle"
+  "extractorType": "xarticle",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": null,
+      "content": "Jane Doe"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "janedoe"
+    }
+  ]
 }

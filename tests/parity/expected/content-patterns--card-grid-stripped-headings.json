@@ -8,5 +8,15 @@
   "domain": "content-patterns--card-grid-stripped-headings",
   "language": "",
   "site": "Jane Smith",
-  "wordCount": 189
+  "wordCount": 189,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Smith"
+    }
+  ]
 }

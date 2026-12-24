@@ -8,5 +8,9 @@
   "domain": "table-with-links",
   "language": "",
   "site": "table-with-links",
-  "wordCount": 84
+  "wordCount": 84,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

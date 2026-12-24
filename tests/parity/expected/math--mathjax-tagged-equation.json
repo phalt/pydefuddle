@@ -8,5 +8,9 @@
   "domain": "mathjax-tagged-equation",
   "language": "en",
   "site": "mathjax-tagged-equation",
-  "wordCount": 63
+  "wordCount": 63,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

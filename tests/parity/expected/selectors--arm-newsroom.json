@@ -8,5 +8,9 @@
   "domain": "arm-newsroom",
   "language": "en",
   "site": "Jane Smith",
-  "wordCount": 189
+  "wordCount": 189,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

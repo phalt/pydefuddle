@@ -8,5 +8,9 @@
   "domain": "hr-continuation",
   "language": "",
   "site": "hr-continuation",
-  "wordCount": 62
+  "wordCount": 62,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

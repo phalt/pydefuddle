@@ -8,5 +8,9 @@
   "domain": "research.example.com",
   "language": "en",
   "site": "research.example.com",
-  "wordCount": 95
+  "wordCount": 95,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

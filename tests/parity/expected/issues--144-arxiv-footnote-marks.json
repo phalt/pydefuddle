@@ -8,5 +8,9 @@
   "domain": "144-arxiv-footnote-marks",
   "language": "en",
   "site": "144-arxiv-footnote-marks",
-  "wordCount": 35
+  "wordCount": 35,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,9 @@
   "domain": "numeric-anchor-id",
   "language": "en",
   "site": "numeric-anchor-id",
-  "wordCount": 72
+  "wordCount": 72,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

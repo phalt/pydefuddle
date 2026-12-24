@@ -1,0 +1,156 @@
+[
+ {
+  "name": "citations",
+  "url": "https://chatgpt.com/share/example-citations",
+  "html": "<!DOCTYPE html><html><head><title>Choosing an air purifier</title></head><body><main>\n<section data-testid=\"conversation-turn-1\"><h4 class=\"sr-only\">You said:</h4>\n<div><div data-message-author-role=\"user\"><div class=\"whitespace-pre-wrap\">How do I choose an air purifier?</div></div></div></section>\n<section data-testid=\"conversation-turn-2\"><h4 class=\"sr-only\">ChatGPT said:</h4>\n<div><div data-message-author-role=\"assistant\">\n<div class=\"markdown\"><p>Look at the clean air delivery rate first, because it tells you how much air the\nmachine actually moves through its filter. <span data-state=\"closed\"><span data-testid=\"webpage-citation-pill\"><a href=\"https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home?utm_source=chatgpt.com\" target=\"_blank\" rel=\"noopener\"><span><span>US EPA</span></span></a></span></span></p>\n<p>Buy slightly larger than you need, so it can run on a quieter setting. <span data-state=\"closed\"><span data-testid=\"webpage-citation-pill\"><a href=\"https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home?utm_source=chatgpt.com\" target=\"_blank\" rel=\"noopener\"><span><span>US EPA</span></span></a></span></span></p>\n<p>The waiting list ran to eleven years in one borough. <span data-state=\"closed\"><span data-testid=\"webpage-citation-pill\"><a href=\"https://www.example.com/report#:~:text=eleven%20years%2Cthe%20longest%20list\" target=\"_blank\" rel=\"noopener\"><span><span>example.com</span></span></a></span></span></p>\n<p>A single phrase fragment. <span data-state=\"closed\"><span data-testid=\"webpage-citation-pill\"><a href=\"https://www.example.com/single#:~:text=one%20phrase%20only\" target=\"_blank\" rel=\"noopener\"><span><span>example.com</span></span></a></span></span></p>\n<p>A fragment whose first part is empty. <span data-state=\"closed\"><span data-testid=\"webpage-citation-pill\"><a href=\"https://www.example.com/empty#:~:text=,after%20the%20comma\" target=\"_blank\" rel=\"noopener\"><span><span>example.com</span></span></a></span></span></p>\n<p>A citation whose URL cannot be parsed. <span data-state=\"closed\"><span data-testid=\"webpage-citation-pill\"><a href=\"/not/an/absolute/url\" target=\"_blank\" rel=\"noopener\"><span><span>broken</span></span></a></span></span></p>\n<p>A citation whose URL would close the href attribute. <span data-state=\"closed\"><span data-testid=\"webpage-citation-pill\"><a href=\"https://example.com/&quot; onmouseenter=&quot;alert(1)\" target=\"_blank\" rel=\"noopener\"><span><span>poisoned</span></span></a></span></span></p>\n<p>​A zero width space at the start of a paragraph.</p>\n<p></p>\n<p>  </p>\n<span data-state=\"closed\"><button>Copy</button></span>\n</div></div></div></section>\n</main></body></html>",
+  "expected": {
+   "title": "Choosing an air purifier",
+   "author": "",
+   "published": "",
+   "description": "ChatGPT conversation with 2 messages",
+   "image": "",
+   "favicon": "https://chatgpt.com/favicon.ico",
+   "domain": "chatgpt.com",
+   "language": "",
+   "site": "ChatGPT",
+   "wordCount": 121,
+   "extractorType": "chatgpt",
+   "variables": {
+    "wordCount": "121"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You said</strong></p>   <p>How do I choose an air purifier?</p>   <hr>   <p><strong>ChatGPT said</strong></p>   <p>Look at the clean air delivery rate first, because it tells you how much air the machine actually moves through its filter. <sup id=\"fnref:1\"><a href=\"#fn:1\">1</a></sup></p> <p>Buy slightly larger than you need, so it can run on a quieter setting. <sup id=\"fnref:1-2\"><a href=\"#fn:1\">1</a></sup></p> <p>The waiting list ran to eleven years in one borough. <sup id=\"fnref:2\"><a href=\"#fn:2\">2</a></sup></p> <p>A single phrase fragment. <sup id=\"fnref:3\"><a href=\"#fn:3\">3</a></sup></p> <p>A fragment whose first part is empty. <sup id=\"fnref:4\"><a href=\"#fn:4\">4</a></sup></p> <p>A citation whose URL cannot be parsed. <sup id=\"fnref:5\"><a href=\"#fn:5\">5</a></sup></p> <p>A citation whose URL would close the href attribute. <sup id=\"fnref:6\"><a href=\"#fn:6\">6</a></sup></p> <p>A zero width space at the start of a paragraph.</p>   <div id=\"footnotes\"><ol><li id=\"fn:1\"><p> <a href=\"https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home?utm_source=chatgpt.com\">epa.gov</a> <a href=\"#fnref:1\" title=\"return to article\" class=\"footnote-backref\">↩</a> <a href=\"#fnref:1-2\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:2\"><p> <a href=\"https://www.example.com/report#:~:text=eleven%20years%2Cthe%20longest%20list\">example.com</a> — eleven years... <a href=\"#fnref:2\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:3\"><p> <a href=\"https://www.example.com/single#:~:text=one%20phrase%20only\">example.com</a> — one phrase only <a href=\"#fnref:3\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:4\"><p> <a href=\"https://www.example.com/empty#:~:text=,after%20the%20comma\">example.com</a> <a href=\"#fnref:4\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:5\"><p> <a href=\"https://chatgpt.com/not/an/absolute/url\">/not/an/absolute/url</a> <a href=\"#fnref:5\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li> <li id=\"fn:6\"><p> <a href=\"https://example.com/&amp;quot;%20onmouseenter=&amp;quot;alert(1)\">example.com</a> <a href=\"#fnref:6\" title=\"return to article\" class=\"footnote-backref\">↩</a></p></li></ol></div></article>",
+   "contentMarkdown": "**You said**\n\nHow do I choose an air purifier?\n\n---\n\n**ChatGPT said**\n\nLook at the clean air delivery rate first, because it tells you how much air the machine actually moves through its filter. [^1]\n\nBuy slightly larger than you need, so it can run on a quieter setting. [^1]\n\nThe waiting list ran to eleven years in one borough. [^2]\n\nA single phrase fragment. [^3]\n\nA fragment whose first part is empty. [^4]\n\nA citation whose URL cannot be parsed. [^5]\n\nA citation whose URL would close the href attribute. [^6]\n\nA zero width space at the start of a paragraph.\n\n[^1]: [epa.gov](https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home?utm_source=chatgpt.com)\n\n[^2]: [example.com](https://www.example.com/report#:~:text=eleven%20years%2Cthe%20longest%20list) — eleven years...\n\n[^3]: [example.com](https://www.example.com/single#:~:text=one%20phrase%20only) — one phrase only\n\n[^4]: [example.com](https://www.example.com/empty#:~:text=,after%20the%20comma)\n\n[^5]: [/not/an/absolute/url](https://chatgpt.com/not/an/absolute/url)\n\n[^6]: [example.com](https://example.com/&amp;quot;%20onmouseenter=&amp;quot;alert\\(1\\))",
+   "requests": []
+  }
+ },
+ {
+  "name": "split-assistant-turn",
+  "url": "https://chatgpt.com/c/abc123",
+  "html": "<!DOCTYPE html><html><head><title>ChatGPT</title></head><body><main>\n<section data-testid=\"conversation-turn-1\"><h5 class=\"sr-only\">You said:</h5>\n<div data-message-author-role=\"user\"><div class=\"whitespace-pre-wrap\">Summarize the ferry timetable, and\nkeep it short enough to read on a phone screen.</div></div></section>\n<section data-testid=\"conversation-turn-2\"><h6 class=\"sr-only\">ChatGPT said:</h6>\n<div data-message-author-role=\"assistant\"><div class=\"markdown\"><p>Thinking about the sailings.</p></div></div>\n<div data-message-author-role=\"assistant\"><div class=\"markdown\"><p>The winter timetable has four sailings a\nday, and the last one leaves at ten past four.</p></div>\n<div class=\"markdown\"><p>The summer timetable adds a fifth.</p></div></div>\n</section>\n</main></body></html>",
+  "expected": {
+   "title": "ChatGPT Conversation",
+   "author": "",
+   "published": "",
+   "description": "ChatGPT conversation with 2 messages",
+   "image": "",
+   "favicon": "https://chatgpt.com/favicon.ico",
+   "domain": "chatgpt.com",
+   "language": "",
+   "site": "ChatGPT",
+   "wordCount": 46,
+   "extractorType": "chatgpt",
+   "variables": {
+    "wordCount": "46"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You said</strong></p>   <p>Summarize the ferry timetable, and keep it short enough to read on a phone screen.</p>   <hr>   <p><strong>ChatGPT said</strong></p>   <p>Thinking about the sailings.</p> <p>The winter timetable has four sailings a day, and the last one leaves at ten past four.</p> <p>The summer timetable adds a fifth.</p>  </article>",
+   "contentMarkdown": "**You said**\n\nSummarize the ferry timetable, and keep it short enough to read on a phone screen.\n\n---\n\n**ChatGPT said**\n\nThinking about the sailings.\n\nThe winter timetable has four sailings a day, and the last one leaves at ten past four.\n\nThe summer timetable adds a fifth.",
+   "requests": []
+  }
+ },
+ {
+  "name": "message-without-content-wrapper",
+  "url": "https://chatgpt.com/c/abc123",
+  "html": "<!DOCTYPE html><html><head><title>ChatGPT</title></head><body><main>\n<section data-testid=\"conversation-turn-1\"><h4 class=\"sr-only\">You said:</h4>\n<div data-message-author-role=\"user\"><p>A message element with no markdown or pre-wrap wrapper inside it, so\nthe whole element is serialized instead.</p></div></section>\n</main></body></html>",
+  "expected": {
+   "title": "ChatGPT Conversation",
+   "author": "",
+   "published": "",
+   "description": "ChatGPT conversation with 1 messages",
+   "image": "",
+   "favicon": "https://chatgpt.com/favicon.ico",
+   "domain": "chatgpt.com",
+   "language": "",
+   "site": "ChatGPT",
+   "wordCount": 20,
+   "extractorType": "chatgpt",
+   "variables": {
+    "wordCount": "20"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You said</strong></p>   <p>A message element with no markdown or pre-wrap wrapper inside it, so the whole element is serialized instead.</p>  </article>",
+   "contentMarkdown": "**You said**\n\nA message element with no markdown or pre-wrap wrapper inside it, so the whole element is serialized instead.",
+   "requests": []
+  }
+ },
+ {
+  "name": "turn-without-message",
+  "url": "https://chatgpt.com/c/abc123",
+  "html": "<!DOCTYPE html><html><head><title>ChatGPT</title></head><body><main>\n<section data-testid=\"conversation-turn-1\"><h4 class=\"sr-only\">You said:</h4>\n<p>A turn with no message element at all, so the turn itself is serialized and the role is unknown.</p>\n</section>\n</main></body></html>",
+  "expected": {
+   "title": "ChatGPT Conversation",
+   "author": "",
+   "published": "",
+   "description": "ChatGPT conversation with 1 messages",
+   "image": "",
+   "favicon": "https://chatgpt.com/favicon.ico",
+   "domain": "chatgpt.com",
+   "language": "",
+   "site": "ChatGPT",
+   "wordCount": 21,
+   "extractorType": "chatgpt",
+   "variables": {
+    "wordCount": "21"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You said</strong></p>   <p>A turn with no message element at all, so the turn itself is serialized and the role is unknown.</p>  </article>",
+   "contentMarkdown": "**You said**\n\nA turn with no message element at all, so the turn itself is serialized and the role is unknown.",
+   "requests": []
+  }
+ },
+ {
+  "name": "nested-turn",
+  "url": "https://chatgpt.com/c/abc123",
+  "html": "<!DOCTYPE html><html><head><title>ChatGPT</title></head><body><main>\n<section data-testid=\"conversation-turn-1\"><h4 class=\"sr-only\">You said:</h4>\n<div data-message-author-role=\"user\"><div class=\"whitespace-pre-wrap\">The outer turn's own message.</div></div>\n<section data-testid=\"conversation-turn-2\"><h4 class=\"sr-only\">ChatGPT said:</h4>\n<div data-message-author-role=\"assistant\"><div class=\"markdown\"><p>A nested turn, whose message belongs to\nthe inner turn and not to the outer one.</p></div></div></section>\n</section>\n</main></body></html>",
+  "expected": {
+   "title": "ChatGPT Conversation",
+   "author": "",
+   "published": "",
+   "description": "ChatGPT conversation with 2 messages",
+   "image": "",
+   "favicon": "https://chatgpt.com/favicon.ico",
+   "domain": "chatgpt.com",
+   "language": "",
+   "site": "ChatGPT",
+   "wordCount": 25,
+   "extractorType": "chatgpt",
+   "variables": {
+    "wordCount": "25"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You said</strong></p>   <p>The outer turn's own message.</p>   <hr>   <p><strong>ChatGPT said</strong></p>   <p>A nested turn, whose message belongs to the inner turn and not to the outer one.</p>  </article>",
+   "contentMarkdown": "**You said**\n\nThe outer turn's own message.\n\n---\n\n**ChatGPT said**\n\nA nested turn, whose message belongs to the inner turn and not to the outer one.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-turns",
+  "url": "https://chatgpt.com/c/abc123",
+  "html": "<!DOCTYPE html><html><head><title>ChatGPT</title></head><body><article><p>A conversation page with no turns rendered yet, so the site extractor declines it and the generic pipeline reads this article instead.</p></article></body></html>",
+  "expected": {
+   "title": "ChatGPT",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://chatgpt.com/favicon.ico",
+   "domain": "chatgpt.com",
+   "language": "",
+   "site": "chatgpt.com",
+   "wordCount": 22,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>A conversation page with no turns rendered yet, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "A conversation page with no turns rendered yet, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ }
+]

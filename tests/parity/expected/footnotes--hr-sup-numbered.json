@@ -8,5 +8,9 @@
   "domain": "hr-sup-numbered",
   "language": "",
   "site": "hr-sup-numbered",
-  "wordCount": 40
+  "wordCount": 40,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

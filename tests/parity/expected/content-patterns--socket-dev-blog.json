@@ -8,5 +8,9 @@
   "domain": "socket.dev",
   "language": "en",
   "site": "Socket Blog",
-  "wordCount": 166
+  "wordCount": 166,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

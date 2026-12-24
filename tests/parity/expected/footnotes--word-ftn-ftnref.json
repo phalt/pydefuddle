@@ -8,5 +8,9 @@
   "domain": "word-ftn-ftnref",
   "language": "",
   "site": "word-ftn-ftnref",
-  "wordCount": 34
+  "wordCount": 34,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

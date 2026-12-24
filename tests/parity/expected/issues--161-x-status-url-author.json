@@ -9,5 +9,14 @@
   "language": "ja",
   "site": "X (Twitter)",
   "wordCount": 13,
-  "extractorType": "xarticle"
+  "extractorType": "xarticle",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Jane DoeさんはXを使っています：「記事のタイトル」"
+    }
+  ]
 }

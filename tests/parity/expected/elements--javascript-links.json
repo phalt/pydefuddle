@@ -8,5 +8,9 @@
   "domain": "javascript-links",
   "language": "",
   "site": "javascript-links",
-  "wordCount": 57
+  "wordCount": 57,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

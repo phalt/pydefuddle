@@ -8,5 +8,9 @@
   "domain": "content-patterns--trailing-related-posts",
   "language": "",
   "site": "content-patterns--trailing-related-posts",
-  "wordCount": 61
+  "wordCount": 61,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

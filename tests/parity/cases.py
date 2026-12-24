@@ -2,9 +2,12 @@
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from functools import cache
 from pathlib import Path
+from typing import Any
+
+from pydefuddle import DefuddleResult
 
 HERE = Path(__file__).parent
 FIXTURES = HERE / "fixtures"
@@ -22,7 +25,13 @@ METADATA_FIELDS = {
     "language": "language",
     "site": "site_title",
     "wordCount": "word_count",
+    "extractorType": "extractor_type",
+    "variables": "variables",
+    "schemaOrgData": "schema_org_data",
+    "metaTags": "meta_tags",
 }
+# What pydefuddle returns where upstream leaves a field out.
+_ABSENT: dict[str, Any] = {"variables": {}, "schemaOrgData": None, "metaTags": []}
 
 _FRONTMATTER = re.compile(r'<!--\s*(\{"url":.*?\})\s*-->')
 
@@ -34,9 +43,16 @@ class Case:
     url: str
     markdown: str
     content: str
-    metadata: dict[str, str | int]
-    # The upstream site extractor that handled the page, or "".
-    extractor: str
+    metadata: dict[str, Any]
+
+
+def upstream_metadata(result: dict[str, Any]) -> dict[str, Any]:
+    return {key: result.get(key, _ABSENT.get(key, "")) for key in METADATA_FIELDS}
+
+
+def our_metadata(result: DefuddleResult) -> dict[str, Any]:
+    metadata = {key: getattr(result, name) for key, name in METADATA_FIELDS.items()}
+    return {**metadata, "metaTags": [asdict(tag) for tag in result.meta_tags]}
 
 
 def assert_same_text(actual: str, expected: str, label: str = "") -> None:
@@ -65,7 +81,6 @@ def fixture_names() -> list[str]:
 def load_case(name: str) -> Case:
     html = (FIXTURES / f"{name}.html").read_text(encoding="utf-8")
     metadata = json.loads((EXPECTED / f"{name}.json").read_text(encoding="utf-8"))
-    extractor = metadata.pop("extractorType", "")
     return Case(
         name=name,
         html=html,
@@ -73,5 +88,4 @@ def load_case(name: str) -> Case:
         markdown=(EXPECTED / f"{name}.md").read_text(encoding="utf-8"),
         content=(EXPECTED / f"{name}.html").read_text(encoding="utf-8"),
         metadata=metadata,
-        extractor=extractor,
     )

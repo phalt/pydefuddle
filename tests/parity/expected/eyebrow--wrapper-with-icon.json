@@ -8,5 +8,25 @@
   "domain": "wrapper-with-icon",
   "language": "en",
   "site": "Example Space News",
-  "wordCount": 256
+  "wordCount": 256,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Launch Anomaly Disrupts Otherwise Successful Mission"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Space News"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-04-19T18:19:19-04:00"
+    }
+  ]
 }

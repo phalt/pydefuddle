@@ -1,0 +1,586 @@
+[
+ {
+  "name": "full-article",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleReadView\"><div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/header.jpg?format=jpg&amp;name=small\" alt=\"The  header   image\"></div><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1>\n<div class=\"public-DraftStyleDefault-block\" data-offset-key=\"abc-0-0\">\n <span data-offset-key=\"abc-0-0\">Plain text with <strong>bold</strong> and <a href=\"https://example.com/page\">a link</a> and <code>inline()</code>.</span>\n</div>\n<h2 data-offset-key=\"def-0-0\"><span><span>A heading</span></span></h2>\n<h3></h3>\n<div class=\"longform-unstyled\">\n <span style=\"font-weight: bold\">Bold span text</span> after it.\n</div>\n<div data-testid=\"markdown-code-block\">\n <div><span>bash</span></div>\n <pre><code class=\"language-bash\">echo \"hello\"</code></pre>\n</div>\n<div data-testid=\"markdown-code-block\">\n <div><span>python</span></div>\n <pre><code>print(1)</code></pre>\n</div>\n<div data-testid=\"markdown-code-block\"><pre>no code element</pre></div>\n<div data-testid=\"simpleTweet\">\n <div data-testid=\"User-Name\"><a href=\"/other\"><span>Other Person</span></a><a href=\"/other\"><span>@other</span></a></div>\n <div data-testid=\"tweetText\">A quoted post inside the article.</div>\n</div>\n<div data-testid=\"simpleTweet\"><div data-testid=\"tweetText\">Only the text.</div></div>\n<div data-testid=\"simpleTweet\"><div>Nothing useful.</div></div>\n<div data-testid=\"tweetPhoto\">\n <a href=\"https://x.com/examplename/article/123456789/photo/1\"><img src=\"https://pbs.twimg.com/media/in.jpg?format=jpg&amp;name=small\" alt=\"An  inline   image\"></a>\n</div>\n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/bare.jpg\" alt=\"\"></div>\n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/q.jpg?format=jpg\" alt=\"Query only\"></div>\n</div></div><div itemprop=\"author\"><meta itemprop=\"name\" content=\"Example Name\"><meta itemprop=\"additionalName\" content=\"examplename\"></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "Example Name (@examplename)",
+   "published": "",
+   "description": "The Article Title\n\n Plain text with bold and a link and inline().\n\nA heading\n\n\n Bold span text after it.\n\n\n bash\n echo \"hello\"\n\n\n python\n pr...",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 38,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": null,
+     "content": "Example Name"
+    },
+    {
+     "name": null,
+     "property": null,
+     "content": "examplename"
+    }
+   ],
+   "content": "<article class=\"x-article\"><img src=\"https://pbs.twimg.com/media/header.jpg?format=jpg&amp;name=large\" alt=\"The header image\"><h1>The Article Title</h1>\n<p>\n Plain text with <strong>bold</strong> and <a href=\"https://example.com/page\">a link</a> and <code>inline()</code>.\n</p>\n<h2>A heading</h2>\n\n<p>\n <strong>Bold span text</strong> after it.\n</p>\n<pre><code data-lang=\"bash\" class=\"language-bash\">echo \"hello\"</code></pre>\n<pre><code data-lang=\"python\" class=\"language-python\">print(1)</code></pre>\n<div><pre>no code element</pre></div>\n<blockquote><cite>Other Person @other</cite><p>A quoted post inside the article.</p></blockquote>\n<blockquote><p>Only the text.</p></blockquote>\n\n<div>\n <img src=\"https://pbs.twimg.com/media/in.jpg?format=jpg&amp;name=large\" alt=\"An inline image\">\n</div>\n<div><img src=\"https://pbs.twimg.com/media/bare.jpg?name=large\" alt=\"\"></div>\n<div><img src=\"https://pbs.twimg.com/media/q.jpg?format=jpg&amp;name=large\" alt=\"Query only\"></div>\n</article>",
+   "contentMarkdown": "![The header image](https://pbs.twimg.com/media/header.jpg?format=jpg&name=large)\n\n# The Article Title\n\nPlain text with **bold** and [a link](https://example.com/page) and `inline()`.\n\n## A heading\n\n**Bold span text** after it.\n\n```bash\necho \"hello\"\n```\n```python\nprint(1)\n```\n\nno code element\n\n> Other Person @other\n> \n> A quoted post inside the article.\n\n> Only the text.\n\n![An inline image](https://pbs.twimg.com/media/in.jpg?format=jpg&name=large)\n\n![](https://pbs.twimg.com/media/bare.jpg?name=large)\n\n![Query only](https://pbs.twimg.com/media/q.jpg?format=jpg&name=large)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "header-image-inside-container",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleReadView\"><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/header.jpg?format=jpg&amp;name=small\" alt=\"The  header   image\"></div>\n<div class=\"public-DraftStyleDefault-block\" data-offset-key=\"abc-0-0\">\n <span data-offset-key=\"abc-0-0\">Plain text with <strong>bold</strong> and <a href=\"https://example.com/page\">a link</a> and <code>inline()</code>.</span>\n</div>\n<h2 data-offset-key=\"def-0-0\"><span><span>A heading</span></span></h2>\n<h3></h3>\n<div class=\"longform-unstyled\">\n <span style=\"font-weight: bold\">Bold span text</span> after it.\n</div>\n<div data-testid=\"markdown-code-block\">\n <div><span>bash</span></div>\n <pre><code class=\"language-bash\">echo \"hello\"</code></pre>\n</div>\n<div data-testid=\"markdown-code-block\">\n <div><span>python</span></div>\n <pre><code>print(1)</code></pre>\n</div>\n<div data-testid=\"markdown-code-block\"><pre>no code element</pre></div>\n<div data-testid=\"simpleTweet\">\n <div data-testid=\"User-Name\"><a href=\"/other\"><span>Other Person</span></a><a href=\"/other\"><span>@other</span></a></div>\n <div data-testid=\"tweetText\">A quoted post inside the article.</div>\n</div>\n<div data-testid=\"simpleTweet\"><div data-testid=\"tweetText\">Only the text.</div></div>\n<div data-testid=\"simpleTweet\"><div>Nothing useful.</div></div>\n<div data-testid=\"tweetPhoto\">\n <a href=\"https://x.com/examplename/article/123456789/photo/1\"><img src=\"https://pbs.twimg.com/media/in.jpg?format=jpg&amp;name=small\" alt=\"An  inline   image\"></a>\n</div>\n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/bare.jpg\" alt=\"\"></div>\n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/q.jpg?format=jpg\" alt=\"Query only\"></div>\n</div></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "",
+   "description": "The Article Title\n\n Plain text with bold and a link and inline().\n\nA heading\n\n\n Bold span text after it.\n\n\n bash\n echo \"hello\"\n\n\n python\n pr...",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 38,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1><div><img src=\"https://pbs.twimg.com/media/header.jpg?format=jpg&amp;name=large\" alt=\"The  header   image\"></div>\n<p>\n Plain text with <strong>bold</strong> and <a href=\"https://example.com/page\">a link</a> and <code>inline()</code>.\n</p>\n<h2>A heading</h2>\n\n<p>\n <strong>Bold span text</strong> after it.\n</p>\n<pre><code data-lang=\"bash\" class=\"language-bash\">echo \"hello\"</code></pre>\n<pre><code data-lang=\"python\" class=\"language-python\">print(1)</code></pre>\n<div><pre>no code element</pre></div>\n<blockquote><cite>Other Person @other</cite><p>A quoted post inside the article.</p></blockquote>\n<blockquote><p>Only the text.</p></blockquote>\n\n<div>\n <img src=\"https://pbs.twimg.com/media/in.jpg?format=jpg&amp;name=large\" alt=\"An inline image\">\n</div>\n<div><img src=\"https://pbs.twimg.com/media/bare.jpg?name=large\" alt=\"\"></div>\n<div><img src=\"https://pbs.twimg.com/media/q.jpg?format=jpg&amp;name=large\" alt=\"Query only\"></div>\n</article>",
+   "contentMarkdown": "![The  header   image](https://pbs.twimg.com/media/header.jpg?format=jpg&name=large)\n\nPlain text with **bold** and [a link](https://example.com/page) and `inline()`.\n\n## A heading\n\n**Bold span text** after it.\n\n```bash\necho \"hello\"\n```\n```python\nprint(1)\n```\n\nno code element\n\n> Other Person @other\n> \n> A quoted post inside the article.\n\n> Only the text.\n\n![An inline image](https://pbs.twimg.com/media/in.jpg?format=jpg&name=large)\n\n![](https://pbs.twimg.com/media/bare.jpg?name=large)\n\n![Query only](https://pbs.twimg.com/media/q.jpg?format=jpg&name=large)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-read-view",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1>\n<div class=\"public-DraftStyleDefault-block\" data-offset-key=\"abc-0-0\">\n <span data-offset-key=\"abc-0-0\">Plain text with <strong>bold</strong> and <a href=\"https://example.com/page\">a link</a> and <code>inline()</code>.</span>\n</div>\n<h2 data-offset-key=\"def-0-0\"><span><span>A heading</span></span></h2>\n<h3></h3>\n<div class=\"longform-unstyled\">\n <span style=\"font-weight: bold\">Bold span text</span> after it.\n</div>\n<div data-testid=\"markdown-code-block\">\n <div><span>bash</span></div>\n <pre><code class=\"language-bash\">echo \"hello\"</code></pre>\n</div>\n<div data-testid=\"markdown-code-block\">\n <div><span>python</span></div>\n <pre><code>print(1)</code></pre>\n</div>\n<div data-testid=\"markdown-code-block\"><pre>no code element</pre></div>\n<div data-testid=\"simpleTweet\">\n <div data-testid=\"User-Name\"><a href=\"/other\"><span>Other Person</span></a><a href=\"/other\"><span>@other</span></a></div>\n <div data-testid=\"tweetText\">A quoted post inside the article.</div>\n</div>\n<div data-testid=\"simpleTweet\"><div data-testid=\"tweetText\">Only the text.</div></div>\n<div data-testid=\"simpleTweet\"><div>Nothing useful.</div></div>\n<div data-testid=\"tweetPhoto\">\n <a href=\"https://x.com/examplename/article/123456789/photo/1\"><img src=\"https://pbs.twimg.com/media/in.jpg?format=jpg&amp;name=small\" alt=\"An  inline   image\"></a>\n</div>\n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/bare.jpg\" alt=\"\"></div>\n<div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/q.jpg?format=jpg\" alt=\"Query only\"></div>\n</div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "",
+   "description": "The Article Title\n\n Plain text with bold and a link and inline().\n\nA heading\n\n\n Bold span text after it.\n\n\n bash\n echo \"hello\"\n\n\n python\n pr...",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 38,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1>\n<p>\n Plain text with <strong>bold</strong> and <a href=\"https://example.com/page\">a link</a> and <code>inline()</code>.\n</p>\n<h2>A heading</h2>\n\n<p>\n <strong>Bold span text</strong> after it.\n</p>\n<pre><code data-lang=\"bash\" class=\"language-bash\">echo \"hello\"</code></pre>\n<pre><code data-lang=\"python\" class=\"language-python\">print(1)</code></pre>\n<div><pre>no code element</pre></div>\n<blockquote><cite>Other Person @other</cite><p>A quoted post inside the article.</p></blockquote>\n<blockquote><p>Only the text.</p></blockquote>\n\n<div>\n <img src=\"https://pbs.twimg.com/media/in.jpg?format=jpg&amp;name=large\" alt=\"An inline image\">\n</div>\n<div><img src=\"https://pbs.twimg.com/media/bare.jpg?name=large\" alt=\"\"></div>\n<div><img src=\"https://pbs.twimg.com/media/q.jpg?format=jpg&amp;name=large\" alt=\"Query only\"></div>\n</article>",
+   "contentMarkdown": "Plain text with **bold** and [a link](https://example.com/page) and `inline()`.\n\n## A heading\n\n**Bold span text** after it.\n\n```bash\necho \"hello\"\n```\n```python\nprint(1)\n```\n\nno code element\n\n> Other Person @other\n> \n> A quoted post inside the article.\n\n> Only the text.\n\n![An inline image](https://pbs.twimg.com/media/in.jpg?format=jpg&name=large)\n\n![](https://pbs.twimg.com/media/bare.jpg?name=large)\n\n![Query only](https://pbs.twimg.com/media/q.jpg?format=jpg&name=large)",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "header-image-without-src",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleReadView\"><div data-testid=\"tweetPhoto\"><img alt=\"x\"></div><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><div class=\"public-DraftStyleDefault-block\">Body</div></div></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "Body",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "author-name-only",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><p>Body</p></div><div itemprop=\"author\"><meta itemprop=\"name\" content=\"Example Name\"></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "Example Name",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": null,
+     "content": "Example Name"
+    }
+   ],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "Body",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "author-handle-only",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><p>Body</p></div><div itemprop=\"author\"><meta itemprop=\"additionalName\" content=\"examplename\"></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "examplename",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": null,
+     "content": "examplename"
+    }
+   ],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "Body",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "author-empty-itemprop",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><p>Body</p></div><div itemprop=\"author\"></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "Body",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "author-from-og-title",
+  "url": "https://x.com/explore",
+  "html": "<!doctype html><html><head><title>Test Article</title><meta property=\"og:title\" content=\"(4) Example Name on X: &quot;A quoted post&quot;\"></head><body><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><p>Body</p></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "Example Name",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "(4) Example Name on X: \"A quoted post\""
+    }
+   ],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "Body",
+   "requests": []
+  }
+ },
+ {
+  "name": "author-unknown",
+  "url": "https://x.com/explore",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><p>Body</p></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "Unknown",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "Body",
+   "requests": []
+  }
+ },
+ {
+  "name": "untitled",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><div class=\"public-DraftStyleDefault-block\">Body text</div></div></body></html>",
+  "expected": {
+   "title": "Untitled X Article",
+   "author": "@examplename",
+   "published": "",
+   "description": "Body text",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 2,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><p>Body text</p></article>",
+   "contentMarkdown": "Body text",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "no-container",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div><p>Just a page.</p></div></body></html>",
+  "expected": {
+   "title": "Test Article",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "x.com",
+   "wordCount": 3,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<body><p>Just a page.</p></body>",
+   "contentMarkdown": "Just a page.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "escaping",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleReadView\"><div data-testid=\"tweetPhoto\"><img src=\"https://pbs.twimg.com/media/x.jpg\" alt='x\" onerror=\"alert(1)'></div><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><div class=\"public-DraftStyleDefault-block\">Body</div></div></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><img src=\"https://pbs.twimg.com/media/x.jpg?name=large\" alt=\"x&quot; onerror=&quot;alert(1)\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "![x\" onerror=\"alert(1)](https://pbs.twimg.com/media/x.jpg?name=large)\n\n# The Article Title\n\nBody",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "javascript-header-src",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleReadView\"><div data-testid=\"tweetPhoto\"><img src=\"javascript:alert(1)\" alt=\"ok\"></div><div data-testid=\"twitterArticleRichTextView\"><h1 data-testid=\"twitter-article-title\">The Article Title</h1><div class=\"public-DraftStyleDefault-block\">Body</div></div></div></body></html>",
+  "expected": {
+   "title": "The Article Title",
+   "author": "@examplename",
+   "published": "",
+   "description": "The Article TitleBody",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 4,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><img alt=\"ok\"><h1>The Article Title</h1><p>Body</p></article>",
+   "contentMarkdown": "Body",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "long-description",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><div class=\"public-DraftStyleDefault-block\">Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. </div></div></body></html>",
+  "expected": {
+   "title": "Untitled X Article",
+   "author": "@examplename",
+   "published": "",
+   "description": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪...",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 45,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><p>Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. </p></article>",
+   "contentMarkdown": "Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16. Durable formats outlast the apps that read them, and 🧪 emoji count twice in UTF-16.",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ },
+ {
+  "name": "intact-emoji",
+  "url": "https://x.com/examplename/article/123456789",
+  "html": "<!doctype html><html><head><title>Test Article</title></head><body><div data-testid=\"twitterArticleRichTextView\"><div class=\"public-DraftStyleDefault-block\">Refresh 🔄 daily</div></div></body></html>",
+  "expected": {
+   "title": "Untitled X Article",
+   "author": "@examplename",
+   "published": "",
+   "description": "Refresh 🔄 daily",
+   "image": "",
+   "favicon": "https://x.com/favicon.ico",
+   "domain": "x.com",
+   "language": "",
+   "site": "X (Twitter)",
+   "wordCount": 3,
+   "extractorType": "xarticle",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article class=\"x-article\"><p>Refresh 🔄 daily</p></article>",
+   "contentMarkdown": "Refresh 🔄 daily",
+   "requests": [
+    {
+     "url": "https://api.fxtwitter.com/examplename/status/123456789",
+     "method": "GET",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Defuddle/1.0; +https://defuddle.md)"
+     },
+     "body": null
+    },
+    {
+     "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2Fexamplename%2Farticle%2F123456789&omit_script=true",
+     "method": "GET",
+     "headers": {},
+     "body": null
+    }
+   ]
+  }
+ }
+]

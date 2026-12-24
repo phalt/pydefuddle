@@ -8,5 +8,46 @@
   "domain": "example.org",
   "language": "en",
   "site": "Author Name",
-  "wordCount": 94
+  "wordCount": 94,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [
+    [
+      [
+        {
+          "@context": "https://schema.org/",
+          "@graph": [
+            {
+              "@type": "SiteNavigationElement",
+              "name": "Home",
+              "url": "https://example.org/"
+            },
+            {
+              "@type": "SiteNavigationElement",
+              "name": "About",
+              "url": "https://example.org/about"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "BlogPosting",
+          "headline": "Post About Systems",
+          "datePublished": "2024-01-15T00:00:00+00:00",
+          "author": {
+            "@type": "Person",
+            "name": "Author Name"
+          },
+          "articleBody": "Systems come in many forms. Some are rigid, with fixed boundaries and strict coupling between components. Others are elastic, stretching under pressure but returning to their original shape. The key insight is that constraints are not inherently limiting. Without constraints there is no structure, and without structure there is no evolution. This taxonomy helps us understand different system architectures and their resilience characteristics. Rigid systems appear stable but can fail catastrophically. Elastic systems absorb stress but have limits. The most resilient systems combine multiple constraint types, adapting their structure to changing conditions."
+        }
+      ]
+    ]
+  ],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "A discussion of different system types and how they interact."
+    }
+  ]
 }

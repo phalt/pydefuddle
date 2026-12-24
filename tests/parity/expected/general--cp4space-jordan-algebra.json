@@ -8,5 +8,55 @@
   "domain": "cp4space-jordan-algebra",
   "language": "en-US",
   "site": "Complex Projective 4-Space",
-  "wordCount": 910
+  "wordCount": 910,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "In the early 1930s, Pascual Jordan attempted to formalise the algebraic properties of Hermitian matrices."
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "The exceptional Jordan algebra"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://cp4space.hatsya.com/2020/10/28/the-exceptional-jordan-algebra/"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "In the early 1930s, Pascual Jordan attempted to formalise the algebraic properties of Hermitian matrices."
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Complex Projective 4-Space"
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2020-10-28T14:19:38+00:00"
+    },
+    {
+      "name": null,
+      "property": "article:modified_time",
+      "content": "2020-10-28T14:19:38+00:00"
+    },
+    {
+      "name": "generator",
+      "property": null,
+      "content": "WordPress 6.6.4"
+    }
+  ]
 }

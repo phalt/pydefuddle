@@ -8,5 +8,9 @@
   "domain": "pygments-lineno",
   "language": "en",
   "site": "pygments-lineno",
-  "wordCount": 21
+  "wordCount": 21,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,85 @@
   "domain": "stephango.com-buy-wisely",
   "language": "en",
   "site": "Steph Ango",
-  "wordCount": 1196
+  "wordCount": 1196,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Whenever I buy things I try to prioritize cost per use. Sometimes I consider other priorities such as cost per smile, cost per thrill, cost per externality, ..."
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "Steph Ango"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Steph Ango"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://stephango.com/buy-wisely"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Buy wisely"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "Whenever I buy things I try to prioritize cost per use. Sometimes I consider other priorities such as cost per smile, cost per thrill, cost per externality, ..."
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://stephango.com/assets/covers/buy-wisely.png"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://stephango.com/assets/covers/buy-wisely.png"
+    },
+    {
+      "name": "twitter:site",
+      "property": null,
+      "content": "@kepano"
+    },
+    {
+      "name": "twitter:creator",
+      "property": null,
+      "content": "@kepano"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "Buy wisely"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "Whenever I buy things I try to prioritize cost per use. Sometimes I consider other priorities such as cost per smile, cost per thrill, cost per externality, ..."
+    }
+  ]
 }

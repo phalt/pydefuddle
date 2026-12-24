@@ -9,5 +9,64 @@
   "language": "en",
   "site": "X (Twitter)",
   "wordCount": 1572,
-  "extractorType": "xarticle"
+  "extractorType": "xarticle",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "https://twitter3e4tixl4xyajtrzo62zg5vztmjuricljdp2c5kshju4avyoid.onion/"
+    },
+    {
+      "name": null,
+      "property": "fb:app_id",
+      "content": "2231777543"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "X (formerly Twitter)"
+    },
+    {
+      "name": "google-site-verification",
+      "property": null,
+      "content": "reUF-TgZq93ZGtzImw42sfYglI2hY0QiGRmfc4jeKbs"
+    },
+    {
+      "name": "facebook-domain-verification",
+      "property": null,
+      "content": "x6sdcc8b5ju3bh8nbm59eswogvg6t1"
+    },
+    {
+      "name": "twitter-site-verification",
+      "property": null,
+      "content": "zD+LfVzFlzNX9vg3FRHFuuteCp7hbGviw+lkwSheipHu53Ft09AAT7PeArmNGo6K"
+    },
+    {
+      "name": "theme-color",
+      "property": null,
+      "content": "#FFFFFF"
+    },
+    {
+      "name": null,
+      "property": null,
+      "content": "AlpCmb40F5ZjDi9ZYe+wnr/V8MF+XmY41K4qUhoq+2mbepJTNd3q4CRqlACfnythEPZqcjryfAS1+ExS0FFRcA8AAABmeyJvcmlnaW4iOiJodHRwczovL3R3aXR0ZXIuY29tOjQ0MyIsImZlYXR1cmUiOiJMYXVuY2ggSGFuZGxlciIsImV4cGlyeSI6MTY1NTI1MTE5OSwiaXNTdWJkb21haW4iOnRydWV9"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://abs.twimg.com/rweb/ssr/default/v2/og/image.png"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "(4) Heinrich on X: \"obsidian + claude code 101\" / X"
+    }
+  ]
 }

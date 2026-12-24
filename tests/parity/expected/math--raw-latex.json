@@ -8,5 +8,9 @@
   "domain": "raw-latex",
   "language": "en",
   "site": "raw-latex",
-  "wordCount": 95
+  "wordCount": 95,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

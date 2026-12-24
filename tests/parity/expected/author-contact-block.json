@@ -8,5 +8,15 @@
   "domain": "author-contact-block",
   "language": "",
   "site": "University News",
-  "wordCount": 236
+  "wordCount": 236,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Smith"
+    }
+  ]
 }

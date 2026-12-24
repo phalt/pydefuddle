@@ -8,5 +8,9 @@
   "domain": "figure-content-wrapper",
   "language": "en",
   "site": "figure-content-wrapper",
-  "wordCount": 33
+  "wordCount": 33,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

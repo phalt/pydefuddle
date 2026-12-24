@@ -8,5 +8,9 @@
   "domain": "hidden-aside-data-definition",
   "language": "en",
   "site": "hidden-aside-data-definition",
-  "wordCount": 138
+  "wordCount": 138,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

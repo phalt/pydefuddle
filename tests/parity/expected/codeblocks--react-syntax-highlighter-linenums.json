@@ -8,5 +8,9 @@
   "domain": "react-syntax-highlighter-linenums",
   "language": "en",
   "site": "react-syntax-highlighter-linenums",
-  "wordCount": 60
+  "wordCount": 60,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

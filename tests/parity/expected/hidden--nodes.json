@@ -8,5 +8,9 @@
   "domain": "nodes",
   "language": "en",
   "site": "nodes",
-  "wordCount": 150
+  "wordCount": 150,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

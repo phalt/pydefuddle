@@ -9,5 +9,8 @@
   "language": "en",
   "site": "Gmail",
   "wordCount": 160,
-  "extractorType": "gmail"
+  "extractorType": "gmail",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

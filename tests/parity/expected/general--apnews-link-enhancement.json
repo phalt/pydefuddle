@@ -8,5 +8,15 @@
   "domain": "apnews-link-enhancement",
   "language": "",
   "site": "Test Author",
-  "wordCount": 108
+  "wordCount": 108,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Test Author"
+    }
+  ]
 }

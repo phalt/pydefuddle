@@ -1,0 +1,372 @@
+[
+ {
+  "name": "preloads-json",
+  "url": "https://example.substack.com/p/eleven-years",
+  "html": "<!doctype html><html><head><title>Fallback title</title></head><body><script id=\"preloads-json\" type=\"application/json\">{\"post\": {\"title\": \"Eleven years for a rood of soil\", \"subtitle\": \"What people grow while they wait\", \"post_date\": \"2026-11-12T17:31:44.927Z\", \"canonical_url\": \"https://example.substack.com/p/eleven-years\", \"publishedBylines\": [{\"name\": \"Dana Quill\", \"handle\": \"danaquill\"}], \"body_html\": \"<p>The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.</p><p>This week I counted nine tomato plants on one stairwell alone.</p>\"}}</script></body></html>",
+  "expected": {
+   "title": "Eleven years for a rood of soil",
+   "author": "Dana Quill",
+   "published": "2026-11-12T17:31:44.927Z",
+   "description": "What people grow while they wait",
+   "image": "",
+   "favicon": "https://example.substack.com/favicon.ico",
+   "domain": "example.substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 39,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<div><p>The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.</p><p>This week I counted nine tomato plants on one stairwell alone.</p></div>",
+   "contentMarkdown": "The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.\n\nThis week I counted nine tomato plants on one stairwell alone.",
+   "requests": []
+  }
+ },
+ {
+  "name": "preloads-json-without-byline",
+  "url": "https://example.substack.com/p/eleven-years",
+  "html": "<!doctype html><html><head><title>Fallback title</title><meta property=\"og:title\" content=\"From the meta tags\"><meta property=\"og:description\" content=\"Also from the meta tags\"><a href=\"https://example.substack.com/@danaquill\">Dana Quill</a></head><body><script id=\"preloads-json\" type=\"application/json\">{\"post\": {\"body_html\": \"<p>The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.</p><p>This week I counted nine tomato plants on one stairwell alone.</p>\"}}</script></body></html>",
+  "expected": {
+   "title": "From the meta tags",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "Also from the meta tags",
+   "image": "",
+   "favicon": "https://example.substack.com/favicon.ico",
+   "domain": "example.substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 39,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "From the meta tags"
+    },
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "Also from the meta tags"
+    }
+   ],
+   "content": "<div><p>The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.</p><p>This week I counted nine tomato plants on one stairwell alone.</p></div>",
+   "contentMarkdown": "The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.\n\nThis week I counted nine tomato plants on one stairwell alone.",
+   "requests": []
+  }
+ },
+ {
+  "name": "legacy-preloads",
+  "url": "https://example.substack.com/p/legacy",
+  "html": "<!doctype html><html><head><title>Fallback title</title></head><body><script>window._preloads = JSON.parse(\"{\\\"feedData\\\": {\\\"initialPost\\\": {\\\"post\\\": {\\\"title\\\": \\\"A rood of soil\\\", \\\"subtitle\\\": \\\"The legacy preload shape\\\", \\\"post_date\\\": \\\"2026-10-01T12:00:00.000Z\\\", \\\"publishedBylines\\\": [{\\\"name\\\": \\\"Robin Vetch\\\"}], \\\"body_html\\\": \\\"<p>The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.</p><p>This week I counted nine tomato plants on one stairwell alone.</p>\\\"}}}}\")</script></body></html>",
+  "expected": {
+   "title": "A rood of soil",
+   "author": "Robin Vetch",
+   "published": "2026-10-01T12:00:00.000Z",
+   "description": "The legacy preload shape",
+   "image": "",
+   "favicon": "https://example.substack.com/favicon.ico",
+   "domain": "example.substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 39,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<div><p>The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.</p><p>This week I counted nine tomato plants on one stairwell alone.</p></div>",
+   "contentMarkdown": "The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.\n\nThis week I counted nine tomato plants on one stairwell alone.",
+   "requests": []
+  }
+ },
+ {
+  "name": "rendered-body",
+  "url": "https://example.substack.com/p/eleven-years",
+  "html": "<!doctype html><html><head><title>Eleven years - Example</title>\n<meta property=\"og:title\" content=\"Eleven years for a rood of soil\">\n<meta property=\"og:description\" content=\"What people grow while they wait\">\n</head><body>\n<div class=\"byline-wrapper\"><a href=\"https://example.substack.com/@danaquill\">Dana Quill</a>Feb 24, 2026</div>\n<div class=\"body markup\"><p>The allotment waiting list is eleven years long in this borough, so people grow\nwhat they can on balconies and in the strip of soil beside the bins.</p>\n<p>This week I counted nine tomato plants on one stairwell alone.</p></div>\n</body></html>",
+  "expected": {
+   "title": "Eleven years for a rood of soil",
+   "author": "Dana Quill",
+   "published": "2026-02-24T00:00:00+00:00",
+   "description": "What people grow while they wait",
+   "image": "",
+   "favicon": "https://example.substack.com/favicon.ico",
+   "domain": "example.substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 39,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Eleven years for a rood of soil"
+    },
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "What people grow while they wait"
+    }
+   ],
+   "content": "<div><p>The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.</p> <p>This week I counted nine tomato plants on one stairwell alone.</p></div>",
+   "contentMarkdown": "The allotment waiting list is eleven years long in this borough, so people grow what they can on balconies and in the strip of soil beside the bins.\n\nThis week I counted nine tomato plants on one stairwell alone.",
+   "requests": []
+  }
+ },
+ {
+  "name": "malformed-preloads",
+  "url": "https://example.substack.com/p/malformed",
+  "html": "<!doctype html><html><head><title>DOM fallback title</title></head><body>\n<script id=\"preloads-json\" type=\"application/json\">{not valid json</script>\n<div class=\"body markup\"><p>The rendered body is still on the page, so the extractor runs the standard\npipeline over it even though the preload data cannot be read.</p></div>\n</body></html>",
+  "expected": {
+   "title": "DOM fallback title",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://example.substack.com/favicon.ico",
+   "domain": "example.substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 25,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<div><p>The rendered body is still on the page, so the extractor runs the standard pipeline over it even though the preload data cannot be read.</p></div>",
+   "contentMarkdown": "The rendered body is still on the page, so the extractor runs the standard pipeline over it even though the preload data cannot be read.",
+   "requests": []
+  }
+ },
+ {
+  "name": "poisoned-body",
+  "url": "https://example.substack.com/p/poisoned",
+  "html": "<!doctype html><html><head><title>Fallback title</title></head><body><script id=\"preloads-json\" type=\"application/json\">{\"post\": {\"title\": \"Poisoned\", \"body_html\": \"<p>Body text that is long enough to keep, about the allotment waiting list and the balconies.</p><img src=\\\"https://example.com/a.jpg\\\" onerror=\\\"alert(1)\\\"><a href=\\\"javascript:alert(1)\\\">link</a>\"}}</script></body></html>",
+  "expected": {
+   "title": "Poisoned",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://example.substack.com/favicon.ico",
+   "domain": "example.substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 17,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<div><p>Body text that is long enough to keep, about the allotment waiting list and the balconies.</p><img src=\"https://example.com/a.jpg\"> link</div>",
+   "contentMarkdown": "Body text that is long enough to keep, about the allotment waiting list and the balconies.\n\n![](https://example.com/a.jpg) link",
+   "requests": []
+  }
+ },
+ {
+  "name": "note-with-og-image",
+  "url": "https://substack.com/@danaquill/note/c-123456789",
+  "html": "<!doctype html><html><head><title>Note title</title><meta property=\"og:title\" content=\"Dana Quill (@danaquill)\"><meta property=\"og:description\" content=\"Nine tomato plants on one stairwell.\"><meta property=\"og:image\" content=\"https://example.com/og.jpg\"></head><body>\n<div id=\"entry\">\n<div class=\"pencraft feedCommentBody-UWho7S\">\n  <div class=\"pencraft feedCommentBodyInner-AOzMIC\">\n    <div dir=\"auto\" class=\"ProseMirror FeedProseMirror\"><p>Nine tomato plants on one stairwell.</p></div>\n  </div>\n</div>\n<div class=\"pencraft imageGrid-TadIyX\">\n  <picture><source type=\"image/webp\" srcset=\"https://example.com/i/320w.webp 320w, https://example.com/i/640w.webp 640w\">\n  <img src=\"https://example.com/i/fallback.jpg\" srcset=\"https://example.com/i/w_320,c_limit/a.jpg 320w, https://example.com/i/w_1456,c_limit/a.jpg 1456w\" alt=\"\"></picture>\n</div></div>\n<div class=\"ProseMirror FeedProseMirror\"><p>A feed recommendation that is not the note.</p></div>\n</body></html>",
+  "expected": {
+   "title": "Dana Quill (@danaquill)",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "Nine tomato plants on one stairwell.",
+   "image": "https://example.com/og.jpg",
+   "favicon": "https://substack.com/favicon.ico",
+   "domain": "substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 6,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Dana Quill (@danaquill)"
+    },
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "Nine tomato plants on one stairwell."
+    },
+    {
+     "name": null,
+     "property": "og:image",
+     "content": "https://example.com/og.jpg"
+    }
+   ],
+   "content": "<div dir=\"auto\"><p>Nine tomato plants on one stairwell.</p></div>\n<img src=\"https://example.com/og.jpg\" alt=\"\">",
+   "contentMarkdown": "Nine tomato plants on one stairwell.\n\n![](https://example.com/og.jpg)",
+   "requests": []
+  }
+ },
+ {
+  "name": "note-with-srcset",
+  "url": "https://substack.com/@danaquill/note/c-123456789",
+  "html": "<!doctype html><html><head><title>Note title</title><meta property=\"og:title\" content=\"Dana Quill (@danaquill)\"><meta property=\"og:description\" content=\"Nine tomato plants on one stairwell.\"></head><body>\n<div id=\"entry\">\n<div class=\"pencraft feedCommentBody-UWho7S\">\n  <div class=\"pencraft feedCommentBodyInner-AOzMIC\">\n    <div dir=\"auto\" class=\"ProseMirror FeedProseMirror\"><p>Nine tomato plants on one stairwell.</p></div>\n  </div>\n</div>\n<div class=\"pencraft imageGrid-TadIyX\">\n  <picture><source type=\"image/webp\" srcset=\"https://example.com/i/320w.webp 320w, https://example.com/i/640w.webp 640w\">\n  <img src=\"https://example.com/i/fallback.jpg\" srcset=\"https://example.com/i/w_320,c_limit/a.jpg 320w, https://example.com/i/w_1456,c_limit/a.jpg 1456w\" alt=\"\"></picture>\n</div></div>\n<div class=\"ProseMirror FeedProseMirror\"><p>A feed recommendation that is not the note.</p></div>\n</body></html>",
+  "expected": {
+   "title": "Dana Quill (@danaquill)",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "Nine tomato plants on one stairwell.",
+   "image": "",
+   "favicon": "https://substack.com/favicon.ico",
+   "domain": "substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 6,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Dana Quill (@danaquill)"
+    },
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "Nine tomato plants on one stairwell."
+    }
+   ],
+   "content": "<div dir=\"auto\"><p>Nine tomato plants on one stairwell.</p></div>\n<img src=\"https://example.com/i/w_1456/a.jpg\" alt=\"\">",
+   "contentMarkdown": "Nine tomato plants on one stairwell.\n\n![](https://example.com/i/w_1456/a.jpg)",
+   "requests": []
+  }
+ },
+ {
+  "name": "note-with-src-only",
+  "url": "https://substack.com/@danaquill/note/c-123456789",
+  "html": "<!doctype html><html><head><title>Note title</title><meta property=\"og:title\" content=\"Dana Quill (@danaquill)\"><meta property=\"og:description\" content=\"Nine tomato plants on one stairwell.\"></head><body>\n<div id=\"entry\">\n<div class=\"pencraft feedCommentBody-UWho7S\">\n  <div class=\"pencraft feedCommentBodyInner-AOzMIC\">\n    <div dir=\"auto\" class=\"ProseMirror FeedProseMirror\"><p>Nine tomato plants on one stairwell.</p></div>\n  </div>\n</div>\n<div class=\"pencraft imageGrid-TadIyX\">\n  <img src=\"https://example.com/i/only-src.jpg\" alt=\"\">\n</div></div>\n<div class=\"ProseMirror FeedProseMirror\"><p>A feed recommendation that is not the note.</p></div>\n</body></html>",
+  "expected": {
+   "title": "Dana Quill (@danaquill)",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "Nine tomato plants on one stairwell.",
+   "image": "",
+   "favicon": "https://substack.com/favicon.ico",
+   "domain": "substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 6,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Dana Quill (@danaquill)"
+    },
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "Nine tomato plants on one stairwell."
+    }
+   ],
+   "content": "<div dir=\"auto\"><p>Nine tomato plants on one stairwell.</p></div>\n<img src=\"https://example.com/i/only-src.jpg\" alt=\"\">",
+   "contentMarkdown": "Nine tomato plants on one stairwell.\n\n![](https://example.com/i/only-src.jpg)",
+   "requests": []
+  }
+ },
+ {
+  "name": "note-permalink",
+  "url": "https://substack.com/@danaquill/note/c-123456789",
+  "html": "<!doctype html><html><head><title>Note title</title><meta property=\"og:title\" content=\"Dana Quill (@danaquill)\"><meta property=\"og:description\" content=\"Nine tomato plants on one stairwell.\"></head><body>\n<div id=\"entry\"><div class=\"feedPermalinkUnit-Rh2bEu\">\n<div class=\"pencraft feedCommentBody-UWho7S\">\n  <div class=\"pencraft feedCommentBodyInner-AOzMIC\">\n    <div dir=\"auto\" class=\"ProseMirror FeedProseMirror\"><p>Nine tomato plants on one stairwell.</p></div>\n  </div>\n</div>\n<div class=\"pencraft imageGrid-TadIyX\">\n  <picture><source type=\"image/webp\" srcset=\"https://example.com/i/320w.webp 320w, https://example.com/i/640w.webp 640w\">\n  <img src=\"https://example.com/i/fallback.jpg\" srcset=\"https://example.com/i/w_320,c_limit/a.jpg 320w, https://example.com/i/w_1456,c_limit/a.jpg 1456w\" alt=\"\"></picture>\n</div></div></div>\n<div class=\"ProseMirror FeedProseMirror\"><p>A feed recommendation that is not the note.</p></div>\n</body></html>",
+  "expected": {
+   "title": "Dana Quill (@danaquill)",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "Nine tomato plants on one stairwell.",
+   "image": "",
+   "favicon": "https://substack.com/favicon.ico",
+   "domain": "substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 6,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Dana Quill (@danaquill)"
+    },
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "Nine tomato plants on one stairwell."
+    }
+   ],
+   "content": "<div dir=\"auto\"><p>Nine tomato plants on one stairwell.</p></div>\n<img src=\"https://example.com/i/w_1456/a.jpg\" alt=\"\">",
+   "contentMarkdown": "Nine tomato plants on one stairwell.\n\n![](https://example.com/i/w_1456/a.jpg)",
+   "requests": []
+  }
+ },
+ {
+  "name": "note-without-image",
+  "url": "https://substack.com/@danaquill/note/c-123456789",
+  "html": "<!doctype html><html><head><title>Note title</title><meta property=\"og:title\" content=\"Dana Quill (@danaquill)\"><meta property=\"og:description\" content=\"Nine tomato plants on one stairwell.\"></head><body>\n<div id=\"entry\">\n<div class=\"pencraft feedCommentBody-UWho7S\">\n  <div class=\"pencraft feedCommentBodyInner-AOzMIC\">\n    <div dir=\"auto\" class=\"ProseMirror FeedProseMirror\"><p>Nine tomato plants on one stairwell.</p></div>\n  </div>\n</div>\n</div>\n<div class=\"ProseMirror FeedProseMirror\"><p>A feed recommendation that is not the note.</p></div>\n</body></html>",
+  "expected": {
+   "title": "Dana Quill (@danaquill)",
+   "author": "Dana Quill",
+   "published": "",
+   "description": "Nine tomato plants on one stairwell.",
+   "image": "",
+   "favicon": "https://substack.com/favicon.ico",
+   "domain": "substack.com",
+   "language": "",
+   "site": "Substack",
+   "wordCount": 6,
+   "extractorType": "substack",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:title",
+     "content": "Dana Quill (@danaquill)"
+    },
+    {
+     "name": null,
+     "property": "og:description",
+     "content": "Nine tomato plants on one stairwell."
+    }
+   ],
+   "content": "<div dir=\"auto\"><p>Nine tomato plants on one stairwell.</p></div>",
+   "contentMarkdown": "Nine tomato plants on one stairwell.",
+   "requests": []
+  }
+ },
+ {
+  "name": "not-substack",
+  "url": "https://example.substack.com/archive",
+  "html": "<!doctype html><html><head><title>Archive</title></head><body><article><p>The archive page has neither a rendered body nor a note, so the site extractor declines it and the generic pipeline reads this article instead.</p></article></body></html>",
+  "expected": {
+   "title": "Archive",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://example.substack.com/favicon.ico",
+   "domain": "example.substack.com",
+   "language": "",
+   "site": "example.substack.com",
+   "wordCount": 25,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>The archive page has neither a rendered body nor a note, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "The archive page has neither a rendered body nor a note, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ }
+]

@@ -9,5 +9,8 @@
   "language": "zh-Hans",
   "site": "X (Twitter)",
   "wordCount": 22,
-  "extractorType": "twitter"
+  "extractorType": "twitter",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

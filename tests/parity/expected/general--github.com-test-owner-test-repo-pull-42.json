@@ -9,5 +9,24 @@
   "language": "en",
   "site": "GitHub - test-owner/test-repo",
   "wordCount": 120,
-  "extractorType": "github"
+  "extractorType": "github",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "expected-hostname",
+      "property": null,
+      "content": "github.com"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://github.com/test-owner/test-repo/pull/42"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Fix rendering when malformed elements nest content"
+    }
+  ]
 }

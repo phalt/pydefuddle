@@ -8,5 +8,9 @@
   "domain": "custom-elements--swiper-carousel",
   "language": "",
   "site": "Example",
-  "wordCount": 11
+  "wordCount": 11,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

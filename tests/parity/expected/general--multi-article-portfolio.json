@@ -8,5 +8,15 @@
   "domain": "multi-article-portfolio",
   "language": "",
   "site": "Portfolio",
-  "wordCount": 205
+  "wordCount": 205,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Researcher and developer portfolio"
+    }
+  ]
 }

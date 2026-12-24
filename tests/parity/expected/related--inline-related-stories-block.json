@@ -8,5 +8,15 @@
   "domain": "inline-related-stories-block",
   "language": "",
   "site": "Example Trade",
-  "wordCount": 336
+  "wordCount": 336,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Alex Rivera"
+    }
+  ]
 }

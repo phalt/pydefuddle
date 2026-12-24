@@ -8,5 +8,9 @@
   "domain": "wikipedia-mathml",
   "language": "en",
   "site": "Encyclopedia",
-  "wordCount": 89
+  "wordCount": 89,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

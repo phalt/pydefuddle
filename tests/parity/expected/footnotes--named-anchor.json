@@ -8,5 +8,9 @@
   "domain": "named-anchor",
   "language": "en",
   "site": "named-anchor",
-  "wordCount": 184
+  "wordCount": 184,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

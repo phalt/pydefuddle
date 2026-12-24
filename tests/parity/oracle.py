@@ -1,6 +1,7 @@
 """Client for ``parity/oracle.mjs``, which runs the pinned upstream Defuddle."""
 
 import json
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -25,6 +26,8 @@ class Oracle:
             stdout=subprocess.PIPE,
             text=True,
             encoding="utf-8",
+            # Dates without a zone depend on the zone of the computer.
+            env={**os.environ, "TZ": "UTC"},
         )
 
     def __enter__(self) -> "Oracle":

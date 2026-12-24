@@ -8,5 +8,9 @@
   "domain": "br-separated-named-anchors",
   "language": "",
   "site": "br-separated-named-anchors",
-  "wordCount": 121
+  "wordCount": 121,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

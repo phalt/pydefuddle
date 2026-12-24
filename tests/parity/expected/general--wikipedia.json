@@ -8,5 +8,25 @@
   "domain": "wikipedia",
   "language": "en",
   "site": "Wikipedia",
-  "wordCount": 801
+  "wordCount": 801,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "generator",
+      "property": null,
+      "content": "MediaWiki 1.42.0-wmf.8"
+    },
+    {
+      "name": "referrer",
+      "property": null,
+      "content": "origin-when-cross-origin"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Obsidian (software) - Wikipedia"
+    }
+  ]
 }

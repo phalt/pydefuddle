@@ -8,5 +8,15 @@
   "domain": "example.com",
   "language": "en",
   "site": "Jane Reporter",
-  "wordCount": 46
+  "wordCount": 46,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Reporter"
+    }
+  ]
 }

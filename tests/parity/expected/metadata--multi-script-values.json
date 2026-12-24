@@ -8,5 +8,49 @@
   "domain": "news.example.org",
   "language": "zh-Hans",
   "site": "示例新闻",
-  "wordCount": 98
+  "wordCount": 98,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "人工智能的未来",
+      "author": {
+        "name": "محمد علي"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "示例新闻"
+      },
+      "datePublished": "2026-04-07T12:00:00+00:00"
+    }
+  ],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "人工智能的未来"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "示例新闻"
+    },
+    {
+      "name": "author",
+      "property": null,
+      "content": "محمد علي"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "مقال عن الذكاء الاصطناعي ومستقبله في العالم العربي."
+    },
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2026-04-07T12:00:00+00:00"
+    }
+  ]
 }

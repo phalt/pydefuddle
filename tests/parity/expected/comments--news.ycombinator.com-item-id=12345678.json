@@ -9,5 +9,8 @@
   "language": "",
   "site": "Hacker News",
   "wordCount": 83,
-  "extractorType": "hackernews"
+  "extractorType": "hackernews",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,9 @@
   "domain": "code-blocks--hexo-br",
   "language": "en",
   "site": "code-blocks--hexo-br",
-  "wordCount": 49
+  "wordCount": 49,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

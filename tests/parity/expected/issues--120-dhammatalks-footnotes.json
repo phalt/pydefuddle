@@ -8,5 +8,35 @@
   "domain": "120-dhammatalks-footnotes",
   "language": "en",
   "site": "sutta on dhammatalks.org",
-  "wordCount": 2205
+  "wordCount": 2205,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "/static/images/fb-logo.png"
+    },
+    {
+      "name": null,
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": null,
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Theravada Buddhist Sutta from the Pāli Canon"
+    }
+  ]
 }

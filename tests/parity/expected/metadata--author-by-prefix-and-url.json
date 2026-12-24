@@ -8,5 +8,15 @@
   "domain": "blog.example.com",
   "language": "en",
   "site": "Dr Jane Smith",
-  "wordCount": 56
+  "wordCount": 56,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Dr Jane Smith - https://blog.example.com/"
+    }
+  ]
 }

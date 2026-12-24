@@ -1,0 +1,130 @@
+[
+ {
+  "name": "conversation",
+  "url": "https://claude.ai/chat/abc123",
+  "html": "<!doctype html><html><head><title>Retrieval augmented generation - Claude</title></head><body>\n<div data-testid=\"user-message\"><p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p></div>\n<div class=\"font-claude-response\"><div class=\"standard-markdown\">\n<p>Retrieval augmented generation puts the documents in the prompt, so the model answers from text it can\nsee rather than from what it has memorised.</p>\n<p>It is the wrong tool when the task needs a new skill rather than new facts.</p>\n<p></p>\n</div><div class=\"other\">Copy</div></div>\n<div data-testid=\"assistant-message\"><p>A testid the extractor skips.</p></div>\n<div class=\"font-claude-response\"><p>A response with no standard markdown wrapper, so the whole block is\nused instead.</p></div>\n<div class=\"font-claude-response\"></div>\n</body></html>",
+  "expected": {
+   "title": "Retrieval augmented generation",
+   "author": "",
+   "published": "",
+   "description": "Claude conversation with 3 messages",
+   "image": "",
+   "favicon": "https://claude.ai/favicon.ico",
+   "domain": "claude.ai",
+   "language": "",
+   "site": "Claude",
+   "wordCount": 80,
+   "extractorType": "claude",
+   "variables": {
+    "wordCount": "80"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p>   <hr>   <p><strong>Claude</strong></p>   <p>Retrieval augmented generation puts the documents in the prompt, so the model answers from text it can see rather than from what it has memorised.</p> <p>It is the wrong tool when the task needs a new skill rather than new facts.</p>   <hr>   <p><strong>Claude</strong></p>   <p>A response with no standard markdown wrapper, so the whole block is used instead.</p>  </article>",
+   "contentMarkdown": "**You**\n\nWhat is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?\n\n---\n\n**Claude**\n\nRetrieval augmented generation puts the documents in the prompt, so the model answers from text it can see rather than from what it has memorised.\n\nIt is the wrong tool when the task needs a new skill rather than new facts.\n\n---\n\n**Claude**\n\nA response with no standard markdown wrapper, so the whole block is used instead.",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-header",
+  "url": "https://claude.ai/share/abc123",
+  "html": "<!doctype html><html><head><title>Claude</title></head><body>\n<header><div class=\"font-tiempos\">Notes on the ferry timetable</div></header>\n<div data-testid=\"user-message\"><p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p></div>\n<div class=\"font-claude-response\"><div class=\"standard-markdown\"><p>The winter timetable has four\nsailings.</p></div></div>\n</body></html>",
+  "expected": {
+   "title": "Notes on the ferry timetable",
+   "author": "",
+   "published": "",
+   "description": "Claude conversation with 2 messages",
+   "image": "",
+   "favicon": "https://claude.ai/favicon.ico",
+   "domain": "claude.ai",
+   "language": "",
+   "site": "Claude",
+   "wordCount": 30,
+   "extractorType": "claude",
+   "variables": {
+    "wordCount": "30"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p>   <hr>   <p><strong>Claude</strong></p>   <p>The winter timetable has four sailings.</p>  </article>",
+   "contentMarkdown": "**You**\n\nWhat is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?\n\n---\n\n**Claude**\n\nThe winter timetable has four sailings.",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-first-message",
+  "url": "https://claude.ai/share/abc123",
+  "html": "<!doctype html><html><head><title>Claude</title></head><body>\n<div data-testid=\"user-message\"><p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p></div>\n</body></html>",
+  "expected": {
+   "title": "Claude Conversation",
+   "author": "",
+   "published": "",
+   "description": "Claude conversation with 1 messages",
+   "image": "",
+   "favicon": "https://claude.ai/favicon.ico",
+   "domain": "claude.ai",
+   "language": "",
+   "site": "Claude",
+   "wordCount": 23,
+   "extractorType": "claude",
+   "variables": {
+    "wordCount": "23"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>What is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?</p>  </article>",
+   "contentMarkdown": "**You**\n\nWhat is retrieval augmented generation, and when is it the wrong tool for the job compared with fine tuning a smaller model?",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-short-message",
+  "url": "https://claude.ai/share/abc123",
+  "html": "<!doctype html><html><head><title>Claude</title></head><body>\n<div data-testid=\"user-message\"><p>Short enough.</p></div>\n</body></html>",
+  "expected": {
+   "title": "Claude Conversation",
+   "author": "",
+   "published": "",
+   "description": "Claude conversation with 1 messages",
+   "image": "",
+   "favicon": "https://claude.ai/favicon.ico",
+   "domain": "claude.ai",
+   "language": "",
+   "site": "Claude",
+   "wordCount": 3,
+   "extractorType": "claude",
+   "variables": {
+    "wordCount": "3"
+   },
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article>  <p><strong>You</strong></p>   <p>Short enough.</p>  </article>",
+   "contentMarkdown": "**You**\n\nShort enough.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-messages",
+  "url": "https://claude.ai/share/abc123",
+  "html": "<!doctype html><html><head><title>Claude</title></head><body><article><p>A share page whose\nmessages have not rendered, so the site extractor declines it and the generic pipeline reads this article\ninstead.</p></article></body></html>",
+  "expected": {
+   "title": "Claude",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://claude.ai/favicon.ico",
+   "domain": "claude.ai",
+   "language": "",
+   "site": "claude.ai",
+   "wordCount": 22,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [],
+   "content": "<article><p>A share page whose messages have not rendered, so the site extractor declines it and the generic pipeline reads this article instead.</p></article>",
+   "contentMarkdown": "A share page whose messages have not rendered, so the site extractor declines it and the generic pipeline reads this article instead.",
+   "requests": []
+  }
+ }
+]

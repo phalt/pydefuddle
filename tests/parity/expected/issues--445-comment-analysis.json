@@ -8,5 +8,15 @@
   "domain": "example.com",
   "language": "en",
   "site": "Example Law Blog",
-  "wordCount": 306
+  "wordCount": 306,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Law Blog"
+    }
+  ]
 }

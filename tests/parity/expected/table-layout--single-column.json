@@ -8,5 +8,9 @@
   "domain": "table-layout--single-column",
   "language": "en",
   "site": "table-layout--single-column",
-  "wordCount": 32
+  "wordCount": 32,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

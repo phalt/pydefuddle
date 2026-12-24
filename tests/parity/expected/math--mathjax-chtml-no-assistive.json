@@ -8,5 +8,9 @@
   "domain": "mathjax-chtml-no-assistive",
   "language": "en",
   "site": "mathjax-chtml-no-assistive",
-  "wordCount": 148
+  "wordCount": 148,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

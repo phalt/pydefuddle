@@ -8,5 +8,9 @@
   "domain": "mathjax-svg",
   "language": "",
   "site": "mathjax-svg",
-  "wordCount": 56
+  "wordCount": 56,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

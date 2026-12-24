@@ -8,5 +8,25 @@
   "domain": "stripe",
   "language": "",
   "site": "Stripe Documentation",
-  "wordCount": 170
+  "wordCount": 170,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "Use x402 for machine-to-machine payments."
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "x402 payments | Stripe Documentation"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Stripe Documentation"
+    }
+  ]
 }

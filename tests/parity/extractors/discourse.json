@@ -1,0 +1,360 @@
+[
+ {
+  "name": "topic-with-replies",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"><meta property=\"og:site_name\" content=\"Example Forum\"><meta property=\"article:published_time\" content=\"2024-03-01T12:00:00Z\"></head><body><h1 data-topic-id=\"4567\"><span class=\"topic-statuses\"><svg viewBox=\"0 0 1 1\"></svg></span>A topic about plugins</h1><div class=\"fancy-title\">A topic about plugins</div><span class=\"badge-category__name\">Plugins</span><a class=\"discourse-tag\" data-tag-name=\"plugins\" href=\"/tag/plugins\">plugins</a><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/1\"><span class=\"relative-date\" data-time=\"1709294400000\">1h</span></a><div class=\"cooked\"><p>The opening post explains what the plugin does and why it exists.</p><h2>Details<a class=\"anchor\" href=\"#details\">#</a></h2><span class=\"cooked-selection-barrier\"></span><p>A second paragraph of the opening post.</p></div><button class=\"like-count\">3</button></div><div class=\"topic-post\"><div class=\"names\"><a data-user-card=\"bob\" href=\"/u/bob\">Bob B</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/2\"><span class=\"relative-date\" data-time=\"1709298000000\">2h</span></a><div class=\"cooked\"><p>A reply with a question about the plugin.</p></div><button class=\"like-count\">1</button></div><div class=\"topic-post\"><div class=\"names\"><a data-user-card=\"\" href=\"/u/carol\">Carol C</a></div><div class=\"cooked\"><p>A reply with no date, no permalink and no likes.</p></div></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "alice",
+   "published": "2024-03-01",
+   "description": "The opening post explains what the plugin does and why it exists.Details#A second paragraph of the opening post.",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 48,
+   "extractorType": "discourse",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    },
+    {
+     "name": null,
+     "property": "article:published_time",
+     "content": "2024-03-01T12:00:00Z"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"discourse post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The opening post explains what the plugin does and why it exists.</p><h2>Details</h2><p>A second paragraph of the opening post.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"discourse comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>bob</strong></span> · <a href=\"https://forum.example.com/t/a-topic-about-plugins/4567/2\" class=\"comment-link\">2024-03-01</a> · <span class=\"comment-points\">1 likes</span>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply with a question about the plugin.</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Carol C</strong></span> · \n\t</div>\n\t<div class=\"comment-content\"><p>A reply with no date, no permalink and no likes.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The opening post explains what the plugin does and why it exists.\n\n## Details\n\nA second paragraph of the opening post.\n\n---\n\n## Comments\n\n> **bob** · [2024-03-01](https://forum.example.com/t/a-topic-about-plugins/4567/2) · 1 likes\n> \n> A reply with a question about the plugin.\n\n> **Carol C** ·\n> \n> A reply with no date, no permalink and no likes.",
+   "requests": []
+  }
+ },
+ {
+  "name": "include-replies-false",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"><meta property=\"og:site_name\" content=\"Example Forum\"><meta property=\"article:published_time\" content=\"2024-03-01T12:00:00Z\"></head><body><div class=\"fancy-title\">A topic about plugins</div><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/1\"><span class=\"relative-date\" data-time=\"1709294400000\">1h</span></a><div class=\"cooked\"><p>The opening post explains what the plugin does and why it exists.</p><h2>Details<a class=\"anchor\" href=\"#details\">#</a></h2><span class=\"cooked-selection-barrier\"></span><p>A second paragraph of the opening post.</p></div><button class=\"like-count\">3</button></div><div class=\"topic-post\"><div class=\"names\"><a data-user-card=\"bob\" href=\"/u/bob\">Bob B</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/2\"><span class=\"relative-date\" data-time=\"1709298000000\">2h</span></a><div class=\"cooked\"><p>A reply with a question about the plugin.</p></div><button class=\"like-count\">1</button></div></body></html>",
+  "options": {
+   "includeReplies": false
+  },
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "alice",
+   "published": "2024-03-01",
+   "description": "The opening post explains what the plugin does and why it exists.Details#A second paragraph of the opening post.",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 20,
+   "extractorType": "discourse",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    },
+    {
+     "name": null,
+     "property": "article:published_time",
+     "content": "2024-03-01T12:00:00Z"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"discourse post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The opening post explains what the plugin does and why it exists.</p><h2>Details</h2><p>A second paragraph of the opening post.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The opening post explains what the plugin does and why it exists.\n\n## Details\n\nA second paragraph of the opening post.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-topic-owner",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567?page=2",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"><meta property=\"og:site_name\" content=\"Example Forum\"></head><body><div class=\"fancy-title\">A topic about plugins</div><div class=\"topic-post\"><div class=\"names\"><a data-user-card=\"bob\" href=\"/u/bob\">Bob B</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/2\"><span class=\"relative-date\" data-time=\"1709298000000\">2h</span></a><div class=\"cooked\"><p>A reply with a question about the plugin.</p></div><button class=\"like-count\">1</button></div><div class=\"topic-post\"><div class=\"names\"><a data-user-card=\"\" href=\"/u/carol\">Carol C</a></div><div class=\"cooked\"><p>A reply with no date, no permalink and no likes.</p></div></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "bob",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 28,
+   "extractorType": "discourse",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"discourse comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>bob</strong></span> · <a href=\"https://forum.example.com/t/a-topic-about-plugins/4567/2\" class=\"comment-link\">2024-03-01</a> · <span class=\"comment-points\">1 likes</span>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply with a question about the plugin.</p></div>\n</div></blockquote><blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>Carol C</strong></span> · \n\t</div>\n\t<div class=\"comment-content\"><p>A reply with no date, no permalink and no likes.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "---\n\n## Comments\n\n> **bob** · [2024-03-01](https://forum.example.com/t/a-topic-about-plugins/4567/2) · 1 likes\n> \n> A reply with a question about the plugin.\n\n> **Carol C** ·\n> \n> A reply with no date, no permalink and no likes.",
+   "requests": []
+  }
+ },
+ {
+  "name": "title-from-heading-only",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"><meta property=\"og:site_name\" content=\"Example Forum\"></head><body><h1 data-topic-id=\"4567\"><span class=\"topic-statuses\"><svg viewBox=\"0 0 1 1\"></svg></span>A topic about plugins</h1><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/1\"><span class=\"relative-date\" data-time=\"1709294400000\">1h</span></a><div class=\"cooked\"><p>The opening post explains what the plugin does and why it exists.</p><h2>Details<a class=\"anchor\" href=\"#details\">#</a></h2><span class=\"cooked-selection-barrier\"></span><p>A second paragraph of the opening post.</p></div><button class=\"like-count\">3</button></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "alice",
+   "published": "",
+   "description": "The opening post explains what the plugin does and why it exists.Details#A second paragraph of the opening post.",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 20,
+   "extractorType": "discourse",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"discourse post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The opening post explains what the plugin does and why it exists.</p><h2>Details</h2><p>A second paragraph of the opening post.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The opening post explains what the plugin does and why it exists.\n\n## Details\n\nA second paragraph of the opening post.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-title-and-no-site-name",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"></head><body><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/1\"><span class=\"relative-date\" data-time=\"1709294400000\">1h</span></a><div class=\"cooked\"><p>The opening post explains what the plugin does and why it exists.</p><h2>Details<a class=\"anchor\" href=\"#details\">#</a></h2><span class=\"cooked-selection-barrier\"></span><p>A second paragraph of the opening post.</p></div><button class=\"like-count\">3</button></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "alice",
+   "published": "",
+   "description": "The opening post explains what the plugin does and why it exists.Details#A second paragraph of the opening post.",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Discourse",
+   "wordCount": 20,
+   "extractorType": "discourse",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"discourse post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The opening post explains what the plugin does and why it exists.</p><h2>Details</h2><p>A second paragraph of the opening post.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The opening post explains what the plugin does and why it exists.\n\n## Details\n\nA second paragraph of the opening post.",
+   "requests": []
+  }
+ },
+ {
+  "name": "op-without-cooked",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"><meta property=\"og:site_name\" content=\"Example Forum\"></head><body><div class=\"fancy-title\">A topic about plugins</div><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div></div><div class=\"topic-post\"><div class=\"names\"><a data-user-card=\"bob\" href=\"/u/bob\">Bob B</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/2\"><span class=\"relative-date\" data-time=\"1709298000000\">2h</span></a><div class=\"cooked\"><p>A reply with a question about the plugin.</p></div><button class=\"like-count\">1</button></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "alice",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 15,
+   "extractorType": "discourse",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"discourse comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>bob</strong></span> · <a href=\"https://forum.example.com/t/a-topic-about-plugins/4567/2\" class=\"comment-link\">2024-03-01</a> · <span class=\"comment-points\">1 likes</span>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply with a question about the plugin.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "---\n\n## Comments\n\n> **bob** · [2024-03-01](https://forum.example.com/t/a-topic-about-plugins/4567/2) · 1 likes\n> \n> A reply with a question about the plugin.",
+   "requests": []
+  }
+ },
+ {
+  "name": "unreadable-dates",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"><meta property=\"og:site_name\" content=\"Example Forum\"><meta property=\"article:published_time\" content=\"not a date\"></head><body><div class=\"fancy-title\">A topic about plugins</div><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/1\"><span class=\"relative-date\" data-time=\"later\">1h</span></a><div class=\"cooked\"><p>The opening post explains what the plugin does and why it exists.</p><h2>Details<a class=\"anchor\" href=\"#details\">#</a></h2><span class=\"cooked-selection-barrier\"></span><p>A second paragraph of the opening post.</p></div><button class=\"like-count\">3</button></div><div class=\"topic-post\"><div class=\"names\"><a data-user-card=\"bob\" href=\"/u/bob\">Bob B</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/2\"><span class=\"relative-date\" data-time=\"0\">2h</span></a><div class=\"cooked\"><p>A reply with a question about the plugin.</p></div><button class=\"like-count\">1</button></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "alice",
+   "published": "not a date",
+   "description": "The opening post explains what the plugin does and why it exists.Details#A second paragraph of the opening post.",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 34,
+   "extractorType": "discourse",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    },
+    {
+     "name": null,
+     "property": "article:published_time",
+     "content": "not a date"
+    }
+   ],
+   "content": "<article data-defuddle=\"\">\n\t\t\t<div class=\"discourse post\">\n\t\t\t\t<div class=\"post-content\">\n\t\t\t\t\t<p>The opening post explains what the plugin does and why it exists.</p><h2>Details</h2><p>A second paragraph of the opening post.</p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t\n\t\t\t\t<hr>\n\t\t\t\t<div class=\"discourse comments\">\n\t\t\t\t\t<h2>Comments</h2>\n\t\t\t\t\t<blockquote><div class=\"comment\">\n\t<div class=\"comment-metadata\">\n\t\t<span class=\"comment-author\"><strong>bob</strong></span> ·  · <span class=\"comment-points\">1 likes</span>\n\t</div>\n\t<div class=\"comment-content\"><p>A reply with a question about the plugin.</p></div>\n</div></blockquote>\n\t\t\t\t</div>\n\t\t\t\n\t\t</article>",
+   "contentMarkdown": "The opening post explains what the plugin does and why it exists.\n\n## Details\n\nA second paragraph of the opening post.\n\n---\n\n## Comments\n\n> **bob** · · 1 likes\n> \n> A reply with a question about the plugin.",
+   "requests": []
+  }
+ },
+ {
+  "name": "not-a-discourse-page",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta property=\"og:site_name\" content=\"Example Forum\"></head><body><div class=\"fancy-title\">A topic about plugins</div><article><p>The generic pipeline keeps this body because no generator meta tag names Discourse.</p></article><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/1\"><span class=\"relative-date\" data-time=\"1709294400000\">1h</span></a><div class=\"cooked\"><p>The opening post explains what the plugin does and why it exists.</p><h2>Details<a class=\"anchor\" href=\"#details\">#</a></h2><span class=\"cooked-selection-barrier\"></span><p>A second paragraph of the opening post.</p></div><button class=\"like-count\">3</button></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 13,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    }
+   ],
+   "content": "<article><p>The generic pipeline keeps this body because no generator meta tag names Discourse.</p></article>",
+   "contentMarkdown": "The generic pipeline keeps this body because no generator meta tag names Discourse.",
+   "requests": []
+  }
+ },
+ {
+  "name": "generator-is-another-tool",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"WordPress 6.4\"><meta property=\"og:site_name\" content=\"Example Forum\"></head><body><article><p>Another forum software wrote this page, so the extractor must stand aside here.</p></article><div class=\"topic-post topic-owner\"><div class=\"names\"><a data-user-card=\"alice\" href=\"/u/alice\">Alice A</a></div><a class=\"post-date\" href=\"/t/a-topic-about-plugins/4567/1\"><span class=\"relative-date\" data-time=\"1709294400000\">1h</span></a><div class=\"cooked\"><p>The opening post explains what the plugin does and why it exists.</p><h2>Details<a class=\"anchor\" href=\"#details\">#</a></h2><span class=\"cooked-selection-barrier\"></span><p>A second paragraph of the opening post.</p></div><button class=\"like-count\">3</button></div></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 13,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "WordPress 6.4"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    }
+   ],
+   "content": "<article><p>Another forum software wrote this page, so the extractor must stand aside here.</p></article>",
+   "contentMarkdown": "Another forum software wrote this page, so the extractor must stand aside here.",
+   "requests": []
+  }
+ },
+ {
+  "name": "no-posts-at-all",
+  "url": "https://forum.example.com/t/a-topic-about-plugins/4567",
+  "html": "<html><head><title>A topic about plugins - Example Forum</title><meta name=\"generator\" content=\"Discourse 3.2.0 - https://github.com/discourse/discourse version abc123\"><meta property=\"og:site_name\" content=\"Example Forum\"></head><body><div class=\"fancy-title\">A topic about plugins</div><article><p>A Discourse page that holds no topic posts, so the generic pipeline runs instead.</p></article></body></html>",
+  "expected": {
+   "title": "A topic about plugins",
+   "author": "",
+   "published": "",
+   "description": "",
+   "image": "",
+   "favicon": "https://forum.example.com/favicon.ico",
+   "domain": "forum.example.com",
+   "language": "",
+   "site": "Example Forum",
+   "wordCount": 14,
+   "extractorType": "",
+   "variables": {},
+   "schemaOrgData": [],
+   "metaTags": [
+    {
+     "name": "generator",
+     "property": null,
+     "content": "Discourse 3.2.0 - https://github.com/discourse/discourse version abc123"
+    },
+    {
+     "name": null,
+     "property": "og:site_name",
+     "content": "Example Forum"
+    }
+   ],
+   "content": "<article><p>A Discourse page that holds no topic posts, so the generic pipeline runs instead.</p></article>",
+   "contentMarkdown": "A Discourse page that holds no topic posts, so the generic pipeline runs instead.",
+   "requests": []
+  }
+ }
+]

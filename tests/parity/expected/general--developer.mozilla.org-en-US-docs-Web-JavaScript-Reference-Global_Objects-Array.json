@@ -8,5 +8,15 @@
   "domain": "developer.mozilla.org-en-us-docs-web-javascript-reference-global_objects-array",
   "language": "",
   "site": "MDN",
-  "wordCount": 340
+  "wordCount": 340,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "description",
+      "property": null,
+      "content": "The Array object enables storing a collection of multiple items under a single variable name."
+    }
+  ]
 }

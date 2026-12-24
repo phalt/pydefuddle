@@ -8,5 +8,9 @@
   "domain": "nbsp-handling",
   "language": "en",
   "site": "nbsp-handling",
-  "wordCount": 29
+  "wordCount": 29,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

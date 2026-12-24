@@ -8,5 +8,9 @@
   "domain": "easy-footnotes-wrapper",
   "language": "en",
   "site": "easy-footnotes-wrapper",
-  "wordCount": 166
+  "wordCount": 166,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

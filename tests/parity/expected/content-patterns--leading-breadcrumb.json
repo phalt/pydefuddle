@@ -8,5 +8,9 @@
   "domain": "content-patterns--leading-breadcrumb",
   "language": "en",
   "site": "content-patterns--leading-breadcrumb",
-  "wordCount": 227
+  "wordCount": 227,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,9 @@
   "domain": "488-sphinx-cross-references",
   "language": "",
   "site": "488-sphinx-cross-references",
-  "wordCount": 36
+  "wordCount": 36,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

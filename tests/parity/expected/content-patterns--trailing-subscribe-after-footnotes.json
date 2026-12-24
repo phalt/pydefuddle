@@ -8,5 +8,9 @@
   "domain": "content-patterns--trailing-subscribe-after-footnotes",
   "language": "",
   "site": "content-patterns--trailing-subscribe-after-footnotes",
-  "wordCount": 449
+  "wordCount": 449,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,9 @@
   "domain": "encyclopedia.example.com",
   "language": "",
   "site": "encyclopedia.example.com",
-  "wordCount": 321
+  "wordCount": 321,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

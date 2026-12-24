@@ -8,5 +8,9 @@
   "domain": "katex-centraliser",
   "language": "en",
   "site": "katex-centraliser",
-  "wordCount": 585
+  "wordCount": 585,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

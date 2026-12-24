@@ -8,5 +8,25 @@
   "domain": "header-with-subtitle-p",
   "language": "en",
   "site": "Example Tech",
-  "wordCount": 199
+  "wordCount": 199,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Alex Johnson"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Playing a Classic FPS with One Hand in 2026"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Tech"
+    }
+  ]
 }

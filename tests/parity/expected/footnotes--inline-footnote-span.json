@@ -8,5 +8,9 @@
   "domain": "inline-footnote-span",
   "language": "en",
   "site": "inline-footnote-span",
-  "wordCount": 69
+  "wordCount": 69,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

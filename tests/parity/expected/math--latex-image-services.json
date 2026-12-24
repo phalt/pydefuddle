@@ -8,5 +8,9 @@
   "domain": "latex-image-services",
   "language": "en",
   "site": "latex-image-services",
-  "wordCount": 26
+  "wordCount": 26,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

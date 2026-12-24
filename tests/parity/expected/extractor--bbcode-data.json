@@ -9,5 +9,19 @@
   "language": "",
   "site": "store.example.com",
   "wordCount": 31,
-  "extractorType": "bbcodedata"
+  "extractorType": "bbcodedata",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": null,
+      "property": "article:published_time",
+      "content": "2025-01-15T12:00:00Z"
+    },
+    {
+      "name": "Description",
+      "property": null,
+      "content": "Patch 1.2.3 is now live! Available on all platforms!"
+    }
+  ]
 }

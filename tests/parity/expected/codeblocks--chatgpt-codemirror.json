@@ -8,5 +8,9 @@
   "domain": "chatgpt.com",
   "language": "",
   "site": "chatgpt.com",
-  "wordCount": 40
+  "wordCount": 40,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

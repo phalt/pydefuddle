@@ -8,5 +8,9 @@
   "domain": "empty-table",
   "language": "",
   "site": "empty-table",
-  "wordCount": 48
+  "wordCount": 48,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

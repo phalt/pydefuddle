@@ -8,5 +8,25 @@
   "domain": "header-wraps-content",
   "language": "en",
   "site": "Example Blog",
-  "wordCount": 251
+  "wordCount": 251,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Smith"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "We Rewrote Example Tool with AI"
+    },
+    {
+      "name": null,
+      "property": "og:site_name",
+      "content": "Example Blog"
+    }
+  ]
 }

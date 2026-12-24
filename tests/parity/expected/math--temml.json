@@ -8,5 +8,9 @@
   "domain": "temml",
   "language": "en",
   "site": "temml",
-  "wordCount": 104
+  "wordCount": 104,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

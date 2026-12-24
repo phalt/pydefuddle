@@ -8,5 +8,15 @@
   "domain": "example.dev",
   "language": "en",
   "site": "Jane Smith",
-  "wordCount": 566
+  "wordCount": 566,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "author",
+      "property": null,
+      "content": "Jane Smith"
+    }
+  ]
 }

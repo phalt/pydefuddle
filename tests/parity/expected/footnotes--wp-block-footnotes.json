@@ -8,5 +8,9 @@
   "domain": "wp-block-footnotes",
   "language": "en",
   "site": "wp-block-footnotes",
-  "wordCount": 117
+  "wordCount": 117,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

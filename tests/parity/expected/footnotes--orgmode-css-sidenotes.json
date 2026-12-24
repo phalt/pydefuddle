@@ -8,5 +8,9 @@
   "domain": "orgmode-css-sidenotes",
   "language": "",
   "site": "orgmode-css-sidenotes",
-  "wordCount": 54
+  "wordCount": 54,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

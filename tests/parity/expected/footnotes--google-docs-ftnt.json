@@ -8,5 +8,9 @@
   "domain": "google-docs-ftnt",
   "language": "",
   "site": "google-docs-ftnt",
-  "wordCount": 128
+  "wordCount": 128,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

@@ -8,5 +8,9 @@
   "domain": "chroma-inline-linenums",
   "language": "en",
   "site": "chroma-inline-linenums",
-  "wordCount": 31
+  "wordCount": 31,
+  "extractorType": "",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": []
 }

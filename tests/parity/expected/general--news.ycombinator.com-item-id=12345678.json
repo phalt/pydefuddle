@@ -9,5 +9,19 @@
   "language": "en",
   "site": "Hacker News",
   "wordCount": 31,
-  "extractorType": "hackernews"
+  "extractorType": "hackernews",
+  "variables": {},
+  "schemaOrgData": [],
+  "metaTags": [
+    {
+      "name": "referrer",
+      "property": null,
+      "content": "origin"
+    },
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1.0"
+    }
+  ]
 }
