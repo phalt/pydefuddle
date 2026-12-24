@@ -3,8 +3,8 @@
 Extract the main content of a web page as clean Markdown, with its metadata.
 
 pydefuddle is a Python port of [Defuddle](https://github.com/kepano/defuddle). It follows Defuddle 0.19.13 and gives the
-same Markdown, HTML and metadata, character by character, on all 250 of upstream's test pages. See
-[docs/parity.md](docs/parity.md) for the results, the differences and the way to update.
+same Markdown, HTML and metadata, character by character, on all 250 of Defuddle's own test pages.
+[docs/parity.md](docs/parity.md) has the results, the differences and the steps to update.
 
 ## Features
 
@@ -12,15 +12,15 @@ same Markdown, HTML and metadata, character by character, on all 250 of upstream
 - **Metadata.** Title, author, date, description, image, favicon, domain, language and site name.
 - **Markdown.** Tables, code blocks with their language, footnotes, callouts, figures, and embedded videos and posts.
 - **Math.** Converts MathML, KaTeX and MathJax to LaTeX, and renders LaTeX as MathML in the HTML.
-- **Site extractors.** Special support for 26 kinds of page, such as YouTube, Reddit, X, GitHub, Hacker News, Substack,
-  Wikipedia and ChatGPT.
+- **Site extractors.** 26 extractors read the page structure of specific sites, such as YouTube, Reddit, X, GitHub,
+  Hacker News, Substack, Wikipedia and ChatGPT.
 - **Images.** Resolves lazy images, uses the largest `srcset` source and removes tracking pixels.
 - **CLI.** Fetches a URL and copies its Markdown to the clipboard.
-- **Pure Python.** There is no Node and no compiled extension.
+- **Pure Python.** Needs no Node and no compiled extension.
 
 ## Installation
 
-pydefuddle needs Python 3.10 or later, and is tested on 3.10 to 3.15.
+pydefuddle needs Python 3.10 or later, and CI tests it on 3.10 to 3.15.
 
 ```bash
 pip install pydefuddle
@@ -71,9 +71,16 @@ print(result.markdown)   # Clean Markdown string
 
 ### `await defuddle_async(html, url="", **options)`
 
-`defuddle()` never uses the network. `defuddle_async()` takes the same options, and lets some site extractors get content
-that is not in the HTML: transcripts from YouTube and Bilibili, comments from Reddit, posts from X, and pages of the C2
-wiki. The requests go to those sites, and for X to a public API that is not run by X. Use `use_async=False` to stop them.
+`defuddle()` never uses the network. `defuddle_async()` takes the same options, and some site extractors then request
+content that is not in the HTML:
+
+- Transcripts from YouTube and Bilibili
+- Comments from Reddit
+- Posts from X
+- Pages of the C2 wiki
+
+The requests go to those sites. For X, pydefuddle first sends the address of the post to `api.fxtwitter.com`, which X does
+not run. Use `use_async=False` to stop all of these requests.
 
 ```python
 import asyncio
@@ -95,8 +102,8 @@ for removal in result.debug:
     print(removal.name, removal.selector, removal.reason, removal.text)
 ```
 
-`Defuddle` also has `parse_async()`, and `fetch_async_variables()`, which gets only the extra variables such as a
-transcript.
+`Defuddle` has two more methods. `await parse_async()` does the work of `defuddle_async()`.
+`await fetch_async_variables()` gets only the extra variables, such as a transcript.
 
 ### `html_to_markdown(html)`
 
@@ -104,39 +111,39 @@ Converts HTML to Markdown without extraction.
 
 ### `DefuddleResult` fields
 
-```python
-result.content       # str  — clean HTML
-result.markdown      # str  — Markdown (empty if markdown=False)
-result.title         # str
-result.author        # str
-result.published     # str  — ISO date / datetime string
-result.description   # str
-result.image         # str  — URL
-result.favicon       # str  — URL
-result.domain        # str
-result.language      # str  — BCP 47 (e.g. "en", "fr")
-result.site_title    # str
-result.word_count    # int
-result.parse_time    # float — milliseconds
-result.extractor_type  # str  — site extractor, e.g. "youtube", or ""
-result.variables     # dict[str, str] — extra values from the site extractor
-result.schema_org_data  # the page's JSON-LD data
-result.meta_tags     # list[MetaTagItem]
-result.errors        # list[str] — steps that failed and were skipped
-result.debug         # list[DebugRemoval] | None
-result.content_selector  # str  — the main content, if debug=True
-result.profile       # dict[str, float] | None
-```
+| Field | Type | Description |
+| --- | --- | --- |
+| `content` | str | Clean HTML |
+| `markdown` | str | Markdown. Empty if `markdown=False` |
+| `title` | str | |
+| `author` | str | |
+| `published` | str | The date and time as the page gives them, usually in ISO format |
+| `description` | str | |
+| `image` | str | URL |
+| `favicon` | str | URL |
+| `domain` | str | |
+| `language` | str | BCP 47 code, for example `en` |
+| `site_title` | str | |
+| `word_count` | int | |
+| `parse_time` | float | Milliseconds |
+| `extractor_type` | str | The site extractor, for example `youtube`. Empty if no site extractor ran |
+| `variables` | dict[str, str] | Extra values from the site extractor, for example `transcript` |
+| `schema_org_data` | JSON value | The JSON-LD data of the page |
+| `meta_tags` | list[MetaTagItem] | |
+| `errors` | list[str] | The steps that failed. pydefuddle skipped them and continued |
+| `debug` | list[DebugRemoval] or None | The removed elements, if `debug=True` |
+| `content_selector` | str | CSS selector of the main content, if `debug=True` |
+| `profile` | dict[str, float] or None | The time of each step in milliseconds, if `profile=True` |
 
 ## CLI
 
-### Fetch a URL → clipboard
+### Fetch a URL and copy its Markdown
 
 ```bash
 pydefuddle fetch https://example.com/some-article
 ```
 
-The Markdown is copied to your clipboard automatically.
+pydefuddle copies the Markdown to your clipboard.
 
 ### Options
 
@@ -153,7 +160,7 @@ pydefuddle fetch <url> --lang fr        # preferred language
 pydefuddle fetch <url> --user-agent UA  # send this User-Agent
 ```
 
-Text about the page and errors go to stderr. `fetch` uses the proxy in `HTTPS_PROXY`, `HTTP_PROXY` or `ALL_PROXY`.
+The CLI prints errors and a summary of the page to stderr. `fetch` uses the proxy in `HTTPS_PROXY`, `HTTP_PROXY` or `ALL_PROXY`.
 
 ### Parse a local file, a URL or stdin
 
@@ -181,7 +188,8 @@ move to a new upstream release.
 
 ## Credits
 
-Based on [Defuddle](https://github.com/kepano/defuddle) by Steph Ango ([@kepano](https://github.com/kepano)), which is the JavaScript original powering [Obsidian Web Clipper](https://obsidian.md/clipper).
+Based on [Defuddle](https://github.com/kepano/defuddle) by Steph Ango ([@kepano](https://github.com/kepano)).
+Defuddle is the JavaScript library that [Obsidian Web Clipper](https://obsidian.md/clipper) uses.
 
 ## License
 

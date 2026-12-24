@@ -11,16 +11,16 @@ pydefuddle is now a direct port of Defuddle 0.19.13, tested against that release
   most pages changes.
 - The title keeps text such as "| Site Name" when the page does not name the site, as upstream does.
 - `justhtml` and `idna` replace `beautifulsoup4`, `lxml` and `markdownify`.
-
-- A step that fails no longer raises. pydefuddle records the error in `result.errors` and goes on, as upstream does.
-- The CLI prints text about the page to stderr, and an HTTP request accepts at most 5 MB of HTML.
+- A step that fails no longer raises. pydefuddle records the error in `result.errors` and continues, as upstream does.
+- The CLI prints errors and a summary of the page to stderr.
+- The CLI refuses web pages over 5 MB.
 
 ### Added
 
-- Python 3.14 and 3.15 are tested in CI.
+- Support for Python 3.14 and 3.15.
 - All 26 of upstream's site extractors. `defuddle_async` and `Defuddle.parse_async` also make the network requests that
   some of them need. `defuddle` makes none.
-- LaTeX as MathML in `result.content`, through a port of temml.
+- MathML in `result.content` for formulas that the page gives as LaTeX. A port of the npm package temml renders it.
 - Options `include_replies`, `language`, `use_async`, `fetch` and `profile`.
 - Result fields `extractor_type`, `variables`, `schema_org_data`, `meta_tags`, `errors`, `content_selector` and
   `profile`.
@@ -30,7 +30,8 @@ pydefuddle is now a direct port of Defuddle 0.19.13, tested against that release
 - Options `remove_exact_selectors`, `remove_partial_selectors`, `remove_content_patterns`, `remove_images`
   and `standardize`.
 - `reason` and `text` on `DebugRemoval`. Each entry now describes one removed element.
-- MathML, KaTeX and MathJax to LaTeX, callouts, footnotes, and embedded videos and posts.
+- Conversion of MathML, KaTeX and MathJax to LaTeX.
+- Callouts, footnotes, and embedded videos and posts in the Markdown.
 
 ### Fixed
 
